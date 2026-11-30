@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T01:56:06.796618Z",
-  "last_attempt_at": "2026-11-29T01:56:06.796618Z",
+  "updated_at": "2026-11-30T02:34:47.627949Z",
+  "last_attempt_at": "2026-11-30T02:34:47.627949Z",
   "schedule": {
     "timezone": "Asia/Tokyo",
     "time": "06:00"
@@ -14,7 +14,7 @@
       "category": "ai",
       "status": "ok",
       "count": 60,
-      "checked_at": "2026-11-29T01:56:06.796618Z",
+      "checked_at": "2026-11-30T02:34:47.627949Z",
       "provider": "OpenAI",
       "origin_kind": "official",
       "url": "https://openai.com/news/rss.xml"
@@ -25,7 +25,7 @@
       "category": "ai",
       "status": "ok",
       "count": 12,
-      "checked_at": "2026-11-29T01:56:06.796618Z",
+      "checked_at": "2026-11-30T02:34:47.627949Z",
       "provider": "Anthropic",
       "origin_kind": "official",
       "url": "https://www.anthropic.com/news"
@@ -36,7 +36,7 @@
       "category": "ai",
       "status": "error",
       "error": "Official index contains no matching article links",
-      "checked_at": "2026-11-29T01:56:06.796618Z",
+      "checked_at": "2026-11-30T02:34:47.627949Z",
       "provider": "Google / Gemini",
       "origin_kind": "official",
       "url": "https://blog.google/innovation-and-ai/"
@@ -47,7 +47,7 @@
       "category": "ai",
       "status": "ok",
       "count": 46,
-      "checked_at": "2026-11-29T01:56:06.796618Z",
+      "checked_at": "2026-11-30T02:34:47.627949Z",
       "provider": "DeepSeek",
       "origin_kind": "official",
       "url": "https://api-docs.deepseek.com/updates/"
@@ -58,7 +58,7 @@
       "category": "ai",
       "status": "ok",
       "count": 10,
-      "checked_at": "2026-11-29T01:56:06.796618Z",
+      "checked_at": "2026-11-30T02:34:47.627949Z",
       "provider": "Kimi / Moonshot",
       "origin_kind": "official",
       "url": "https://forum.moonshot.ai/c/announcement/5.rss"
@@ -69,7 +69,7 @@
       "category": "ai",
       "status": "ok",
       "count": 12,
-      "checked_at": "2026-11-29T01:56:06.796618Z",
+      "checked_at": "2026-11-30T02:34:47.627949Z",
       "provider": "xAI / Grok",
       "origin_kind": "official",
       "url": "https://x.ai/news"
@@ -80,7 +80,7 @@
       "category": "ai",
       "status": "ok",
       "count": 12,
-      "checked_at": "2026-11-29T01:56:06.796618Z",
+      "checked_at": "2026-11-30T02:34:47.627949Z",
       "provider": "Mistral",
       "origin_kind": "official",
       "url": "https://mistral.ai/news/"
@@ -91,7 +91,7 @@
       "category": "tech",
       "status": "ok",
       "count": 10,
-      "checked_at": "2026-11-29T01:56:06.796618Z",
+      "checked_at": "2026-11-30T02:34:47.627949Z",
       "provider": "Microsoft",
       "origin_kind": "official",
       "url": "https://devblogs.microsoft.com/commandline/feed/"
@@ -102,7 +102,7 @@
       "category": "tech",
       "status": "ok",
       "count": 18,
-      "checked_at": "2026-11-29T01:56:06.796618Z",
+      "checked_at": "2026-11-30T02:34:47.627949Z",
       "provider": "NVIDIA",
       "origin_kind": "official",
       "url": "https://blogs.nvidia.com/feed/"
@@ -113,7 +113,7 @@
       "category": "tech",
       "status": "ok",
       "count": 12,
-      "checked_at": "2026-11-29T01:56:06.796618Z",
+      "checked_at": "2026-11-30T02:34:47.627949Z",
       "provider": "Sony",
       "origin_kind": "official",
       "url": "https://www.sony-semicon.com/ja/news/index.html"
@@ -124,7 +124,7 @@
       "category": "parenting",
       "status": "ok",
       "count": 20,
-      "checked_at": "2026-11-29T01:56:06.796618Z",
+      "checked_at": "2026-11-30T02:34:47.627949Z",
       "provider": "Google for Education",
       "origin_kind": "official",
       "url": "https://blog.google/products-and-platforms/products/education/rss/"
@@ -135,7 +135,7 @@
       "category": "parenting",
       "status": "ok",
       "count": 10,
-      "checked_at": "2026-11-29T01:56:06.796618Z",
+      "checked_at": "2026-11-30T02:34:47.627949Z",
       "provider": "Khan Academy",
       "origin_kind": "official",
       "url": "https://blog.khanacademy.org/feed/"
@@ -146,7 +146,7 @@
       "category": "ai",
       "status": "ok",
       "count": 60,
-      "checked_at": "2026-11-29T01:56:06.796618Z",
+      "checked_at": "2026-11-30T02:34:47.627949Z",
       "provider": null,
       "origin_kind": "media",
       "url": "https://news.google.com/rss/search?q=OpenAI+OR+Anthropic+OR+Gemini+OR+DeepSeek+OR+Kimi+OR+Qwen+OR+Mistral+when%3A14d&hl=ja&gl=JP&ceid=JP%3Aja"
@@ -157,7 +157,7 @@
       "category": "tech",
       "status": "ok",
       "count": 60,
-      "checked_at": "2026-11-29T01:56:06.796618Z",
+      "checked_at": "2026-11-30T02:34:47.627949Z",
       "provider": null,
       "origin_kind": "media",
       "url": "https://news.google.com/rss/search?q=%28%E3%82%AB%E3%83%A1%E3%83%A9+OR+%E7%94%BB%E5%83%8F%E8%AA%8D%E8%AD%98+OR+computer-use+OR+%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%A6%E3%83%BC%E3%82%B9+OR+%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88+OR+%E9%96%8B%E7%99%BA%E8%87%AA%E5%8B%95%E5%8C%96%29+%28AI+OR+%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC+OR+%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
@@ -168,13 +168,18 @@
       "category": "parenting",
       "status": "ok",
       "count": 60,
-      "checked_at": "2026-11-29T01:56:06.796618Z",
+      "checked_at": "2026-11-30T02:34:47.627949Z",
       "provider": null,
       "origin_kind": "media",
       "url": "https://news.google.com/rss/search?q=%28%E8%82%B2%E5%85%90+OR+%E5%AD%90%E8%82%B2%E3%81%A6+OR+%E5%B9%BC%E7%A8%9A%E5%9C%92+OR+%E5%B0%8F%E5%AD%A6%E7%94%9F+OR+%E5%AD%A6%E6%A0%A1+OR+%E6%95%99%E8%82%B2+OR+%E5%AD%A6%E7%BF%92%29+%28%E3%82%A2%E3%83%97%E3%83%AA+OR+AI+OR+ICT+OR+%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB+OR+EdTech+OR+%E8%A6%8B%E5%AE%88%E3%82%8A%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
     }
   ],
   "runs": [
+    {
+      "at": "2026-11-30T02:34:47.627949Z",
+      "new_count": 33,
+      "status": "partial"
+    },
     {
       "at": "2026-11-29T01:56:06.796618Z",
       "new_count": 34,
@@ -978,6 +983,343 @@
   ],
   "articles": [
     {
+      "id": "8c03a1489f2ebb962fbb01ba",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "47都道府県の教委、「学校向けの生成AIの指針」公式サイト確認できたのは9団体 =Uravation調べ - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKMHd3ZVFRbmxhUUNYNTU2SExiVnNMbTUxWW5VVG9NaXdhbTY1ckJOMFZNQWlUZUJVSDFNQnBEYVNqY1QwM0NqTzJYSlozUHM3SGJaNQ?oc=5",
+      "publisher": "ICT教育ニュース",
+      "summary": "47都道府県の教委、「学校向けの生成AIの指針」公式サイト確認できたのは9団体 =Uravation調べ ICT教育ニュース",
+      "published_at": "2026-11-30T01:31:05Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "68be231464b2b5511a88a5db",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "学事出版、『学校図書館DX はじめの一歩 先進10の実践事例』発売 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9odE12Y0NyTVlINEt5SWtMWlhIYy1VZWtGQzViUmdGbzkwX3ppWDBqMTJYdFVzRk5BdWtBU2V0NjhqTzFjTGdWb2JSOEVPSDFk?oc=5",
+      "publisher": "ICT教育ニュース",
+      "summary": "学事出版、『学校図書館DX はじめの一歩 先進10の実践事例』発売 ICT教育ニュース",
+      "published_at": "2026-11-30T01:31:05Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "9d2baec63fc9cb76fc31f64b",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "中高生特化型オンライン学習塾「東大コーチ」、公式YouTubeチャンネルをリニューアル - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44aFF6RC1ibHowZTFHOUdSV05BaDhZMmxzTHRHVkZud1I2YVNuM2RpcWRSM0c0QXlMWkVSRkVycnZ2VTRoekdiVXdrcDBUS25rcTVn?oc=5",
+      "publisher": "ICT教育ニュース",
+      "summary": "中高生特化型オンライン学習塾「東大コーチ」、公式YouTubeチャンネルをリニューアル ICT教育ニュース",
+      "published_at": "2026-11-30T01:31:05Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "af5fcfb83f53db692a3fc91a",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "リソー教育グループ、2027年度中学入試に向けてTOMAS「コレ時事オンライン講座」配信中 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Jc2JqS0JaMFdPRU1pN2t5NnFXUm9Fc0w2c0VZZzFRUzBVbG1vQy1BSmJvWnBVcTFZQmg4TU5HdlFET185STZqeVgtSzJkNUk?oc=5",
+      "publisher": "ICT教育ニュース",
+      "summary": "リソー教育グループ、2027年度中学入試に向けてTOMAS「コレ時事オンライン講座」配信中 ICT教育ニュース",
+      "published_at": "2026-11-30T01:31:05Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "88e1ca7d1bf9e510625f7a6e",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "AI時代の教育 課題は五つ マジュンダール熊大准教授ら 「批判的思考の育成」など特定 - 熊本日日新聞社",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XY1JEaWlLWkQtZXFGMXR4WkdlVk5hOGFPcE5xNnZvakc5akN1dGJuaTFJVTdzQmtoNlJFV0xMQnlOWFlIY2s1bTliYnA1Rjg?oc=5",
+      "publisher": "熊本日日新聞社",
+      "summary": "AI時代の教育 課題は五つ マジュンダール熊大准教授ら 「批判的思考の育成」など特定 熊本日日新聞社",
+      "published_at": "2026-11-30T01:30:00Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "4f2b57c677fb9d53d4c5beab",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "スタディポケット、教職員向け「AI議事録」を提供開始 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EZGxVZHpObV9WbE9QRmNrbDlQNFJjLWw5UDVIQzE4cGJuVDhfemhVRzRsZFZkS2RJNHVfVTVUS3o2eDR2Ui1Ub2U5NTZIV0VZOF9YdVJwcWZHdw?oc=5",
+      "publisher": "ICT教育ニュース",
+      "summary": "スタディポケット、教職員向け「AI議事録」を提供開始 ICT教育ニュース",
+      "published_at": "2026-11-30T01:21:03Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": null,
+      "in_scope": false,
+      "theme_ids": []
+    },
+    {
+      "id": "6c287486aa4e9659b9d831ec",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "麗澤高等学校、文系の高校生が宇宙分野の学会で「高校『情報Ⅱ』関連の発表 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qbW1OV05tZndybUFsOFFJUnZMUUZPMXR3bnZhLUNpRzl6UDA2ZUVHV3hjM0hxT09jRmFlQjlLYldMQ0JMRG03MDFIVWloMjhONnNTUg?oc=5",
+      "publisher": "ICT教育ニュース",
+      "summary": "麗澤高等学校、文系の高校生が宇宙分野の学会で「高校『情報Ⅱ』関連の発表 ICT教育ニュース",
+      "published_at": "2026-11-30T01:21:03Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": null,
+      "in_scope": false,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "c75bd31bf1e2cbe60ef5e2c0",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "中高生の68%が学校で「勉強のやり方」を教わったことがない=スタディチェーン調べ= - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YVzhmcEpTOXpvNGx1VW44Zk9JeUhwYVBrMTM1a3IyX2JSTnQ5V2NPOUlvQk5TOFFWODU2dGE4TzhuUUlJRDBLa3AwTE8tbnU3bU12OG5B?oc=5",
+      "publisher": "ICT教育ニュース",
+      "summary": "中高生の68%が学校で「勉強のやり方」を教わったことがない=スタディチェーン調べ= ICT教育ニュース",
+      "published_at": "2026-11-30T01:21:03Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": null,
+      "in_scope": false,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "6242bcdf7bb505ca8b067f4f",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "中高生の35%が平日の家庭学習1時間未満、定着の最大障壁は「帰宅後のスマホ」68% =スタディチェーン調べ - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94QTRKcjJvR2MtTFpJQWFaQUtUa0dfV2pkcnFuakF6RzlhSUZpNWVTOXVZcW4teldaM0lWTjdKeFR4eTFMb3Z6UFVIajI1TWg5TG1zeDlCMDM?oc=5",
+      "publisher": "ICT教育ニュース",
+      "summary": "中高生の35%が平日の家庭学習1時間未満、定着の最大障壁は「帰宅後のスマホ」68% =スタディチェーン調べ ICT教育ニュース",
+      "published_at": "2026-11-30T01:21:03Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "4ebc957bcfbcbe800545281b",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "英語コーチング「TORAIZ」、「グローバル人材育成コンサルティング部」を新設 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DMUhieFhORkVZZFVOaUdxbkFQZ2JjNlljX2xRUHNZMmR1Wl9yVWJFR2NSVDlsWVRmLU1sS3ViaXN4a3lYZzNxd0JVYS1JblE?oc=5",
+      "publisher": "ICT教育ニュース",
+      "summary": "英語コーチング「TORAIZ」、「グローバル人材育成コンサルティング部」を新設 ICT教育ニュース",
+      "published_at": "2026-11-30T01:16:02Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": null,
+      "in_scope": false,
+      "theme_ids": []
+    },
+    {
+      "id": "4022602c8d5e5f551904240f",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "学習障害と不登校を考える（上） 「LD児の半数が不登校か登校しぶり」は本当か？ - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01dGJVNnlYMkFkQlc3clo0R3duaTZvc2d6TUxQR25sRXNfSG05VTJVczNpVGtxQi03M2JFYmF0UDFhVE1yekROckFheXc3MmdKQW1FZ3JR?oc=5",
+      "publisher": "朝日新聞",
+      "summary": "学習障害と不登校を考える（上） 「LD児の半数が不登校か登校しぶり」は本当か？ 朝日新聞",
+      "published_at": "2026-11-29T22:34:10Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": null,
+      "in_scope": false,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "b65e97a5f60c7bfc7422b63d",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "いじめ・暴力行為が過去最多、生成AI指針の改訂へ…教育業界ニュースまとめ読み - リセマム",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wRlJxeEdiUFE4dGpVclppWDBGNTJHT1dGTXdldkoySUN3V3ctMlcxNkNScTlmT1hzdDJreEdsSTRncXBrcGR6UFJyY0Ziei1mUGVFTUFmakpPb09rck5oTWQtRFNKdw?oc=5",
+      "publisher": "リセマム",
+      "summary": "いじめ・暴力行為が過去最多、生成AI指針の改訂へ…教育業界ニュースまとめ読み リセマム",
+      "published_at": "2026-11-29T20:55:02Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "b767c8aaf3dd4543b140491d",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "アスパラガス向けAI自動収穫ロボット 強化学習を開始 ABC - JAcom 農業協同組合新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5b0tNNW5QRndwODZldHNPemZhM0ZqNlU5UksyVUkxMmIxZUNnNU1NUVhiRGI1QWZMSkNnSk1Oa1FiZkdZeC1JUl8wWUpsV3BXZVg5aXJ3elFSbGxGVG5lVENmYlI?oc=5",
+      "publisher": "JAcom 農業協同組合新聞",
+      "summary": "アスパラガス向けAI自動収穫ロボット 強化学習を開始 ABC JAcom 農業協同組合新聞",
+      "published_at": "2026-11-29T16:00:00Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "d639e927a3b9ef281418ad0a",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "令和8年度未来創成教育環基幹教育イニシアティブ部門講演会「生成AIをどう英語教育に組み込むか ライティング指導、評価、学習者の動機づけの観点から」 - 金沢大学",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3d2lBOTNKcVJlc3Fmc2JRVFluc0hYZi1Fa3JqZDE4ZnRJQUdOSnRJNUV1d0pIbWZwc281b09PZnN5b09JMTBGSWFGOTZpa0IzbDNvMA?oc=5",
+      "publisher": "金沢大学",
+      "summary": "令和8年度未来創成教育環基幹教育イニシアティブ部門講演会「生成AIをどう英語教育に組み込むか ライティング指導、評価、学習者の動機づけの観点から」 金沢大学",
+      "published_at": "2026-11-29T15:46:50Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "86cfb2b135fc22ac01cd2167",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "アップル・iPhoneの「カメラ教授」が退職へ――生成AIを強化したiPhoneのカメラはどうなっていくのか：石川温のスマホ業界新聞 - ITmedia Mobile - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZZ0hIN3JoclVpb3diVFB1cVNfRWxwaWZOVHR1UWxIUV90X25kNDZJOU9OU3RuV2M5dVBBOGxERzRjQ21JN1R3eHUtQmlSZHpVWG5GaWRidGdWam5yaWoxOXNzOWdKejIz0gFoQVVfeXFMUFlnSEg3cmhyVWlvd2JUUHVxU19FbHBpZk5UdHVRbEhRX3RfbmQ0Nkk5T05TdG5XYzl1UEE4bERHNGNDbUk3VHd4dS1CaVJkelVYbkZpZGJ0Z1ZqbnJpajE5c3M5Z0p6MjM?oc=5",
+      "publisher": "ITmedia",
+      "summary": "アップル・iPhoneの「カメラ教授」が退職へ――生成AIを強化したiPhoneのカメラはどうなっていくのか：石川温のスマホ業界新聞 - ITmedia Mobile ITmedia",
+      "published_at": "2026-11-29T07:00:00Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
+      "id": "45c210455f6a10beee3db894",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "OpenAIとAnthropicがRSIに入ると、世界の企業が困るという説 - 株式会社エクサウィザーズ",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TaE82SUJLZW9vbDN0VWk3Ykxhb05TX2QxWkZOLVJVYWcxc0xCZEp0ZDh0c2dTR0VUNXB6Qld1R2VVTllzRDBaUGR0dWhtSFUwVUlINGoydXYtNV9Wbm9ocUoxdE1Jd2pH?oc=5",
+      "publisher": "株式会社エクサウィザーズ",
+      "summary": "OpenAIとAnthropicがRSIに入ると、世界の企業が困るという説 株式会社エクサウィザーズ",
+      "published_at": "2026-11-29T06:50:29Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "dcc3017d3eb0dab753f72d6a",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "Sakana AIが自社事前学習シリーズ「Sawara」を発表 — Smallを12月に学習開始、順調なら2027年春に重み公開 - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9aLWt3dy1qMXZ2NkhXNkFTUTRwdEZMVDFTZExydGFReDdPdW9QYVB5dTBlZ2RwTnNIUlVn?oc=5",
+      "publisher": "Howl.Link",
+      "summary": "Sakana AIが自社事前学習シリーズ「Sawara」を発表 — Smallを12月に学習開始、順調なら2027年春に重み公開 Howl.Link",
+      "published_at": "2026-11-29T03:05:00Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "d2f959a91e4d1713063a3c5d",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "【Googleの逆襲】Gemini 4 Neonが優秀すぎる…表の分析も報告メモも任せる神ワザ4選（ビジネス＋IT） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tQlE4MFZ3X3ZLa2hjZ2pxZFRXNnRuQ3lZSnFXUE1oWkRiOHFKaHhMc2V0MDZmN2hMcnlLSEU4ZHB0YU8zUE5ERUgtdnNCR0hCOXRlOHpqbkgzaWZ6d0xFNVpjZHdTc2ZHWXdJTnlzR05xc0tncEpLWVNCamVkSUE?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "summary": "【Googleの逆襲】Gemini 4 Neonが優秀すぎる…表の分析も報告メモも任せる神ワザ4選（ビジネス＋IT） Yahoo!ニュース",
+      "published_at": "2026-11-29T02:40:06Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
+      "id": "fcb7ce5c6208eb8746d340b5",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "韓国SamsungのGalaxy Z9、カメラ画素数を据え置き…コスト圧力で「ソフトウェア勝負」 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Dc0VZSUJIWk04dDVnMkFUZlVybEs1cXE0OVY4S2dSa05YcUlPUndCaVpQZ0pMemFnNzdpZEtqMXBOcTBHN2NPU3VHWVhwOWNzbnFscjBfVl8zX2FzQUdmVERTb0V3aDdQdmZoY0hsT2NHRUdt?oc=5",
+      "publisher": "BigGo ファイナンス",
+      "summary": "韓国SamsungのGalaxy Z9、カメラ画素数を据え置き…コスト圧力で「ソフトウェア勝負」 BigGo ファイナンス",
+      "published_at": "2026-11-29T02:05:00Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera",
+        "development"
+      ]
+    },
+    {
       "id": "7836eae29ff2522ba3f6b250",
       "category": "parenting",
       "source_id": "parenting",
@@ -1012,6 +1354,22 @@
       "theme_ids": [
         "camera"
       ]
+    },
+    {
+      "id": "1002a3b671b0500963516b01",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "｢AIを学べば月収24万円｣のはずがカモに…習近平政権の国策で中国各地に広がる\"怪しいAI講座\"の実態 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ORVFnOHZpUWltdjVrWFpMZzhLTl91VlFxejdMUWlJck1JWWoycGt5WFpNTERIakQyWmxTU3I3bDF5cnBfS08zd2h2TWpYdVhjaktVdHpTWjlHeDYwWEtrcE1JaldMWFpXQkQ5QkY1a1lfek1nS1FnaTItZW11YVE?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "summary": "｢AIを学べば月収24万円｣のはずがカモに…習近平政権の国策で中国各地に広がる\"怪しいAI講座\"の実態 Yahoo!ニュース",
+      "published_at": "2026-11-28T23:15:36Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": null,
+      "in_scope": false,
+      "theme_ids": []
     },
     {
       "id": "2e359c0eb6194818d6788594",
@@ -1085,6 +1443,22 @@
       ]
     },
     {
+      "id": "de8cb8990b36ff0acb24c521",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "ＡＩ使いＰＲ動画制作 釧路製作所で小学生起業体験【釧路市】 - 釧路新聞電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44c1JQMXZTakZGUnZsbXVJUXlpY1dHYXdjcmdBMWpTU245ckdaTUF6TlRZQ0toYVpnaFdBTTFmTDUwMTRxMEpzOHFiUzNvSVk5R0Rn?oc=5",
+      "publisher": "釧路新聞電子版",
+      "summary": "ＡＩ使いＰＲ動画制作 釧路製作所で小学生起業体験【釧路市】 釧路新聞電子版",
+      "published_at": "2026-11-28T19:02:24Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
       "id": "e2378623340e791977d5b66b",
       "category": "parenting",
       "source_id": "parenting",
@@ -1115,6 +1489,42 @@
       "topic_id": "ai-products",
       "in_scope": true,
       "theme_ids": []
+    },
+    {
+      "id": "babde9702a93b849db037f39",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "学校向けの生成AI指針、Uravationが47都道府県の教委サイトを調査（こどもとIT） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YS1pjRGJzYXFfTkJndXBCNFdnSnR2Z2o4NEd3NHNQN1ZhUUQ3ZDFoT3NBbzd5RVo0bGFzcTNXcTl2MUF1eTVmcVh4ZmlsQk1xbW44UFdkMG1fRXVWMVU1YWJndFBIdzN1WnJuV1gtTFF0NXBWR2FOSGVLb1JDRFE?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "summary": "学校向けの生成AI指針、Uravationが47都道府県の教委サイトを調査（こどもとIT） Yahoo!ニュース",
+      "published_at": "2026-11-28T08:00:00Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "01a3e8cab9a49e912e3a2bb6",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "ChatGPTとCodex、12月から利用枠を共通化 Plus・Pro・Businessが対象 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tdlNaMHMySjRGd1BtTGxlNWhITmI4VnFiOTItaF9hc2xZOEtQS0wtVkJOWHVhaElYd3dtNW16SDQxSWZ1ZUVPQTRTdmVaaUxzckFWODEzZ1VpaGp3anhLVG1reHJZWGVvQXN4Z0ZLNG1KOUttSGNmYUUxdEVJNjA?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "summary": "ChatGPTとCodex、12月から利用枠を共通化 Plus・Pro・Businessが対象 Yahoo!ニュース",
+      "published_at": "2026-11-28T07:21:00Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-agents",
+      "in_scope": true,
+      "theme_ids": [
+        "development"
+      ]
     },
     {
       "id": "0f03046e662c1ed18f1bc068",
@@ -1150,6 +1560,24 @@
       "in_scope": true,
       "theme_ids": [
         "models",
+        "education"
+      ]
+    },
+    {
+      "id": "e057f9ada9f510abafb926fd",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "授業妨害を注意で児童虐待？ AI不正対応で長官辞任、韓国の教育現場が大混乱 根深い「教権侵害」の闇 #エキスパートトピ - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMUUwa1lhSlM3TENOR2o5YW9URGlwcnYyY0tIdG9JaEF1UkQzVGg4VFBmaWVVT3RBczhoZ3JydWZYcVY1djRlVTVrWDMzY1RfSURmeUxuazFRalpYU0tFMjNmZzRUOXQwM0hPZlVWajdISTNScHRGUTlSRWlaT1pnLXZNWmlzb1JX?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "summary": "授業妨害を注意で児童虐待？ AI不正対応で長官辞任、韓国の教育現場が大混乱 根深い「教権侵害」の闇 #エキスパートトピ Yahoo!ニュース",
+      "published_at": "2026-11-28T01:31:01Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
         "education"
       ]
     },
@@ -1205,6 +1633,24 @@
       "in_scope": true,
       "theme_ids": [
         "education"
+      ]
+    },
+    {
+      "id": "a68f2c75ff79902893e75481",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "Refact.ai – オープンソースのAIコーディングエージェント、IDEチャット、ツール連携 - quasa.io",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSVlranFUVkktMENYdkliWXN6MUFXZHVINi1rYXpxOWpZUFNPT2NHajFGdFlCVXMyMmU1VE44ZHhNV0VKN2pwQkU0b1QxbGZBQV9MUjJvME9ZcDEyb0VvYk54WE5lbWFxMFBUM01yRy15TGhwS2RWQ1lWMENrTnVjdjhhczlGckJDQjJKYTA1aTJWV1U?oc=5",
+      "publisher": "quasa.io",
+      "summary": "Refact.ai – オープンソースのAIコーディングエージェント、IDEチャット、ツール連携 quasa.io",
+      "published_at": "2026-11-27T17:01:18Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "development"
       ]
     },
     {
@@ -1291,6 +1737,42 @@
       "in_scope": true,
       "theme_ids": [
         "models"
+      ]
+    },
+    {
+      "id": "7b5f05ac693cb6400cd93003",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "北九州市の客引き行為などへの対策にAIカメラを導入 - 共同通信PRワイヤー",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuSzcwLUZ1MVYzd2ZaSmwyb0haTE9uSUZPaEhEM0xlYXEwUWZrZlBFbmx6SkxtbXdPam1zem9zbjduS1N5TDFQSzdDM2xWVXl2QWxKZWIwN1dUR1E?oc=5",
+      "publisher": "共同通信PRワイヤー",
+      "summary": "北九州市の客引き行為などへの対策にAIカメラを導入 共同通信PRワイヤー",
+      "published_at": "2026-11-27T08:00:00Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
+      "id": "b528ff57955fbfdb56f98f89",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "中高生の58%が生成AIを学習に利用、59%が「学習管理は人間、疑問解消はAI」と使い分け - valuepress",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IWE5nN0w4SjZ6V2tHeElXczZlZGpPWHRIczdHVmhjWGRYWnlvc1V1ZzU0c09BdHhSaDd5cHNEbldxQ3JqWkJaVnM0RlF0UzRnNGV0dVJCQ093b2c?oc=5",
+      "publisher": "valuepress",
+      "summary": "中高生の58%が生成AIを学習に利用、59%が「学習管理は人間、疑問解消はAI」と使い分け valuepress",
+      "published_at": "2026-11-27T08:00:00Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
       ]
     },
     {
@@ -1396,6 +1878,40 @@
       ]
     },
     {
+      "id": "17cccd3c26a1e6c99f9bf29a",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "中国AI「DeepSeek」でサイバー攻撃を自動化──FBIが警告する侵入テストツール「ARTEX」 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iUEVRR1Y0NFFfT0daOG1aSHFDQmxqMjZHNElKU0hSRU9ndzdxZmxiRDVuMmcwRFNSQWZnbjhkTDVycEJ4RG9IdlMxNlM0WXJwTFkzQXFJUks4WlpkaXQtSXMxREh5Z2JGSlRiTWs3MTl6RzhSc2NtajV0T2k5aUk?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "summary": "中国AI「DeepSeek」でサイバー攻撃を自動化──FBIが警告する侵入テストツール「ARTEX」 Yahoo!ニュース",
+      "published_at": "2026-11-27T02:30:00Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-agents",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
+      "id": "ffc9c64b78b8305ab7ecc7c6",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "小学生の娘へのクリスマスプレゼント、どう選ぶ？（中国新聞デジタル） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wWllsdmQ5YVVjdnRSdU0zaFBtLTRsd1lGMlBxOExHUjVzWDlXWFNkNVVZSjd5VzRhdGd6OVo2NjgwbnZ0OXZIa0hWR1NZNUxTMlRXWEtYNGRQRTJubkUwWjMxTG9CZEdHeVVtNmk3bnI4YnRvRmx4N0FCNXA0Vzg?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "summary": "小学生の娘へのクリスマスプレゼント、どう選ぶ？（中国新聞デジタル） Yahoo!ニュース",
+      "published_at": "2026-11-27T02:21:25Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": null,
+      "in_scope": false,
+      "theme_ids": []
+    },
+    {
       "id": "6cff5d8c0f03616b9877004e",
       "category": "parenting",
       "source_id": "parenting",
@@ -1475,6 +1991,24 @@
       "summary": "私大7割でAI活用教育、私大連が調査結果と150事例公開 4枚目の写真・画像 リセマム",
       "published_at": "2026-11-27T01:45:03Z",
       "collected_at": "2026-11-29T01:56:06.796618Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "1676baf76567bd97ca8ba0db",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "私大7割でAI活用教育、私大連が調査結果と150事例公開 1枚目の写真・画像 - リセマム",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hSm9OWEw4Z2I5UWxXTmxRQkgxWUNzaHd6WXg3SF9zc0RKZ1RBNld3LTRLREtLYlB5Yk43eG5KMFpRWC1jVkZUSmpObWJBNEVHZXctYUk0bVJRTEZfZEtkMjZYWVZEbFdrZXFBc3dISFUtX0k?oc=5",
+      "publisher": "リセマム",
+      "summary": "私大7割でAI活用教育、私大連が調査結果と150事例公開 1枚目の写真・画像 リセマム",
+      "published_at": "2026-11-27T01:45:03Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
       "provider": null,
       "origin_kind": "media",
       "topic_id": "parent-ict",
@@ -2259,6 +2793,25 @@
       ]
     },
     {
+      "id": "25f052a827ea55b56aced83d",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "GitLab上のGemini 4 Neon で複雑なコード変更に挑む - GitLab",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlcTJweVJDQzk1NjEyYlVjSnJXM3lzRlpHUVZELXlqdzlvU2FDTlh4NTdrWm1yXzRzNTV2LVNkUXgxZFRBaDVEUUstMVVJVVFvdlM0bDZncjRXbG9WdzBOaXVIVXFfajQtaklUUw?oc=5",
+      "publisher": "GitLab",
+      "summary": "GitLab上のGemini 4 Neon で複雑なコード変更に挑む GitLab",
+      "published_at": "2026-11-26T02:50:05Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models",
+        "development"
+      ]
+    },
+    {
       "id": "ba722690778ad2de3f724890",
       "category": "ai",
       "source_id": "ai",
@@ -2790,7 +3343,7 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kZXd6bnRUUHVqUkNuVzEwcW5CY2RjSFVYTDJjV1dyOG5sQ1lrYTRXcHh3R0lhTlBIWVVpcmFFWWhITGN6RHlndGNJUUlTRUxTR3RtbjlKZWJTQjEyVWtmMXpMeTgwVjYxdXVoUzctMkVXR1RR?oc=5",
       "publisher": "BigGo ファイナンス",
       "summary": "OpenAI、2027年からChatGPTで構築したサイトのホスティングを有料化へ Plus・Pro・Businessにはクレジット上限を設定 BigGo ファイナンス",
-      "published_at": "2026-11-25T18:30:51Z",
+      "published_at": "2026-11-25T18:25:00Z",
       "collected_at": "2026-11-29T01:56:06.796618Z",
       "provider": null,
       "origin_kind": "media",
@@ -5262,6 +5815,42 @@
       "theme_ids": []
     },
     {
+      "id": "0152c56b3b969ca05a646c2b",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "【Inter BEE 2026】OBSBOTはAI追尾のPTZカメラ「Tail 2」や5G対応の配信スイッチャーを展示 - VIDEO SALON",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90QWRmSFdrLV9GZkxCRnV4ZU8wa09DUFhzUjJlNVNObi1NYmExMG1Tbm9sSmd3NlZrdXY2RWVMUm1vNEJBZHpjNjFzbnRULWZEc0hYOVpyYWdDa2Y2T1ZQYw?oc=5",
+      "publisher": "VIDEO SALON",
+      "summary": "【Inter BEE 2026】OBSBOTはAI追尾のPTZカメラ「Tail 2」や5G対応の配信スイッチャーを展示 VIDEO SALON",
+      "published_at": "2026-11-21T08:00:00Z",
+      "collected_at": "2026-11-22T01:05:56.078691Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
+      "id": "0062901bf0fb9c98bdaf3bd2",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "グーグルのGemini Notebook、資料を操作可能なWebサイトへ変換可能に - ケータイ Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LTHdwRUxnVWNmMUhLdW9HQkxmTU0xOXdxYU95djQxM1M1cEpYTHlpaGQ3QnFJWU9RbDVPeGJITU1QUkVibUEtd3hZWUkxeW5OempoY0tCdmJDa1dkdUY0eENzcFB4TDg?oc=5",
+      "publisher": "ケータイ Watch",
+      "summary": "グーグルのGemini Notebook、資料を操作可能なWebサイトへ変換可能に ケータイ Watch",
+      "published_at": "2026-11-21T08:00:00Z",
+      "collected_at": "2026-11-22T01:05:56.078691Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
       "id": "75c6d436650d326ae671491c",
       "category": "ai",
       "source_id": "ai",
@@ -5294,24 +5883,6 @@
       "topic_id": "ai-products",
       "in_scope": true,
       "theme_ids": []
-    },
-    {
-      "id": "0152c56b3b969ca05a646c2b",
-      "category": "tech",
-      "source_id": "tech",
-      "title": "【Inter BEE 2026】OBSBOTはAI追尾のPTZカメラ「Tail 2」や5G対応の配信スイッチャーを展示 - VIDEO SALON",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90QWRmSFdrLV9GZkxCRnV4ZU8wa09DUFhzUjJlNVNObi1NYmExMG1Tbm9sSmd3NlZrdXY2RWVMUm1vNEJBZHpjNjFzbnRULWZEc0hYOVpyYWdDa2Y2T1ZQYw?oc=5",
-      "publisher": "VIDEO SALON",
-      "summary": "【Inter BEE 2026】OBSBOTはAI追尾のPTZカメラ「Tail 2」や5G対応の配信スイッチャーを展示 VIDEO SALON",
-      "published_at": "2026-11-21T03:13:24Z",
-      "collected_at": "2026-11-22T01:05:56.078691Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "tech-platform",
-      "in_scope": true,
-      "theme_ids": [
-        "camera"
-      ]
     },
     {
       "id": "cb645d0d63ab0388dcde8cde",
@@ -5390,24 +5961,6 @@
       "publisher": "Yahoo!ニュース",
       "summary": "167年未解決の数学最大の難問「リーマン予想」をAnthropic数学者がClaudeで証明か？（ビジネス＋IT） Yahoo!ニュース",
       "published_at": "2026-11-21T00:15:06Z",
-      "collected_at": "2026-11-22T01:05:56.078691Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "ai-products",
-      "in_scope": true,
-      "theme_ids": [
-        "models"
-      ]
-    },
-    {
-      "id": "0062901bf0fb9c98bdaf3bd2",
-      "category": "ai",
-      "source_id": "ai",
-      "title": "グーグルのGemini Notebook、資料を操作可能なWebサイトへ変換可能に - ケータイ Watch",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LTHdwRUxnVWNmMUhLdW9HQkxmTU0xOXdxYU95djQxM1M1cEpYTHlpaGQ3QnFJWU9RbDVPeGJITU1QUkVibUEtd3hZWUkxeW5OempoY0tCdmJDa1dkdUY0eENzcFB4TDg?oc=5",
-      "publisher": "ケータイ Watch",
-      "summary": "グーグルのGemini Notebook、資料を操作可能なWebサイトへ変換可能に ケータイ Watch",
-      "published_at": "2026-11-21T00:00:00Z",
       "collected_at": "2026-11-22T01:05:56.078691Z",
       "provider": null,
       "origin_kind": "media",
@@ -5745,6 +6298,24 @@
       "theme_ids": [
         "models",
         "computer-use"
+      ]
+    },
+    {
+      "id": "eb898ec964726573bf3dfa46",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "赤城耕一の「アカギカメラ」 第153回：センサーとレンズをまるごと交換。画期的すぎたリコー「GXR」の設計思想 - デジカメ Watch",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xRlpFUEJPOEJ1Qjc0Q3BvUHFyOExyWUpTRVRhMGQ5N0lQMENQNEZoMjFJc1RJUFpncFdKTlhzamc2RWRqdlBHbExQSUVHUWRFZzRsVXZ3TUhDZFZQbzZ6MnI2QVJmelFDMTJoNzlR?oc=5",
+      "publisher": "デジカメ Watch",
+      "summary": "赤城耕一の「アカギカメラ」 第153回：センサーとレンズをまるごと交換。画期的すぎたリコー「GXR」の設計思想 デジカメ Watch",
+      "published_at": "2026-11-20T08:00:00Z",
+      "collected_at": "2026-11-20T02:10:22.530698Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
       ]
     },
     {
@@ -6329,24 +6900,6 @@
       "theme_ids": []
     },
     {
-      "id": "eb898ec964726573bf3dfa46",
-      "category": "tech",
-      "source_id": "tech",
-      "title": "赤城耕一の「アカギカメラ」 第153回：センサーとレンズをまるごと交換。画期的すぎたリコー「GXR」の設計思想 - デジカメ Watch",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xRlpFUEJPOEJ1Qjc0Q3BvUHFyOExyWUpTRVRhMGQ5N0lQMENQNEZoMjFJc1RJUFpncFdKTlhzamc2RWRqdlBHbExQSUVHUWRFZzRsVXZ3TUhDZFZQbzZ6MnI2QVJmelFDMTJoNzlR?oc=5",
-      "publisher": "デジカメ Watch",
-      "summary": "赤城耕一の「アカギカメラ」 第153回：センサーとレンズをまるごと交換。画期的すぎたリコー「GXR」の設計思想 デジカメ Watch",
-      "published_at": "2026-11-19T22:00:00Z",
-      "collected_at": "2026-11-20T02:10:22.530698Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "tech-platform",
-      "in_scope": true,
-      "theme_ids": [
-        "camera"
-      ]
-    },
-    {
       "id": "5816f68b59b0d536027bbbfa",
       "category": "ai",
       "source_id": "ai",
@@ -6475,25 +7028,6 @@
       "topic_id": "ai-products",
       "in_scope": true,
       "theme_ids": []
-    },
-    {
-      "id": "0e55f1de3d61e649e8088f24",
-      "category": "tech",
-      "source_id": "tech",
-      "title": "アップル、カメラソフトウェア責任者のジョン・マコーマック氏が退職 直接の後任は未指名 - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZUkVGS0Rvcy03bWJIU014UklnTzdNMVYxalRZVWRpSGxGSVZ2ejl1cU40YzNDUTRONmdQanhxOEppWmd3RGFVS3Q2ekhXOVJ4ZXhuUjlKSkl1VHdwanpKcDJteEJyQ0FMZlFvUm1DeFBCcWF2?oc=5",
-      "publisher": "BigGo ファイナンス",
-      "summary": "アップル、カメラソフトウェア責任者のジョン・マコーマック氏が退職 直接の後任は未指名 BigGo ファイナンス",
-      "published_at": "2026-11-19T18:55:00Z",
-      "collected_at": "2026-11-20T02:10:22.530698Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "tech-platform",
-      "in_scope": true,
-      "theme_ids": [
-        "camera",
-        "development"
-      ]
     },
     {
       "id": "ccf0ff6c4df736bba5f548ff",
@@ -6855,6 +7389,25 @@
       ]
     },
     {
+      "id": "0e55f1de3d61e649e8088f24",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "アップル、カメラソフトウェア責任者のジョン・マコーマック氏が退職 直接の後任は未指名 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZUkVGS0Rvcy03bWJIU014UklnTzdNMVYxalRZVWRpSGxGSVZ2ejl1cU40YzNDUTRONmdQanhxOEppWmd3RGFVS3Q2ekhXOVJ4ZXhuUjlKSkl1VHdwanpKcDJteEJyQ0FMZlFvUm1DeFBCcWF2?oc=5",
+      "publisher": "BigGo ファイナンス",
+      "summary": "アップル、カメラソフトウェア責任者のジョン・マコーマック氏が退職 直接の後任は未指名 BigGo ファイナンス",
+      "published_at": "2026-11-19T08:00:00Z",
+      "collected_at": "2026-11-20T02:10:22.530698Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera",
+        "development"
+      ]
+    },
+    {
       "id": "246c90bcae5cd08555cc1be7",
       "category": "ai",
       "source_id": "ai",
@@ -7201,6 +7754,92 @@
       ]
     },
     {
+      "id": "09473ff4c9ab5dd7ef3d8b0e",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "ＡＩカンニング、韓国厳戒 大学入試、隠しカメラ防止で服のボタンにシール - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkMnBZdFdmc0FYMWxMVHBNR3RpVDNxVk0yZC1KdmhGQnE0TjVCU0tSZW11WjNrVGI4Ri1FaU9WUTdUYV9pRzduUWx1MjRGOGUyNnFjc2ZDLUxpTmNY?oc=5",
+      "publisher": "朝日新聞",
+      "summary": "ＡＩカンニング、韓国厳戒 大学入試、隠しカメラ防止で服のボタンにシール 朝日新聞",
+      "published_at": "2026-11-19T08:00:00Z",
+      "collected_at": "2026-11-20T02:10:22.530698Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
+      "id": "bb62b1e22f01e24ec00dc567",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "親子の対話から安全行動へ ― 交通安全教育アプリを構想から実証まで一貫支援 | 事例 | ABeam Consulting - ABeam Consulting",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5Ni1Pa0c0ZTlGRDBONUdqbmpZX0RtMF95NDZGaXk5T3NXUkJINWxUZlZ6aV9IZzBWMkRveWVJRW1VeFh0dmltaUxmTWZLdFZlaTMwTUt6MnJGUQ?oc=5",
+      "publisher": "ABeam Consulting",
+      "summary": "親子の対話から安全行動へ ― 交通安全教育アプリを構想から実証まで一貫支援 | 事例 | ABeam Consulting ABeam Consulting",
+      "published_at": "2026-11-19T08:00:00Z",
+      "collected_at": "2026-11-21T02:03:29.236160Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-care",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "a143fb7d6da7f505ad7dea34",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "ソニーマーケティング：65mmシネマから次世代ライブ制作、AI・クラウドまで。クリエイターの創造力を支える最新ソリューションを体験 - PRONEWS",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RRjZEai1MRm5fcVlqQmpMVUdacmRTVGtFejdESkFIamVCMUJ4Y3UzZ0hDU2xtWTNFWFRMZXR1QUZoSW5PNFozNkhxcUtHWU81ckpFNzN3eUdvd3pYS0gyZVc5blg?oc=5",
+      "publisher": "PRONEWS",
+      "summary": "ソニーマーケティング：65mmシネマから次世代ライブ制作、AI・クラウドまで。クリエイターの創造力を支える最新ソリューションを体験 PRONEWS",
+      "published_at": "2026-11-19T08:00:00Z",
+      "collected_at": "2026-11-20T02:10:22.530698Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "28c39baa6511a2ca2a25fb50",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "「ほぼ全人類が永久に失業する」Anthropic研究者がAIの未来を予測 - ASCII.jp",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JRUY4cWZsZDYtZVJtMWRzNWNtcXN1VkNwZUdidnN4SUdzdlZmeVhFRVJnZURSaTFvZkw4NXNwdFEzRExDQ0xxSmhJTUpTNWUtUmtLZw?oc=5",
+      "publisher": "ASCII.jp",
+      "summary": "「ほぼ全人類が永久に失業する」Anthropic研究者がAIの未来を予測 ASCII.jp",
+      "published_at": "2026-11-19T08:00:00Z",
+      "collected_at": "2026-11-27T03:34:20.008398Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "0aa950c0087c10dfeb7766ce",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "PFUがファンレスエッジAIデバイスを開発、自然言語入力でAI解析機能を簡単構築：EdgeTech+ 2026 - MONOist",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDcnRGQXJiR2tQNDF1RjRxbEdZLVhfYm1HNERJUW9fRjMtak1hWU84bmhaTGJvRGdUb0F2LW5QbmtlVVhHN0IwRlpFUC1qbk1qRmVnXzAtWk1VcnlITl9vQ0xCS25ROUpwNFhaV3o5Yw?oc=5",
+      "publisher": "MONOist",
+      "summary": "PFUがファンレスエッジAIデバイスを開発、自然言語入力でAI解析機能を簡単構築：EdgeTech+ 2026 MONOist",
+      "published_at": "2026-11-19T08:00:00Z",
+      "collected_at": "2026-11-19T02:26:10.758127Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "development"
+      ]
+    },
+    {
       "id": "d94c73bdb80f89e8d7406f44",
       "category": "ai",
       "source_id": "ai",
@@ -7217,24 +7856,6 @@
       "theme_ids": [
         "models",
         "development"
-      ]
-    },
-    {
-      "id": "09473ff4c9ab5dd7ef3d8b0e",
-      "category": "tech",
-      "source_id": "tech",
-      "title": "ＡＩカンニング、韓国厳戒 大学入試、隠しカメラ防止で服のボタンにシール - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkMnBZdFdmc0FYMWxMVHBNR3RpVDNxVk0yZC1KdmhGQnE0TjVCU0tSZW11WjNrVGI4Ri1FaU9WUTdUYV9pRzduUWx1MjRGOGUyNnFjc2ZDLUxpTmNY?oc=5",
-      "publisher": "朝日新聞",
-      "summary": "ＡＩカンニング、韓国厳戒 大学入試、隠しカメラ防止で服のボタンにシール 朝日新聞",
-      "published_at": "2026-11-19T07:30:00Z",
-      "collected_at": "2026-11-20T02:10:22.530698Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "tech-platform",
-      "in_scope": true,
-      "theme_ids": [
-        "camera"
       ]
     },
     {
@@ -7305,24 +7926,6 @@
       "in_scope": true,
       "theme_ids": [
         "models"
-      ]
-    },
-    {
-      "id": "bb62b1e22f01e24ec00dc567",
-      "category": "parenting",
-      "source_id": "parenting",
-      "title": "親子の対話から安全行動へ ― 交通安全教育アプリを構想から実証まで一貫支援 | 事例 | ABeam Consulting - ABeam Consulting",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5Ni1Pa0c0ZTlGRDBONUdqbmpZX0RtMF95NDZGaXk5T3NXUkJINWxUZlZ6aV9IZzBWMkRveWVJRW1VeFh0dmltaUxmTWZLdFZlaTMwTUt6MnJGUQ?oc=5",
-      "publisher": "ABeam Consulting",
-      "summary": "親子の対話から安全行動へ ― 交通安全教育アプリを構想から実証まで一貫支援 | 事例 | ABeam Consulting ABeam Consulting",
-      "published_at": "2026-11-19T05:07:25Z",
-      "collected_at": "2026-11-21T02:03:29.236160Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "parent-care",
-      "in_scope": true,
-      "theme_ids": [
-        "education"
       ]
     },
     {
@@ -7484,22 +8087,6 @@
       "theme_ids": []
     },
     {
-      "id": "a143fb7d6da7f505ad7dea34",
-      "category": "tech",
-      "source_id": "tech",
-      "title": "ソニーマーケティング：65mmシネマから次世代ライブ制作、AI・クラウドまで。クリエイターの創造力を支える最新ソリューションを体験 - PRONEWS",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RRjZEai1MRm5fcVlqQmpMVUdacmRTVGtFejdESkFIamVCMUJ4Y3UzZ0hDU2xtWTNFWFRMZXR1QUZoSW5PNFozNkhxcUtHWU81ckpFNzN3eUdvd3pYS0gyZVc5blg?oc=5",
-      "publisher": "PRONEWS",
-      "summary": "ソニーマーケティング：65mmシネマから次世代ライブ制作、AI・クラウドまで。クリエイターの創造力を支える最新ソリューションを体験 PRONEWS",
-      "published_at": "2026-11-19T02:45:49Z",
-      "collected_at": "2026-11-20T02:10:22.530698Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "tech-platform",
-      "in_scope": true,
-      "theme_ids": []
-    },
-    {
       "id": "71674310092d74a81a4e8295",
       "category": "ai",
       "source_id": "ai",
@@ -7527,22 +8114,6 @@
       "summary": "「ほぼ全人類が永久に失業する」Anthropic研究者がAIの未来を予測（アスキー） Yahoo!ニュース",
       "published_at": "2026-11-19T02:30:00Z",
       "collected_at": "2026-11-23T01:29:08.987702Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "ai-products",
-      "in_scope": true,
-      "theme_ids": []
-    },
-    {
-      "id": "28c39baa6511a2ca2a25fb50",
-      "category": "ai",
-      "source_id": "ai",
-      "title": "「ほぼ全人類が永久に失業する」Anthropic研究者がAIの未来を予測 - ASCII.jp",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JRUY4cWZsZDYtZVJtMWRzNWNtcXN1VkNwZUdidnN4SUdzdlZmeVhFRVJnZURSaTFvZkw4NXNwdFEzRExDQ0xxSmhJTUpTNWUtUmtLZw?oc=5",
-      "publisher": "ASCII.jp",
-      "summary": "「ほぼ全人類が永久に失業する」Anthropic研究者がAIの未来を予測 ASCII.jp",
-      "published_at": "2026-11-19T02:30:00Z",
-      "collected_at": "2026-11-27T03:34:20.008398Z",
       "provider": null,
       "origin_kind": "media",
       "topic_id": "ai-products",
@@ -7844,24 +8415,6 @@
       "topic_id": "ai-products",
       "in_scope": true,
       "theme_ids": []
-    },
-    {
-      "id": "0aa950c0087c10dfeb7766ce",
-      "category": "tech",
-      "source_id": "tech",
-      "title": "PFUがファンレスエッジAIデバイスを開発、自然言語入力でAI解析機能を簡単構築：EdgeTech+ 2026 - MONOist",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDcnRGQXJiR2tQNDF1RjRxbEdZLVhfYm1HNERJUW9fRjMtak1hWU84bmhaTGJvRGdUb0F2LW5QbmtlVVhHN0IwRlpFUC1qbk1qRmVnXzAtWk1VcnlITl9vQ0xCS25ROUpwNFhaV3o5Yw?oc=5",
-      "publisher": "MONOist",
-      "summary": "PFUがファンレスエッジAIデバイスを開発、自然言語入力でAI解析機能を簡単構築：EdgeTech+ 2026 MONOist",
-      "published_at": "2026-11-18T23:30:00Z",
-      "collected_at": "2026-11-19T02:26:10.758127Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "tech-platform",
-      "in_scope": true,
-      "theme_ids": [
-        "development"
-      ]
     },
     {
       "id": "912062139d77ce940b3f5308",
@@ -8344,10 +8897,10 @@
       "id": "415b4f6f63aa2c69c9244ca2",
       "category": "tech",
       "source_id": "tech",
-      "title": "ソニーやパナ、選手捉える自動AIカメラ マイナースポーツの配信に道 - 日本経済新聞",
+      "title": "ソニーやパナソニック、選手捉える自動AIカメラ マイナースポーツの配信に道 - 日本経済新聞",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42ZDNzMmhtc0ZPeFlQekxPdHh5T1B3ZzJQRmItajZWYkxIYnE4ZjVZNS1HdDFlMnRmZ3JTWFM3VnBmdWpualVwQldwYUQzdUwzNkJvaG42UXktd2dvVXQ5MlFLUzk3Q3FXNmVWYw?oc=5",
       "publisher": "日本経済新聞",
-      "summary": "ソニーやパナ、選手捉える自動AIカメラ マイナースポーツの配信に道 日本経済新聞",
+      "summary": "ソニーやパナソニック、選手捉える自動AIカメラ マイナースポーツの配信に道 日本経済新聞",
       "published_at": "2026-11-18T08:00:00Z",
       "collected_at": "2026-11-18T21:00:07.450350Z",
       "provider": null,
@@ -8813,6 +9366,42 @@
       "in_scope": true,
       "theme_ids": [
         "development"
+      ]
+    },
+    {
+      "id": "bfe60d35a235c0c93de4708c",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "堺市にAIカメラ搭載の自動販売機4台を設置 年代・性別で観光案内を切り替え - サカイタイムズ",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nWHlWeVBuYXRtMDhCdXNKNWNuNGowcm5WaUZIMjA2MGM4RF9QTEFxV2dNQWFWMGFyNkotdXNacWNyT0VCRlBxaGhiUQ?oc=5",
+      "publisher": "サカイタイムズ",
+      "summary": "堺市にAIカメラ搭載の自動販売機4台を設置 年代・性別で観光案内を切り替え サカイタイムズ",
+      "published_at": "2026-11-18T08:00:00Z",
+      "collected_at": "2026-11-17T21:00:07.257542Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
+      "id": "31485ad961e471a25d120661",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "【探求！スマート農業】獣害対策は「毎日の見回り」と「遠隔監視」で何が変わる？ カメラ・センサー導入前後を比較 - 農業とITの未来メディア",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QYVVvdml5QjB5cGoyb3QzMklNNU5xaTJTQzJEMnk5WHNwaEVGWTVDNG51MzcxUWxVM1hwNXpQNFpILXo2dkg1bi1ZTjVBaXh4Znc?oc=5",
+      "publisher": "農業とITの未来メディア",
+      "summary": "【探求！スマート農業】獣害対策は「毎日の見回り」と「遠隔監視」で何が変わる？ カメラ・センサー導入前後を比較 農業とITの未来メディア",
+      "published_at": "2026-11-18T08:00:00Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
       ]
     },
     {
@@ -9487,6 +10076,24 @@
       ]
     },
     {
+      "id": "82414312f27304de003e9bda",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "映像制作とライブ制作を1台で パナソニック、シネマカメラ「LUMIX SHX1」 - ビジネスネットワーク",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vOWxmdUYwdWwtZmFCUW96cldnVlJQR1lsYnM2Q2hYdzJoVlNOM2FiT1RUdXA2ZmxmLUlUTXhYTW9LOHZTVGRhMmZrdjJGMlJlcDZZ?oc=5",
+      "publisher": "ビジネスネットワーク",
+      "summary": "映像制作とライブ制作を1台で パナソニック、シネマカメラ「LUMIX SHX1」 ビジネスネットワーク",
+      "published_at": "2026-11-17T22:43:15Z",
+      "collected_at": "2026-11-30T02:34:47.627949Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
       "id": "1092dcf154631148a29bc76c",
       "category": "tech",
       "source_id": "tech",
@@ -9556,24 +10163,6 @@
       "in_scope": true,
       "theme_ids": [
         "models"
-      ]
-    },
-    {
-      "id": "bfe60d35a235c0c93de4708c",
-      "category": "tech",
-      "source_id": "tech",
-      "title": "堺市にAIカメラ搭載の自動販売機4台を設置 年代・性別で観光案内を切り替え - サカイタイムズ",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nWHlWeVBuYXRtMDhCdXNKNWNuNGowcm5WaUZIMjA2MGM4RF9QTEFxV2dNQWFWMGFyNkotdXNacWNyT0VCRlBxaGhiUQ?oc=5",
-      "publisher": "サカイタイムズ",
-      "summary": "堺市にAIカメラ搭載の自動販売機4台を設置 年代・性別で観光案内を切り替え サカイタイムズ",
-      "published_at": "2026-11-17T20:30:00Z",
-      "collected_at": "2026-11-17T21:00:07.257542Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "tech-platform",
-      "in_scope": true,
-      "theme_ids": [
-        "camera"
       ]
     },
     {
@@ -15853,22 +16442,6 @@
       ]
     },
     {
-      "id": "ab77b35b14a731d08e790af0",
-      "category": "parenting",
-      "source_id": "parenting",
-      "title": "『改革』で地理的制約を「強み」へ - 文部科学省",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43SnMxMnFHMFVLc1NMNktqVXh5T2hLZ28xR2FHVDByXzNEXzU5QndJSlFyX1BUYnBxVk9hQmR5ZUR0NVpSbVNRYWNLeFYweU5Jams2OXdqdmN0Q1NEaUcw?oc=5",
-      "publisher": "文部科学省",
-      "summary": "『改革』で地理的制約を「強み」へ 文部科学省",
-      "published_at": "2026-11-11T13:21:31Z",
-      "collected_at": "2026-11-14T21:00:06.902440Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": null,
-      "in_scope": false,
-      "theme_ids": []
-    },
-    {
       "id": "8c365b379bd1579bce1fc8ad",
       "category": "ai",
       "source_id": "ai",
@@ -16200,6 +16773,22 @@
       "theme_ids": [
         "models"
       ]
+    },
+    {
+      "id": "ab77b35b14a731d08e790af0",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "『改革』で地理的制約を「強み」へ - 文部科学省",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43SnMxMnFHMFVLc1NMNktqVXh5T2hLZ28xR2FHVDByXzNEXzU5QndJSlFyX1BUYnBxVk9hQmR5ZUR0NVpSbVNRYWNLeFYweU5Jams2OXdqdmN0Q1NEaUcw?oc=5",
+      "publisher": "文部科学省",
+      "summary": "『改革』で地理的制約を「強み」へ 文部科学省",
+      "published_at": "2026-11-11T08:00:00Z",
+      "collected_at": "2026-11-14T21:00:06.902440Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": null,
+      "in_scope": false,
+      "theme_ids": []
     },
     {
       "id": "733ef6b23ceee5a21c1e4dc4",
@@ -60853,38 +61442,30 @@
   ],
   "report_history": [
     {
-      "id": "0c75a6f116b4f76f7b468091",
+      "id": "8dbdc07437707925534e094d",
       "kind": "weekly",
-      "period_start": "2026-11-23",
-      "period_end": "2026-11-29",
-      "generated_at": "2026-11-29T10:56:14.019847+09:00",
+      "period_start": "2026-11-30",
+      "period_end": "2026-12-06",
+      "generated_at": "2026-11-30T11:34:54.403670+09:00",
       "is_complete": false,
-      "article_count": 202,
+      "article_count": 9,
       "category_counts": {
-        "parenting": 75,
-        "tech": 54,
-        "ai": 73
+        "parenting": 9
       },
-      "overview": "Our results show that GPT models have intrinsic capabilities comparable to specialized models at two stages of the workflow: backbone generation, where researchers commonly use… ／ Two amateur astronomers used Codex and Astra to look for signs of planets in public telescope data. ／ Marina Petrova is CEO and cofounder of Intentful ⁠ (opens in a new window) , a lean team that helps brands make their marketing interactive,…",
+      "overview": "この期間の内容要約はまだ準備中です。収集した記事は元記事の保管庫から読めます。",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
-        "status": "partial",
-        "attempted_at": "2026-11-29T01:56:13.709503+00:00",
+        "status": "ok",
+        "attempted_at": "2026-11-30T02:34:54.229284+00:00",
         "model": null,
         "mode": "extractive",
         "new_reviews": 0,
         "updated_periods": [
           "overview",
-          "weekly",
           "monthly"
         ],
-        "errors": [
-          {
-            "article_id": "292e43c9051f388da7d11610",
-            "stage": "original_fetch"
-          }
-        ],
+        "errors": [],
         "local_codex": {
           "attempted_at": "2026-11-18T21:00:15.021788+00:00",
           "status": "partial",
@@ -60918,7 +61499,115 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-11-29T01:56:13.709503+00:00"
+        "last_success_at": "2026-11-30T02:34:54.229284+00:00"
+      },
+      "genre_briefs": [],
+      "coverage_note": "ピックアップは発表元・技術解説で内容を確認した記事です。考察は編集上の解釈で、需要の実測ではありません。未確認の記事は保管庫に残します。",
+      "topics": [
+        {
+          "id": "parent-ict",
+          "category": "parenting",
+          "label": "育児アプリ・保育ICT",
+          "words": [],
+          "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
+          "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
+          "count": 9,
+          "publisher_count": 5,
+          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
+          "evidence_ids": [
+            "8c03a1489f2ebb962fbb01ba",
+            "88e1ca7d1bf9e510625f7a6e",
+            "b65e97a5f60c7bfc7422b63d"
+          ],
+          "article_ids": [
+            "8c03a1489f2ebb962fbb01ba",
+            "68be231464b2b5511a88a5db",
+            "9d2baec63fc9cb76fc31f64b",
+            "af5fcfb83f53db692a3fc91a",
+            "88e1ca7d1bf9e510625f7a6e",
+            "6242bcdf7bb505ca8b067f4f",
+            "b65e97a5f60c7bfc7422b63d",
+            "b767c8aaf3dd4543b140491d",
+            "d639e927a3b9ef281418ad0a"
+          ]
+        }
+      ],
+      "total_topics": 1,
+      "insights": [],
+      "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
+      "article_ids": [
+        "8c03a1489f2ebb962fbb01ba",
+        "68be231464b2b5511a88a5db",
+        "9d2baec63fc9cb76fc31f64b",
+        "af5fcfb83f53db692a3fc91a",
+        "88e1ca7d1bf9e510625f7a6e",
+        "6242bcdf7bb505ca8b067f4f",
+        "b65e97a5f60c7bfc7422b63d",
+        "b767c8aaf3dd4543b140491d",
+        "d639e927a3b9ef281418ad0a"
+      ]
+    },
+    {
+      "id": "0c75a6f116b4f76f7b468091",
+      "kind": "weekly",
+      "period_start": "2026-11-23",
+      "period_end": "2026-11-29",
+      "generated_at": "2026-11-30T11:34:54.403670+09:00",
+      "is_complete": true,
+      "article_count": 217,
+      "category_counts": {
+        "tech": 58,
+        "ai": 78,
+        "parenting": 81
+      },
+      "overview": "Our results show that GPT models have intrinsic capabilities comparable to specialized models at two stages of the workflow: backbone generation, where researchers commonly use… ／ Two amateur astronomers used Codex and Astra to look for signs of planets in public telescope data. ／ Marina Petrova is CEO and cofounder of Intentful ⁠ (opens in a new window) , a lean team that helps brands make their marketing interactive,…",
+      "method": "source_checked_editorial",
+      "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
+      "summary_automation": {
+        "status": "ok",
+        "attempted_at": "2026-11-30T02:34:54.229284+00:00",
+        "model": null,
+        "mode": "extractive",
+        "new_reviews": 0,
+        "updated_periods": [
+          "overview",
+          "monthly"
+        ],
+        "errors": [],
+        "local_codex": {
+          "attempted_at": "2026-11-18T21:00:15.021788+00:00",
+          "status": "partial",
+          "new_reviews": 0,
+          "updated_periods": [
+            "overview",
+            "weekly",
+            "monthly"
+          ],
+          "errors": [
+            {
+              "article_id": "01ad89a03fac0a516de5c538",
+              "stage": "original_fetch"
+            },
+            {
+              "article_id": "02a4e4638b3a5008da396fb9",
+              "stage": "original_fetch"
+            },
+            {
+              "article_id": "5557275e69e86b656a44304c",
+              "stage": "original_fetch"
+            },
+            {
+              "article_id": "09d7a687e79b686fd63474f4",
+              "stage": "original_fetch"
+            },
+            {
+              "article_id": "c18f91e4000e285ec5a94039",
+              "stage": "original_fetch"
+            }
+          ],
+          "last_success_at": "2026-11-18T21:00:15.021788+00:00"
+        },
+        "last_success_at": "2026-11-30T02:34:54.229284+00:00"
       },
       "genre_briefs": [
         {
@@ -60978,7 +61667,7 @@
           ]
         }
       ],
-      "coverage_note": "ピックアップは発表元・技術解説で内容を確認した記事です。考察は編集上の解釈で、需要の実測ではありません。未確認の記事は保管庫に残します。 本文の自動抜粋を含みます。AI要約・翻訳ではなく、英語の原文は英語のままです。 自動作成の期間まとめは原文・要約の要点を並べたもので、横断的な考察は未作成です。 一部の記事の原文取得または要約作成に失敗しています。失敗した記事の要約は追加していません。",
+      "coverage_note": "ピックアップは発表元・技術解説で内容を確認した記事です。考察は編集上の解釈で、需要の実測ではありません。未確認の記事は保管庫に残します。 本文の自動抜粋を含みます。AI要約・翻訳ではなく、英語の原文は英語のままです。 自動作成の期間まとめは原文・要約の要点を並べたもので、横断的な考察は未作成です。",
       "topics": [
         {
           "id": "ai-products",
@@ -60987,15 +61676,17 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 58,
-          "publisher_count": 24,
+          "count": 61,
+          "publisher_count": 26,
           "summary": "Our results show that GPT models have intrinsic capabilities comparable to specialized models at two stages of the workflow: backbone generation, where researchers commonly use… Two amateur astronomers used Codex and Astra to look for signs of planets in public telescope data. Marina Petrova is CEO and cofounder of Intentful ⁠ (opens in a new window) , a lean team that helps brands make their marketing interactive,…",
           "evidence_ids": [
-            "fce3502ec2e10ae2058a8842",
-            "46dfe8262a8ecfffc0422472",
-            "7a9e3e4476fd3892cd1bb07d"
+            "45c210455f6a10beee3db894",
+            "d2f959a91e4d1713063a3c5d",
+            "46dfe8262a8ecfffc0422472"
           ],
           "article_ids": [
+            "45c210455f6a10beee3db894",
+            "d2f959a91e4d1713063a3c5d",
             "fce3502ec2e10ae2058a8842",
             "06bcc3566a18b4e99adab5c4",
             "46dfe8262a8ecfffc0422472",
@@ -61011,6 +61702,7 @@
             "e0b915c88a98e95f41f7c185",
             "2c45feab1f948275b9eae8a0",
             "bcd88b81a9a3e6903d54e95c",
+            "25f052a827ea55b56aced83d",
             "ba722690778ad2de3f724890",
             "e222330ef8f2b531205439ad",
             "10d9ae896045cd8c4eeade30",
@@ -61063,20 +61755,24 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 53,
-          "publisher_count": 42,
+          "count": 57,
+          "publisher_count": 44,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "ccfe1d53098ea73bd9468a3c",
-            "f17aafeeb0e99be655dc90b6",
-            "4f6fc9e4871316e656516025"
+            "86cfb2b135fc22ac01cd2167",
+            "fcb7ce5c6208eb8746d340b5",
+            "f17aafeeb0e99be655dc90b6"
           ],
           "article_ids": [
+            "86cfb2b135fc22ac01cd2167",
+            "fcb7ce5c6208eb8746d340b5",
             "ccfe1d53098ea73bd9468a3c",
             "f17aafeeb0e99be655dc90b6",
             "4f6fc9e4871316e656516025",
             "36b0e6dc9983e8255bf083cb",
+            "a68f2c75ff79902893e75481",
             "32722184fd87b83aaa5de24e",
+            "7b5f05ac693cb6400cd93003",
             "017644ada2d1989acd582d63",
             "b44b07a5a1d438c163345d99",
             "e180d0de4d69410be39bd283",
@@ -61134,22 +61830,28 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 64,
-          "publisher_count": 37,
+          "count": 70,
+          "publisher_count": 40,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
+            "dcc3017d3eb0dab753f72d6a",
             "7836eae29ff2522ba3f6b250",
-            "a9b8a936389389774b1a19bf",
-            "e2378623340e791977d5b66b"
+            "a9b8a936389389774b1a19bf"
           ],
           "article_ids": [
+            "dcc3017d3eb0dab753f72d6a",
             "7836eae29ff2522ba3f6b250",
             "a9b8a936389389774b1a19bf",
+            "de8cb8990b36ff0acb24c521",
             "e2378623340e791977d5b66b",
+            "babde9702a93b849db037f39",
             "bd0c9d17c726f15be92761ec",
+            "e057f9ada9f510abafb926fd",
             "6689b3492e98d82feb65262c",
+            "b528ff57955fbfdb56f98f89",
             "705f9d385b50d3faa000cf8c",
             "2e7fc42961a07eebf03c3013",
+            "1676baf76567bd97ca8ba0db",
             "cfcf08dfab55c5f4f193b126",
             "580ee7592711e380ed63c6c4",
             "9f86562f66482679218a5e2b",
@@ -61224,15 +61926,17 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 14,
+          "count": 16,
           "publisher_count": 6,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "fa3085f0b41d58ffa6aa7faf",
+            "01a3e8cab9a49e912e3a2bb6",
             "cd22d182c189075de7ce50bb",
             "1ca63d3c9d578b94c4fb6b29"
           ],
           "article_ids": [
+            "01a3e8cab9a49e912e3a2bb6",
+            "17cccd3c26a1e6c99f9bf29a",
             "fa3085f0b41d58ffa6aa7faf",
             "cd22d182c189075de7ce50bb",
             "1ca63d3c9d578b94c4fb6b29",
@@ -61310,32 +62014,46 @@
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
+        "86cfb2b135fc22ac01cd2167",
+        "45c210455f6a10beee3db894",
+        "dcc3017d3eb0dab753f72d6a",
+        "d2f959a91e4d1713063a3c5d",
+        "fcb7ce5c6208eb8746d340b5",
         "7836eae29ff2522ba3f6b250",
         "ccfe1d53098ea73bd9468a3c",
         "a9b8a936389389774b1a19bf",
         "f17aafeeb0e99be655dc90b6",
         "4f6fc9e4871316e656516025",
+        "de8cb8990b36ff0acb24c521",
         "e2378623340e791977d5b66b",
         "fce3502ec2e10ae2058a8842",
+        "babde9702a93b849db037f39",
+        "01a3e8cab9a49e912e3a2bb6",
         "0f03046e662c1ed18f1bc068",
         "bd0c9d17c726f15be92761ec",
+        "e057f9ada9f510abafb926fd",
         "36b0e6dc9983e8255bf083cb",
         "22bf21e9e86841380f0fc2c3",
+        "a68f2c75ff79902893e75481",
         "06bcc3566a18b4e99adab5c4",
         "6689b3492e98d82feb65262c",
         "32722184fd87b83aaa5de24e",
         "46dfe8262a8ecfffc0422472",
         "7a9e3e4476fd3892cd1bb07d",
+        "7b5f05ac693cb6400cd93003",
+        "b528ff57955fbfdb56f98f89",
         "017644ada2d1989acd582d63",
         "b44b07a5a1d438c163345d99",
         "89572d8e5a2c5db0e5fdbd0b",
         "e180d0de4d69410be39bd283",
         "f010ae5c003384daf7bd79ef",
+        "17cccd3c26a1e6c99f9bf29a",
         "6cff5d8c0f03616b9877004e",
         "1b66f559c967cbc48ded1d4b",
         "214d9e5f631beb6cdbc6afde",
         "705f9d385b50d3faa000cf8c",
         "2e7fc42961a07eebf03c3013",
+        "1676baf76567bd97ca8ba0db",
         "cfcf08dfab55c5f4f193b126",
         "19d6ac14652d1a061fe5da1e",
         "a4b16a625db6c74e0c347656",
@@ -61375,6 +62093,7 @@
         "45ab86b5c2bbf006cfcec2f9",
         "3871e572d724399c8d0559a9",
         "65bc8994afafb87c3a7452db",
+        "25f052a827ea55b56aced83d",
         "ba722690778ad2de3f724890",
         "e222330ef8f2b531205439ad",
         "cd22d182c189075de7ce50bb",
@@ -64768,34 +65487,28 @@
       "kind": "monthly",
       "period_start": "2026-11-01",
       "period_end": "2026-11-30",
-      "generated_at": "2026-11-29T10:56:14.019847+09:00",
+      "generated_at": "2026-11-30T11:34:54.403670+09:00",
       "is_complete": false,
-      "article_count": 1262,
+      "article_count": 1288,
       "category_counts": {
-        "parenting": 323,
-        "tech": 290,
-        "ai": 649
+        "parenting": 338,
+        "tech": 296,
+        "ai": 654
       },
       "overview": "Our results show that GPT models have intrinsic capabilities comparable to specialized models at two stages of the workflow: backbone generation, where researchers commonly use… ／ Two amateur astronomers used Codex and Astra to look for signs of planets in public telescope data. ／ Marina Petrova is CEO and cofounder of Intentful ⁠ (opens in a new window) , a lean team that helps brands make their marketing interactive,… NVIDIA and Microsoft are extending their full-stack collaboration to help organizations build, customize and deploy intelligent applications — from next-generation infrastructure on Azure to industrial… ／ NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 ／ NVIDIAはSC26で、研究者や開発者向けにDGX Spark HPC Developer Kitを発表し、販売を開始した。DGX Spark 4台をConnectX-7でリング状に直結し、ネットワークスイッチなしで合計512GBのメモリと20TBのNVMeストレージを利用できる。4台構成では材料シミュレーションのLAMMPSなどが実演され、HPC SDKの設定・実行手順書は近日公開予定とされた。 Khan Academyの中間評価機能は、一部の設問で児童・生徒にヒントを出さずに考え方を尋ね、理解と誤解を教員向けに要約する。代数と幾何の各1問を対象にした初期調査では、最初の説明に現れなかった理解が対話で確認された割合は、代数で約20％、幾何で約36％だった。対象学年と導入範囲は資料に明記されておらず、教員が評価結果に基づく推奨学習経路を確認してから児童・生徒に示す仕組みは2027〜28年に計画されている。",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
-        "status": "partial",
-        "attempted_at": "2026-11-29T01:56:13.709503+00:00",
+        "status": "ok",
+        "attempted_at": "2026-11-30T02:34:54.229284+00:00",
         "model": null,
         "mode": "extractive",
         "new_reviews": 0,
         "updated_periods": [
           "overview",
-          "weekly",
           "monthly"
         ],
-        "errors": [
-          {
-            "article_id": "292e43c9051f388da7d11610",
-            "stage": "original_fetch"
-          }
-        ],
+        "errors": [],
         "local_codex": {
           "attempted_at": "2026-11-18T21:00:15.021788+00:00",
           "status": "partial",
@@ -64829,7 +65542,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-11-29T01:56:13.709503+00:00"
+        "last_success_at": "2026-11-30T02:34:54.229284+00:00"
       },
       "genre_briefs": [
         {
@@ -65017,7 +65730,7 @@
           ]
         }
       ],
-      "coverage_note": "原文を取得してAIで作成した要約・考察を含みます。人による内容確認は未実施です。事実は元記事で確認でき、考察は仮説であり需要の実測ではありません。 本文の自動抜粋を含みます。AI要約・翻訳ではなく、英語の原文は英語のままです。 自動作成の期間まとめは原文・要約の要点を並べたもので、横断的な考察は未作成です。 一部の記事の原文取得または要約作成に失敗しています。失敗した記事の要約は追加していません。",
+      "coverage_note": "原文を取得してAIで作成した要約・考察を含みます。人による内容確認は未実施です。事実は元記事で確認でき、考察は仮説であり需要の実測ではありません。 本文の自動抜粋を含みます。AI要約・翻訳ではなく、英語の原文は英語のままです。 自動作成の期間まとめは原文・要約の要点を並べたもので、横断的な考察は未作成です。",
       "topics": [
         {
           "id": "ai-products",
@@ -65026,15 +65739,17 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 556,
-          "publisher_count": 71,
+          "count": 559,
+          "publisher_count": 72,
           "summary": "Our results show that GPT models have intrinsic capabilities comparable to specialized models at two stages of the workflow: backbone generation, where researchers commonly use… Two amateur astronomers used Codex and Astra to look for signs of planets in public telescope data. Marina Petrova is CEO and cofounder of Intentful ⁠ (opens in a new window) , a lean team that helps brands make their marketing interactive,…",
           "evidence_ids": [
-            "fce3502ec2e10ae2058a8842",
-            "46dfe8262a8ecfffc0422472",
-            "7a9e3e4476fd3892cd1bb07d"
+            "45c210455f6a10beee3db894",
+            "d2f959a91e4d1713063a3c5d",
+            "46dfe8262a8ecfffc0422472"
           ],
           "article_ids": [
+            "45c210455f6a10beee3db894",
+            "d2f959a91e4d1713063a3c5d",
             "fce3502ec2e10ae2058a8842",
             "06bcc3566a18b4e99adab5c4",
             "46dfe8262a8ecfffc0422472",
@@ -65050,6 +65765,7 @@
             "e0b915c88a98e95f41f7c185",
             "2c45feab1f948275b9eae8a0",
             "bcd88b81a9a3e6903d54e95c",
+            "25f052a827ea55b56aced83d",
             "ba722690778ad2de3f724890",
             "e222330ef8f2b531205439ad",
             "10d9ae896045cd8c4eeade30",
@@ -65099,13 +65815,13 @@
             "da9bbe1938f62a3fa6f35110",
             "e563f7f93a413b2447af1924",
             "d5c97e5a9dcca8900e6b7e25",
+            "0062901bf0fb9c98bdaf3bd2",
             "75c6d436650d326ae671491c",
             "507b2b1ea9aaf8c3a82197b4",
             "cb645d0d63ab0388dcde8cde",
             "ec731bdcae7d902e9c97d0be",
             "9a7225dc837913131a434bee",
             "681662b776787acdd414e76b",
-            "0062901bf0fb9c98bdaf3bd2",
             "527da4d5702c321d5070ec0d",
             "28ffe705c16ca16d0319cb9e",
             "43c76041e3b3c010d6059757",
@@ -65162,6 +65878,7 @@
             "6187d8431077e3d8e17a30c0",
             "d6912e9e02e7a83d1d6690f5",
             "aae1a09eafc98dd60bbe0759",
+            "28c39baa6511a2ca2a25fb50",
             "d73990e1ee1d350fc1e52b72",
             "7341496d689522a4dd78b4ac",
             "ad35b85476b53c2a1d5bf22d",
@@ -65170,7 +65887,6 @@
             "0471d34d2add65845311d1e5",
             "71674310092d74a81a4e8295",
             "bd66d178838a7bc5a484561b",
-            "28c39baa6511a2ca2a25fb50",
             "89d4486b228eb265d520e52f",
             "67e786a68e8d7f2329e715ed",
             "be366d111c34b1ab60216f6e",
@@ -65600,20 +66316,24 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 282,
-          "publisher_count": 114,
+          "count": 288,
+          "publisher_count": 118,
           "summary": "NVIDIA and Microsoft are extending their full-stack collaboration to help organizations build, customize and deploy intelligent applications — from next-generation infrastructure on Azure to industrial… NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 NVIDIAはSC26で、研究者や開発者向けにDGX Spark HPC Developer Kitを発表し、販売を開始した。DGX Spark 4台をConnectX-7でリング状に直結し、ネットワークスイッチなしで合計512GBのメモリと20TBのNVMeストレージを利用できる。4台構成では材料シミュレーションのLAMMPSなどが実演され、HPC SDKの設定・実行手順書は近日公開予定とされた。",
           "evidence_ids": [
-            "ccfe1d53098ea73bd9468a3c",
-            "f17aafeeb0e99be655dc90b6",
-            "4f6fc9e4871316e656516025"
+            "86cfb2b135fc22ac01cd2167",
+            "fcb7ce5c6208eb8746d340b5",
+            "f17aafeeb0e99be655dc90b6"
           ],
           "article_ids": [
+            "86cfb2b135fc22ac01cd2167",
+            "fcb7ce5c6208eb8746d340b5",
             "ccfe1d53098ea73bd9468a3c",
             "f17aafeeb0e99be655dc90b6",
             "4f6fc9e4871316e656516025",
             "36b0e6dc9983e8255bf083cb",
+            "a68f2c75ff79902893e75481",
             "32722184fd87b83aaa5de24e",
+            "7b5f05ac693cb6400cd93003",
             "017644ada2d1989acd582d63",
             "b44b07a5a1d438c163345d99",
             "e180d0de4d69410be39bd283",
@@ -65668,13 +66388,13 @@
             "3d74aac9e1076c8b4feb3204",
             "82c2afbc4e77b4f94e930015",
             "52ae32e713b47d66aa26bf47",
+            "eb898ec964726573bf3dfa46",
             "f52c92e35ee6c0331e38abc0",
             "e0d28f534eb052c78c62e0d0",
-            "eb898ec964726573bf3dfa46",
             "2a9c6cbf5d08757f6378de4b",
             "d97d2d9187a841e3949663f3",
-            "0e55f1de3d61e649e8088f24",
             "badda310cca07906cc76c487",
+            "0e55f1de3d61e649e8088f24",
             "f662d79d967f759b87490f41",
             "d59c44242844114f3302544b",
             "613e9b2b0acf39cd36ec1609",
@@ -65692,6 +66412,8 @@
             "daf42bf091e951d7c3b82751",
             "0bc85f6a32a826069b2ce535",
             "2752bffa97ada6f32b40ef17",
+            "bfe60d35a235c0c93de4708c",
+            "31485ad961e471a25d120661",
             "8591a5188da7d3a59fbc79a0",
             "facadc24fbc00e37e1a70fe1",
             "72fae413e5318830ebe4dd11",
@@ -65699,9 +66421,9 @@
             "dd70783217ff6dc7b447c5d7",
             "a0ffc1cad30f4bc7e984368a",
             "c8567b3a6d5e37ca070ce631",
+            "82414312f27304de003e9bda",
             "1092dcf154631148a29bc76c",
             "93d553a9ace3920c4caefc33",
-            "bfe60d35a235c0c93de4708c",
             "19a3715cb10b4cbacdae3934",
             "b999d1039407c569945129cd",
             "40b43556d99e930437e1c0ba",
@@ -65900,22 +66622,37 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 300,
-          "publisher_count": 113,
+          "count": 315,
+          "publisher_count": 118,
           "summary": "Khan Academyの中間評価機能「Explain Your Thinking」では、一部の設問に答えた児童・生徒にAIがヒントを出さずに考え方を尋ね、理解や誤解の要約を教員に示す。初期調査では、代数220件の約20％、幾何296件の約36％で、最初の説明に現れなかった理解が対話で確認された。評価結果に基づく推奨学習経路を教員が確認してから児童・生徒に示す仕組みは2027〜28年に計画されている。 Khan Academyはコロラド大学ボルダー校のPhETと提携し、理科の記事・演習内で動かせる無料シミュレーションを提供開始した。対象は中学・高校相当と大学先修課程のAPで、自然選択、熱容量、遺伝子発現、ばねの振動などを扱う。学習者は変数を操作し、データの収集・分析や設問への回答を進められる。活動は関連するNGSS、TEKS、APの基準に対応する。 Googleは、教材に沿って段階的に学習を支援するGuided LearningをGoogle Classroomで世界向けに展開開始した。教師は課題の割り当てや学習状況の把握ができる。東京大学の学生300人超を対象とした半日の統計学の無作為化比較試験では、利用群の得点上昇は8.1ポイント、通常のウェブ教材のみの群は5.3ポイントだった。",
           "evidence_ids": [
-            "7836eae29ff2522ba3f6b250",
-            "a9b8a936389389774b1a19bf",
-            "e2378623340e791977d5b66b"
+            "8c03a1489f2ebb962fbb01ba",
+            "88e1ca7d1bf9e510625f7a6e",
+            "b65e97a5f60c7bfc7422b63d"
           ],
           "article_ids": [
+            "8c03a1489f2ebb962fbb01ba",
+            "68be231464b2b5511a88a5db",
+            "9d2baec63fc9cb76fc31f64b",
+            "af5fcfb83f53db692a3fc91a",
+            "88e1ca7d1bf9e510625f7a6e",
+            "6242bcdf7bb505ca8b067f4f",
+            "b65e97a5f60c7bfc7422b63d",
+            "b767c8aaf3dd4543b140491d",
+            "d639e927a3b9ef281418ad0a",
+            "dcc3017d3eb0dab753f72d6a",
             "7836eae29ff2522ba3f6b250",
             "a9b8a936389389774b1a19bf",
+            "de8cb8990b36ff0acb24c521",
             "e2378623340e791977d5b66b",
+            "babde9702a93b849db037f39",
             "bd0c9d17c726f15be92761ec",
+            "e057f9ada9f510abafb926fd",
             "6689b3492e98d82feb65262c",
+            "b528ff57955fbfdb56f98f89",
             "705f9d385b50d3faa000cf8c",
             "2e7fc42961a07eebf03c3013",
+            "1676baf76567bd97ca8ba0db",
             "cfcf08dfab55c5f4f193b126",
             "580ee7592711e380ed63c6c4",
             "9f86562f66482679218a5e2b",
@@ -66226,15 +66963,17 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 86,
+          "count": 88,
           "publisher_count": 29,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "fa3085f0b41d58ffa6aa7faf",
+            "01a3e8cab9a49e912e3a2bb6",
             "cd22d182c189075de7ce50bb",
             "1ca63d3c9d578b94c4fb6b29"
           ],
           "article_ids": [
+            "01a3e8cab9a49e912e3a2bb6",
+            "17cccd3c26a1e6c99f9bf29a",
             "fa3085f0b41d58ffa6aa7faf",
             "cd22d182c189075de7ce50bb",
             "1ca63d3c9d578b94c4fb6b29",
@@ -66360,8 +67099,8 @@
             "ad05a8473585d666bb284d9f",
             "a24ce09274eec3e44ceadbf0",
             "821425c51daf5b33cc6b50d6",
-            "a1e5dafa1e06ece8163d7414",
             "bb62b1e22f01e24ec00dc567",
+            "a1e5dafa1e06ece8163d7414",
             "900f5e5271373dd58111fff3",
             "27406fe6c196ba4f9f9b3c6a",
             "77c32f80a91b7eced6b0ef2a",
@@ -66426,32 +67165,55 @@
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
+        "8c03a1489f2ebb962fbb01ba",
+        "68be231464b2b5511a88a5db",
+        "9d2baec63fc9cb76fc31f64b",
+        "af5fcfb83f53db692a3fc91a",
+        "88e1ca7d1bf9e510625f7a6e",
+        "6242bcdf7bb505ca8b067f4f",
+        "b65e97a5f60c7bfc7422b63d",
+        "b767c8aaf3dd4543b140491d",
+        "d639e927a3b9ef281418ad0a",
+        "86cfb2b135fc22ac01cd2167",
+        "45c210455f6a10beee3db894",
+        "dcc3017d3eb0dab753f72d6a",
+        "d2f959a91e4d1713063a3c5d",
+        "fcb7ce5c6208eb8746d340b5",
         "7836eae29ff2522ba3f6b250",
         "ccfe1d53098ea73bd9468a3c",
         "a9b8a936389389774b1a19bf",
         "f17aafeeb0e99be655dc90b6",
         "4f6fc9e4871316e656516025",
+        "de8cb8990b36ff0acb24c521",
         "e2378623340e791977d5b66b",
         "fce3502ec2e10ae2058a8842",
+        "babde9702a93b849db037f39",
+        "01a3e8cab9a49e912e3a2bb6",
         "0f03046e662c1ed18f1bc068",
         "bd0c9d17c726f15be92761ec",
+        "e057f9ada9f510abafb926fd",
         "36b0e6dc9983e8255bf083cb",
         "22bf21e9e86841380f0fc2c3",
+        "a68f2c75ff79902893e75481",
         "06bcc3566a18b4e99adab5c4",
         "6689b3492e98d82feb65262c",
         "32722184fd87b83aaa5de24e",
         "46dfe8262a8ecfffc0422472",
         "7a9e3e4476fd3892cd1bb07d",
+        "7b5f05ac693cb6400cd93003",
+        "b528ff57955fbfdb56f98f89",
         "017644ada2d1989acd582d63",
         "b44b07a5a1d438c163345d99",
         "89572d8e5a2c5db0e5fdbd0b",
         "e180d0de4d69410be39bd283",
         "f010ae5c003384daf7bd79ef",
+        "17cccd3c26a1e6c99f9bf29a",
         "6cff5d8c0f03616b9877004e",
         "1b66f559c967cbc48ded1d4b",
         "214d9e5f631beb6cdbc6afde",
         "705f9d385b50d3faa000cf8c",
         "2e7fc42961a07eebf03c3013",
+        "1676baf76567bd97ca8ba0db",
         "cfcf08dfab55c5f4f193b126",
         "19d6ac14652d1a061fe5da1e",
         "a4b16a625db6c74e0c347656",
@@ -66491,6 +67253,7 @@
         "45ab86b5c2bbf006cfcec2f9",
         "3871e572d724399c8d0559a9",
         "65bc8994afafb87c3a7452db",
+        "25f052a827ea55b56aced83d",
         "ba722690778ad2de3f724890",
         "e222330ef8f2b531205439ad",
         "cd22d182c189075de7ce50bb",
@@ -66645,15 +67408,15 @@
         "c20ed7da4e52ad96e57058d4",
         "d5c97e5a9dcca8900e6b7e25",
         "d7e9d944b10cc586f2885a59",
+        "0152c56b3b969ca05a646c2b",
+        "0062901bf0fb9c98bdaf3bd2",
         "75c6d436650d326ae671491c",
         "507b2b1ea9aaf8c3a82197b4",
-        "0152c56b3b969ca05a646c2b",
         "cb645d0d63ab0388dcde8cde",
         "f039ecc102bd7c14287e5047",
         "ec731bdcae7d902e9c97d0be",
         "9a7225dc837913131a434bee",
         "681662b776787acdd414e76b",
-        "0062901bf0fb9c98bdaf3bd2",
         "3d74aac9e1076c8b4feb3204",
         "527da4d5702c321d5070ec0d",
         "28ffe705c16ca16d0319cb9e",
@@ -66670,6 +67433,7 @@
         "33c6e923a4df2cc8dec4d2be",
         "6bd4f119ba4bda60baba2fdc",
         "6c5998795f75d3efedb852d9",
+        "eb898ec964726573bf3dfa46",
         "57e3c0d39e56108938408568",
         "d9d4121c1331f2709d17e2d8",
         "4c2824cc81bd0191afbe1fc6",
@@ -66702,7 +67466,6 @@
         "e0d28f534eb052c78c62e0d0",
         "7d00a5e142d484956d545f1b",
         "4e5e49af44b3b73063fe859d",
-        "eb898ec964726573bf3dfa46",
         "5816f68b59b0d536027bbbfa",
         "f1faac16a2b925d0d95ae17e",
         "cba3ec9513e6b0bcfacc4f09",
@@ -66711,7 +67474,6 @@
         "2a9c6cbf5d08757f6378de4b",
         "d97d2d9187a841e3949663f3",
         "9a4fa25e8c1b1e7f3f0f77ee",
-        "0e55f1de3d61e649e8088f24",
         "ccf0ff6c4df736bba5f548ff",
         "a5bdb66a050cc57bab9e27a5",
         "afdbbe083368599ef43cd6df",
@@ -66732,6 +67494,7 @@
         "9fed3d96a2199c17b3cc8602",
         "7852d93f16e0c5a1ca7fc0cb",
         "8cc1a022bdd2cd1b0180c0d8",
+        "0e55f1de3d61e649e8088f24",
         "246c90bcae5cd08555cc1be7",
         "f662d79d967f759b87490f41",
         "ce4056ea6203ae6724b59133",
@@ -66750,13 +67513,16 @@
         "b1bfcde09e3ef06b5dc7d3b4",
         "d6912e9e02e7a83d1d6690f5",
         "aae1a09eafc98dd60bbe0759",
-        "d94c73bdb80f89e8d7406f44",
         "09473ff4c9ab5dd7ef3d8b0e",
+        "bb62b1e22f01e24ec00dc567",
+        "a143fb7d6da7f505ad7dea34",
+        "28c39baa6511a2ca2a25fb50",
+        "0aa950c0087c10dfeb7766ce",
+        "d94c73bdb80f89e8d7406f44",
         "a1e5dafa1e06ece8163d7414",
         "ea82d4d8f880677ef6a09b6c",
         "3bf4cdfd8a4820b2199ec056",
         "d73990e1ee1d350fc1e52b72",
-        "bb62b1e22f01e24ec00dc567",
         "9e84ec3309ba9164611baa63",
         "7341496d689522a4dd78b4ac",
         "348a5bf04c4bf1a89eb69d36",
@@ -66765,10 +67531,8 @@
         "07f8312225007c1912bad2da",
         "3b0ba94bbf11e5934be51967",
         "0471d34d2add65845311d1e5",
-        "a143fb7d6da7f505ad7dea34",
         "71674310092d74a81a4e8295",
         "bd66d178838a7bc5a484561b",
-        "28c39baa6511a2ca2a25fb50",
         "89d4486b228eb265d520e52f",
         "67e786a68e8d7f2329e715ed",
         "be366d111c34b1ab60216f6e",
@@ -66786,7 +67550,6 @@
         "e8ae4214208663c7fb89ac14",
         "27d68da4f032181a7fd0d1e0",
         "5ffb2fad1fa906a09bf6d39b",
-        "0aa950c0087c10dfeb7766ce",
         "912062139d77ce940b3f5308",
         "b333a2aec5fc5fcd611b01b8",
         "18e1dca7f9cdf08e63fa062d",
@@ -66836,6 +67599,8 @@
         "49145ae0adfb0c615540937a",
         "3176296307c24647856a1290",
         "2752bffa97ada6f32b40ef17",
+        "bfe60d35a235c0c93de4708c",
+        "31485ad961e471a25d120661",
         "8dc908c7bba62aa57cdd386f",
         "8591a5188da7d3a59fbc79a0",
         "facadc24fbc00e37e1a70fe1",
@@ -66871,11 +67636,11 @@
         "5cc37fadd94f0f575d5b328a",
         "0b0d91cf7d089c5e2af14f6c",
         "78fba878022e3062ec0a7a43",
+        "82414312f27304de003e9bda",
         "1092dcf154631148a29bc76c",
         "78f96530513cf026c1d713b1",
         "93d553a9ace3920c4caefc33",
         "cfe73e466d5dc57a3dc738ec",
-        "bfe60d35a235c0c93de4708c",
         "1d148ca6999c57314f2796e0",
         "b5e40fae3571b438ca969dcd",
         "003181480e2fe84566d667ae",
@@ -71235,7 +72000,7 @@
       "kind": "monthly",
       "period_start": "2026-10-01",
       "period_end": "2026-10-31",
-      "generated_at": "2026-11-29T10:56:14.019847+09:00",
+      "generated_at": "2026-11-30T11:34:54.403670+09:00",
       "is_complete": true,
       "article_count": 1122,
       "category_counts": {
@@ -71247,22 +72012,16 @@
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
-        "status": "partial",
-        "attempted_at": "2026-11-29T01:56:13.709503+00:00",
+        "status": "ok",
+        "attempted_at": "2026-11-30T02:34:54.229284+00:00",
         "model": null,
         "mode": "extractive",
         "new_reviews": 0,
         "updated_periods": [
           "overview",
-          "weekly",
           "monthly"
         ],
-        "errors": [
-          {
-            "article_id": "292e43c9051f388da7d11610",
-            "stage": "original_fetch"
-          }
-        ],
+        "errors": [],
         "local_codex": {
           "attempted_at": "2026-11-18T21:00:15.021788+00:00",
           "status": "partial",
@@ -71296,7 +72055,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-11-29T01:56:13.709503+00:00"
+        "last_success_at": "2026-11-30T02:34:54.229284+00:00"
       },
       "genre_briefs": [
         {
@@ -71491,7 +72250,7 @@
           ]
         }
       ],
-      "coverage_note": "原文を取得してAIで作成した要約・考察を含みます。人による内容確認は未実施です。事実は元記事で確認でき、考察は仮説であり需要の実測ではありません。 一部の記事の原文取得または要約作成に失敗しています。失敗した記事の要約は追加していません。 収集開始は2026-10-01のため、この期間の網羅性はありません。",
+      "coverage_note": "原文を取得してAIで作成した要約・考察を含みます。人による内容確認は未実施です。事実は元記事で確認でき、考察は仮説であり需要の実測ではありません。 収集開始は2026-10-01のため、この期間の網羅性はありません。",
       "topics": [
         {
           "id": "ai-products",
@@ -76824,38 +77583,32 @@
   ],
   "reports": {
     "overview": {
-      "id": "d988d2c6715cc78809ad1a2c",
+      "id": "3ac59695d5309c5acd2fda00",
       "kind": "overview",
-      "period_start": "2026-11-23",
-      "period_end": "2026-11-29",
-      "generated_at": "2026-11-29T10:56:14.019847+09:00",
+      "period_start": "2026-11-24",
+      "period_end": "2026-11-30",
+      "generated_at": "2026-11-30T11:34:54.403670+09:00",
       "is_complete": false,
       "article_count": 202,
       "category_counts": {
-        "parenting": 75,
-        "tech": 54,
-        "ai": 73
+        "parenting": 82,
+        "tech": 51,
+        "ai": 69
       },
       "overview": "Our results show that GPT models have intrinsic capabilities comparable to specialized models at two stages of the workflow: backbone generation, where researchers commonly use… ／ Two amateur astronomers used Codex and Astra to look for signs of planets in public telescope data. ／ Marina Petrova is CEO and cofounder of Intentful ⁠ (opens in a new window) , a lean team that helps brands make their marketing interactive,…",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
-        "status": "partial",
-        "attempted_at": "2026-11-29T01:56:13.709503+00:00",
+        "status": "ok",
+        "attempted_at": "2026-11-30T02:34:54.229284+00:00",
         "model": null,
         "mode": "extractive",
         "new_reviews": 0,
         "updated_periods": [
           "overview",
-          "weekly",
           "monthly"
         ],
-        "errors": [
-          {
-            "article_id": "292e43c9051f388da7d11610",
-            "stage": "original_fetch"
-          }
-        ],
+        "errors": [],
         "local_codex": {
           "attempted_at": "2026-11-18T21:00:15.021788+00:00",
           "status": "partial",
@@ -76889,7 +77642,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-11-29T01:56:13.709503+00:00"
+        "last_success_at": "2026-11-30T02:34:54.229284+00:00"
       },
       "genre_briefs": [
         {
@@ -76949,7 +77702,7 @@
           ]
         }
       ],
-      "coverage_note": "ピックアップは発表元・技術解説で内容を確認した記事です。考察は編集上の解釈で、需要の実測ではありません。未確認の記事は保管庫に残します。 本文の自動抜粋を含みます。AI要約・翻訳ではなく、英語の原文は英語のままです。 自動作成の期間まとめは原文・要約の要点を並べたもので、横断的な考察は未作成です。 一部の記事の原文取得または要約作成に失敗しています。失敗した記事の要約は追加していません。",
+      "coverage_note": "ピックアップは発表元・技術解説で内容を確認した記事です。考察は編集上の解釈で、需要の実測ではありません。未確認の記事は保管庫に残します。 本文の自動抜粋を含みます。AI要約・翻訳ではなく、英語の原文は英語のままです。 自動作成の期間まとめは原文・要約の要点を並べたもので、横断的な考察は未作成です。",
       "topics": [
         {
           "id": "ai-products",
@@ -76958,15 +77711,17 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 58,
-          "publisher_count": 24,
+          "count": 55,
+          "publisher_count": 26,
           "summary": "Our results show that GPT models have intrinsic capabilities comparable to specialized models at two stages of the workflow: backbone generation, where researchers commonly use… Two amateur astronomers used Codex and Astra to look for signs of planets in public telescope data. Marina Petrova is CEO and cofounder of Intentful ⁠ (opens in a new window) , a lean team that helps brands make their marketing interactive,…",
           "evidence_ids": [
-            "fce3502ec2e10ae2058a8842",
-            "46dfe8262a8ecfffc0422472",
-            "7a9e3e4476fd3892cd1bb07d"
+            "45c210455f6a10beee3db894",
+            "d2f959a91e4d1713063a3c5d",
+            "46dfe8262a8ecfffc0422472"
           ],
           "article_ids": [
+            "45c210455f6a10beee3db894",
+            "d2f959a91e4d1713063a3c5d",
             "fce3502ec2e10ae2058a8842",
             "06bcc3566a18b4e99adab5c4",
             "46dfe8262a8ecfffc0422472",
@@ -76982,6 +77737,7 @@
             "e0b915c88a98e95f41f7c185",
             "2c45feab1f948275b9eae8a0",
             "bcd88b81a9a3e6903d54e95c",
+            "25f052a827ea55b56aced83d",
             "ba722690778ad2de3f724890",
             "e222330ef8f2b531205439ad",
             "10d9ae896045cd8c4eeade30",
@@ -77018,13 +77774,7 @@
             "eca45cea4cd74c4f86b86a2f",
             "10eb088edc4f9395354b9a24",
             "4d9521ed0a9ecee96a95b465",
-            "68f860f140b8c0baf4c55ffb",
-            "7bd88224efd73de2bb6f032f",
-            "6a0b47bc185f2efe7f3e74f7",
-            "a3708737d7832ea68e59f527",
-            "292e43c9051f388da7d11610",
-            "c3c5f9310d7e7d73454edbbb",
-            "3078421b3ae3ecfeb1c39587"
+            "68f860f140b8c0baf4c55ffb"
           ]
         },
         {
@@ -77034,20 +77784,24 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 53,
-          "publisher_count": 42,
+          "count": 50,
+          "publisher_count": 40,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "ccfe1d53098ea73bd9468a3c",
-            "f17aafeeb0e99be655dc90b6",
-            "4f6fc9e4871316e656516025"
+            "86cfb2b135fc22ac01cd2167",
+            "fcb7ce5c6208eb8746d340b5",
+            "f17aafeeb0e99be655dc90b6"
           ],
           "article_ids": [
+            "86cfb2b135fc22ac01cd2167",
+            "fcb7ce5c6208eb8746d340b5",
             "ccfe1d53098ea73bd9468a3c",
             "f17aafeeb0e99be655dc90b6",
             "4f6fc9e4871316e656516025",
             "36b0e6dc9983e8255bf083cb",
+            "a68f2c75ff79902893e75481",
             "32722184fd87b83aaa5de24e",
+            "7b5f05ac693cb6400cd93003",
             "017644ada2d1989acd582d63",
             "b44b07a5a1d438c163345d99",
             "e180d0de4d69410be39bd283",
@@ -77088,14 +77842,7 @@
             "c84cfa6bf7697559bdc768db",
             "36b20d91365962a30720f22f",
             "f1406693853d7b3c54b79b13",
-            "339e42dfce81cb1eda89c965",
-            "c57313485a9872d05145ef71",
-            "87c677c3ff2f6baed6f69def",
-            "e8f8adeba492c02ee9941f81",
-            "eb952a01bbd9ae5643a9f984",
-            "15e14f93f2290b4360509487",
-            "3b5838903bbdc7a2c7428c49",
-            "f02c512f1237269a99d12188"
+            "339e42dfce81cb1eda89c965"
           ]
         },
         {
@@ -77105,22 +77852,37 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 64,
+          "count": 71,
           "publisher_count": 37,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "7836eae29ff2522ba3f6b250",
-            "a9b8a936389389774b1a19bf",
-            "e2378623340e791977d5b66b"
+            "8c03a1489f2ebb962fbb01ba",
+            "88e1ca7d1bf9e510625f7a6e",
+            "b65e97a5f60c7bfc7422b63d"
           ],
           "article_ids": [
+            "8c03a1489f2ebb962fbb01ba",
+            "68be231464b2b5511a88a5db",
+            "9d2baec63fc9cb76fc31f64b",
+            "af5fcfb83f53db692a3fc91a",
+            "88e1ca7d1bf9e510625f7a6e",
+            "6242bcdf7bb505ca8b067f4f",
+            "b65e97a5f60c7bfc7422b63d",
+            "b767c8aaf3dd4543b140491d",
+            "d639e927a3b9ef281418ad0a",
+            "dcc3017d3eb0dab753f72d6a",
             "7836eae29ff2522ba3f6b250",
             "a9b8a936389389774b1a19bf",
+            "de8cb8990b36ff0acb24c521",
             "e2378623340e791977d5b66b",
+            "babde9702a93b849db037f39",
             "bd0c9d17c726f15be92761ec",
+            "e057f9ada9f510abafb926fd",
             "6689b3492e98d82feb65262c",
+            "b528ff57955fbfdb56f98f89",
             "705f9d385b50d3faa000cf8c",
             "2e7fc42961a07eebf03c3013",
+            "1676baf76567bd97ca8ba0db",
             "cfcf08dfab55c5f4f193b126",
             "580ee7592711e380ed63c6c4",
             "9f86562f66482679218a5e2b",
@@ -77169,15 +77931,7 @@
             "e632563d402fe5d587ceb410",
             "d40dedc824550357006cdb6c",
             "40bcea1befc79a4117f7f59b",
-            "8306d1098f8f980df000a1ae",
-            "20416b78b795c7dbdbe24393",
-            "f4a8dd347034dac666a98cf2",
-            "1102f620533fffd87de22d7c",
-            "07a782effda7f02645792494",
-            "9b302ff1caf8f72f6cb5611d",
-            "764ecb9d16ae50271d59ca4b",
-            "eb51451da48fd9ae26144d30",
-            "c18535bd4290bd99070b0415"
+            "8306d1098f8f980df000a1ae"
           ]
         },
         {
@@ -77195,15 +77949,17 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 14,
+          "count": 13,
           "publisher_count": 6,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "fa3085f0b41d58ffa6aa7faf",
+            "01a3e8cab9a49e912e3a2bb6",
             "cd22d182c189075de7ce50bb",
             "1ca63d3c9d578b94c4fb6b29"
           ],
           "article_ids": [
+            "01a3e8cab9a49e912e3a2bb6",
+            "17cccd3c26a1e6c99f9bf29a",
             "fa3085f0b41d58ffa6aa7faf",
             "cd22d182c189075de7ce50bb",
             "1ca63d3c9d578b94c4fb6b29",
@@ -77214,10 +77970,7 @@
             "bdf0da0edec68e5a8463f25a",
             "4d2783c84d1582b32da448a4",
             "b65e32d2365c71807ee3ca66",
-            "050dbde0c3b3438761776080",
-            "f9d10f0721842bb07809eb3e",
-            "a9abaec837df39bbc3e52285",
-            "db58989f87e1d6a1e3bc26de"
+            "050dbde0c3b3438761776080"
           ]
         },
         {
@@ -77281,32 +78034,55 @@
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
+        "8c03a1489f2ebb962fbb01ba",
+        "68be231464b2b5511a88a5db",
+        "9d2baec63fc9cb76fc31f64b",
+        "af5fcfb83f53db692a3fc91a",
+        "88e1ca7d1bf9e510625f7a6e",
+        "6242bcdf7bb505ca8b067f4f",
+        "b65e97a5f60c7bfc7422b63d",
+        "b767c8aaf3dd4543b140491d",
+        "d639e927a3b9ef281418ad0a",
+        "86cfb2b135fc22ac01cd2167",
+        "45c210455f6a10beee3db894",
+        "dcc3017d3eb0dab753f72d6a",
+        "d2f959a91e4d1713063a3c5d",
+        "fcb7ce5c6208eb8746d340b5",
         "7836eae29ff2522ba3f6b250",
         "ccfe1d53098ea73bd9468a3c",
         "a9b8a936389389774b1a19bf",
         "f17aafeeb0e99be655dc90b6",
         "4f6fc9e4871316e656516025",
+        "de8cb8990b36ff0acb24c521",
         "e2378623340e791977d5b66b",
         "fce3502ec2e10ae2058a8842",
+        "babde9702a93b849db037f39",
+        "01a3e8cab9a49e912e3a2bb6",
         "0f03046e662c1ed18f1bc068",
         "bd0c9d17c726f15be92761ec",
+        "e057f9ada9f510abafb926fd",
         "36b0e6dc9983e8255bf083cb",
         "22bf21e9e86841380f0fc2c3",
+        "a68f2c75ff79902893e75481",
         "06bcc3566a18b4e99adab5c4",
         "6689b3492e98d82feb65262c",
         "32722184fd87b83aaa5de24e",
         "46dfe8262a8ecfffc0422472",
         "7a9e3e4476fd3892cd1bb07d",
+        "7b5f05ac693cb6400cd93003",
+        "b528ff57955fbfdb56f98f89",
         "017644ada2d1989acd582d63",
         "b44b07a5a1d438c163345d99",
         "89572d8e5a2c5db0e5fdbd0b",
         "e180d0de4d69410be39bd283",
         "f010ae5c003384daf7bd79ef",
+        "17cccd3c26a1e6c99f9bf29a",
         "6cff5d8c0f03616b9877004e",
         "1b66f559c967cbc48ded1d4b",
         "214d9e5f631beb6cdbc6afde",
         "705f9d385b50d3faa000cf8c",
         "2e7fc42961a07eebf03c3013",
+        "1676baf76567bd97ca8ba0db",
         "cfcf08dfab55c5f4f193b126",
         "19d6ac14652d1a061fe5da1e",
         "a4b16a625db6c74e0c347656",
@@ -77346,6 +78122,7 @@
         "45ab86b5c2bbf006cfcec2f9",
         "3871e572d724399c8d0559a9",
         "65bc8994afafb87c3a7452db",
+        "25f052a827ea55b56aced83d",
         "ba722690778ad2de3f724890",
         "e222330ef8f2b531205439ad",
         "cd22d182c189075de7ce50bb",
@@ -77458,66 +78235,34 @@
         "ad05a8473585d666bb284d9f",
         "68f860f140b8c0baf4c55ffb",
         "050dbde0c3b3438761776080",
-        "8306d1098f8f980df000a1ae",
-        "20416b78b795c7dbdbe24393",
-        "c57313485a9872d05145ef71",
-        "7bd88224efd73de2bb6f032f",
-        "87c677c3ff2f6baed6f69def",
-        "6a0b47bc185f2efe7f3e74f7",
-        "a3708737d7832ea68e59f527",
-        "f9d10f0721842bb07809eb3e",
-        "e8f8adeba492c02ee9941f81",
-        "eb952a01bbd9ae5643a9f984",
-        "292e43c9051f388da7d11610",
-        "c3c5f9310d7e7d73454edbbb",
-        "f4a8dd347034dac666a98cf2",
-        "15e14f93f2290b4360509487",
-        "3b5838903bbdc7a2c7428c49",
-        "3078421b3ae3ecfeb1c39587",
-        "a9abaec837df39bbc3e52285",
-        "db58989f87e1d6a1e3bc26de",
-        "1102f620533fffd87de22d7c",
-        "07a782effda7f02645792494",
-        "9b302ff1caf8f72f6cb5611d",
-        "764ecb9d16ae50271d59ca4b",
-        "eb51451da48fd9ae26144d30",
-        "f02c512f1237269a99d12188",
-        "c18535bd4290bd99070b0415"
+        "8306d1098f8f980df000a1ae"
       ]
     },
     "weekly": {
-      "id": "0c75a6f116b4f76f7b468091",
+      "id": "8dbdc07437707925534e094d",
       "kind": "weekly",
-      "period_start": "2026-11-23",
-      "period_end": "2026-11-29",
-      "generated_at": "2026-11-29T10:56:14.019847+09:00",
+      "period_start": "2026-11-30",
+      "period_end": "2026-12-06",
+      "generated_at": "2026-11-30T11:34:54.403670+09:00",
       "is_complete": false,
-      "article_count": 202,
+      "article_count": 9,
       "category_counts": {
-        "parenting": 75,
-        "tech": 54,
-        "ai": 73
+        "parenting": 9
       },
-      "overview": "Our results show that GPT models have intrinsic capabilities comparable to specialized models at two stages of the workflow: backbone generation, where researchers commonly use… ／ Two amateur astronomers used Codex and Astra to look for signs of planets in public telescope data. ／ Marina Petrova is CEO and cofounder of Intentful ⁠ (opens in a new window) , a lean team that helps brands make their marketing interactive,…",
+      "overview": "この期間の内容要約はまだ準備中です。収集した記事は元記事の保管庫から読めます。",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
-        "status": "partial",
-        "attempted_at": "2026-11-29T01:56:13.709503+00:00",
+        "status": "ok",
+        "attempted_at": "2026-11-30T02:34:54.229284+00:00",
         "model": null,
         "mode": "extractive",
         "new_reviews": 0,
         "updated_periods": [
           "overview",
-          "weekly",
           "monthly"
         ],
-        "errors": [
-          {
-            "article_id": "292e43c9051f388da7d11610",
-            "stage": "original_fetch"
-          }
-        ],
+        "errors": [],
         "local_codex": {
           "attempted_at": "2026-11-18T21:00:15.021788+00:00",
           "status": "partial",
@@ -77551,215 +78296,11 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-11-29T01:56:13.709503+00:00"
+        "last_success_at": "2026-11-30T02:34:54.229284+00:00"
       },
-      "genre_briefs": [
-        {
-          "category": "ai",
-          "label": "生成AI",
-          "stories": [
-            {
-              "article_id": "c5d44da96717351baad9d9a8",
-              "category": "ai",
-              "headline": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-              "summary": "Our results show that GPT models have intrinsic capabilities comparable to specialized models at two stages of the workflow: backbone generation, where researchers commonly use…",
-              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-              "source_label": "OpenAI 公式（本文の自動抜粋）",
-              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "OpenAI",
-              "origin_kind": "official",
-              "tags": [
-                "models"
-              ],
-              "review_method": "extractive",
-              "generated_at": "2026-11-25T04:02:30.812708+00:00",
-              "published_at": "2026-11-24T13:00:00Z"
-            },
-            {
-              "article_id": "aafeddcb8f6f0d02f876f7e2",
-              "category": "ai",
-              "headline": "Searching for distant planets with Astra",
-              "summary": "Two amateur astronomers used Codex and Astra to look for signs of planets in public telescope data.",
-              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
-              "source_label": "OpenAI 公式（本文の自動抜粋）",
-              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "OpenAI",
-              "origin_kind": "official",
-              "tags": [],
-              "review_method": "extractive",
-              "generated_at": "2026-11-25T04:02:30.812708+00:00",
-              "published_at": "2026-11-24T11:00:00Z"
-            },
-            {
-              "article_id": "4d9521ed0a9ecee96a95b465",
-              "category": "ai",
-              "headline": "How Intentful uses dots to make more time for growth",
-              "summary": "Marina Petrova is CEO and cofounder of Intentful ⁠ (opens in a new window) , a lean team that helps brands make their marketing interactive,…",
-              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/business/customer-stories/intentful-dots/",
-              "source_label": "OpenAI 公式（本文の自動抜粋）",
-              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "OpenAI",
-              "origin_kind": "official",
-              "tags": [],
-              "review_method": "extractive",
-              "generated_at": "2026-11-25T04:02:30.812708+00:00",
-              "published_at": "2026-11-24T00:00:00Z"
-            }
-          ]
-        }
-      ],
-      "coverage_note": "ピックアップは発表元・技術解説で内容を確認した記事です。考察は編集上の解釈で、需要の実測ではありません。未確認の記事は保管庫に残します。 本文の自動抜粋を含みます。AI要約・翻訳ではなく、英語の原文は英語のままです。 自動作成の期間まとめは原文・要約の要点を並べたもので、横断的な考察は未作成です。 一部の記事の原文取得または要約作成に失敗しています。失敗した記事の要約は追加していません。",
+      "genre_briefs": [],
+      "coverage_note": "ピックアップは発表元・技術解説で内容を確認した記事です。考察は編集上の解釈で、需要の実測ではありません。未確認の記事は保管庫に残します。",
       "topics": [
-        {
-          "id": "ai-products",
-          "category": "ai",
-          "label": "生成AIサービス・活用の広がり",
-          "words": [],
-          "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
-          "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 58,
-          "publisher_count": 24,
-          "summary": "Our results show that GPT models have intrinsic capabilities comparable to specialized models at two stages of the workflow: backbone generation, where researchers commonly use… Two amateur astronomers used Codex and Astra to look for signs of planets in public telescope data. Marina Petrova is CEO and cofounder of Intentful ⁠ (opens in a new window) , a lean team that helps brands make their marketing interactive,…",
-          "evidence_ids": [
-            "fce3502ec2e10ae2058a8842",
-            "46dfe8262a8ecfffc0422472",
-            "7a9e3e4476fd3892cd1bb07d"
-          ],
-          "article_ids": [
-            "fce3502ec2e10ae2058a8842",
-            "06bcc3566a18b4e99adab5c4",
-            "46dfe8262a8ecfffc0422472",
-            "7a9e3e4476fd3892cd1bb07d",
-            "89572d8e5a2c5db0e5fdbd0b",
-            "f010ae5c003384daf7bd79ef",
-            "1b66f559c967cbc48ded1d4b",
-            "a4b16a625db6c74e0c347656",
-            "09a7e5a70559da06b20ebf8a",
-            "7304fc46a0855134d34b84cc",
-            "a8e22bc0cd755bbab9fae080",
-            "89834c5d56133e097d7ce2ac",
-            "e0b915c88a98e95f41f7c185",
-            "2c45feab1f948275b9eae8a0",
-            "bcd88b81a9a3e6903d54e95c",
-            "ba722690778ad2de3f724890",
-            "e222330ef8f2b531205439ad",
-            "10d9ae896045cd8c4eeade30",
-            "884015c14221a68ade702faf",
-            "fc9ef93094b7899b4d17e128",
-            "be5812131a73b60806233b85",
-            "ba65d3cc49446dabdc309c86",
-            "6743a6a24d66cf471fb0c43a",
-            "469faa36f3bb007361607c0b",
-            "405f9eea13bc033c660cf5b3",
-            "c8d459579caabf6f0bbdd60e",
-            "de91f468a5a02daac64b1c68",
-            "028fd09bee2779d4709cfa07",
-            "6ed72aaef11f52265908dd75",
-            "8382b5a2e7d2fddde2adec76",
-            "94b72d86c1d80ca8b1cd2503",
-            "fa8d81c99b4e765e3dc477af",
-            "75600ae8b25b54c39105138f",
-            "697ee35bdd4c9cec3f07b8a4",
-            "389804dac5fffbea16faa253",
-            "f2b18a9be830266efbf40d59",
-            "d9df7c78964a27d5a0461bc5",
-            "c5d44da96717351baad9d9a8",
-            "aafeddcb8f6f0d02f876f7e2",
-            "98878ac79a81eb98c6b8b3a6",
-            "082bcf5851700931bf1bd98c",
-            "bc57f55f142c289169b6c07a",
-            "4e5960fcab47d6a1af1f8c24",
-            "a8fc4a17acdf8b64a3bfc7c8",
-            "6021e5c335bee121da1a2597",
-            "e3dd8051c54af0f55fe79193",
-            "1fb58921ebeb3edd1f76c221",
-            "2f84b3d656ba9e4d9fe07ed8",
-            "eca45cea4cd74c4f86b86a2f",
-            "10eb088edc4f9395354b9a24",
-            "4d9521ed0a9ecee96a95b465",
-            "68f860f140b8c0baf4c55ffb",
-            "7bd88224efd73de2bb6f032f",
-            "6a0b47bc185f2efe7f3e74f7",
-            "a3708737d7832ea68e59f527",
-            "292e43c9051f388da7d11610",
-            "c3c5f9310d7e7d73454edbbb",
-            "3078421b3ae3ecfeb1c39587"
-          ]
-        },
-        {
-          "id": "tech-platform",
-          "category": "tech",
-          "label": "デジタル基盤・新しい技術",
-          "words": [],
-          "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
-          "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 53,
-          "publisher_count": 42,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
-          "evidence_ids": [
-            "ccfe1d53098ea73bd9468a3c",
-            "f17aafeeb0e99be655dc90b6",
-            "4f6fc9e4871316e656516025"
-          ],
-          "article_ids": [
-            "ccfe1d53098ea73bd9468a3c",
-            "f17aafeeb0e99be655dc90b6",
-            "4f6fc9e4871316e656516025",
-            "36b0e6dc9983e8255bf083cb",
-            "32722184fd87b83aaa5de24e",
-            "017644ada2d1989acd582d63",
-            "b44b07a5a1d438c163345d99",
-            "e180d0de4d69410be39bd283",
-            "214d9e5f631beb6cdbc6afde",
-            "19d6ac14652d1a061fe5da1e",
-            "260680bec39e3d8dbac36c47",
-            "28d241fa4eb1dc2d41b091c4",
-            "415e24e13fa863ca4c0342c5",
-            "3279a18452116f2118c62ced",
-            "f4898a6423b7ff291633d49d",
-            "2db55081a3f7b2b0cd91e5ad",
-            "4cce6371e2c4b5a9126916e4",
-            "45ab86b5c2bbf006cfcec2f9",
-            "65bc8994afafb87c3a7452db",
-            "7bc9d8ec7a59ee8ebefc4f7e",
-            "750b4db0bf6cda60745eebc0",
-            "d61e90adb87c4e7e26ae0e82",
-            "1d3bffe5f9482b1202336093",
-            "14462d09f6a3c8e06cdea22f",
-            "37c09ad0b61c9813e9064e6e",
-            "8d5c1efb476d4955a414c460",
-            "62c24b5e80379654832573b1",
-            "571e8b8ef57dd7f7000668fd",
-            "b6906658a64e51d16caa37ef",
-            "a1d45397c35e7dd4ef9fccfc",
-            "366bc338ec4ef1fc4c915bbe",
-            "e24bf720e9b304be75efb2f1",
-            "075eaa4ebd3f1e06ea9cb67c",
-            "833f09271c1062bd124b738b",
-            "1950eb7bcf80ebab0503db81",
-            "d3f35ec093666d38606888ee",
-            "bd54bdb87764d5c37531a32d",
-            "c2387c496352fb6daf556bf1",
-            "ef34f223322a706b6e6f6fce",
-            "a52b313e78e86a5542f05d4e",
-            "33bda59875d4bf1137292ee6",
-            "d909e6f47119c0155c867704",
-            "c84cfa6bf7697559bdc768db",
-            "36b20d91365962a30720f22f",
-            "f1406693853d7b3c54b79b13",
-            "339e42dfce81cb1eda89c965",
-            "c57313485a9872d05145ef71",
-            "87c677c3ff2f6baed6f69def",
-            "e8f8adeba492c02ee9941f81",
-            "eb952a01bbd9ae5643a9f984",
-            "15e14f93f2290b4360509487",
-            "3b5838903bbdc7a2c7428c49",
-            "f02c512f1237269a99d12188"
-          ]
-        },
         {
           "id": "parent-ict",
           "category": "parenting",
@@ -77767,384 +78308,40 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 64,
-          "publisher_count": 37,
+          "count": 9,
+          "publisher_count": 5,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "7836eae29ff2522ba3f6b250",
-            "a9b8a936389389774b1a19bf",
-            "e2378623340e791977d5b66b"
+            "8c03a1489f2ebb962fbb01ba",
+            "88e1ca7d1bf9e510625f7a6e",
+            "b65e97a5f60c7bfc7422b63d"
           ],
           "article_ids": [
-            "7836eae29ff2522ba3f6b250",
-            "a9b8a936389389774b1a19bf",
-            "e2378623340e791977d5b66b",
-            "bd0c9d17c726f15be92761ec",
-            "6689b3492e98d82feb65262c",
-            "705f9d385b50d3faa000cf8c",
-            "2e7fc42961a07eebf03c3013",
-            "cfcf08dfab55c5f4f193b126",
-            "580ee7592711e380ed63c6c4",
-            "9f86562f66482679218a5e2b",
-            "12df0d2ac4e534e15e1418c9",
-            "6777aabd566101a0433dfd9a",
-            "3efa7072931577c9d08aee28",
-            "7f36e7434a6414d0d0869df2",
-            "173bc6052f8b4e4d1c816ff2",
-            "26f16410fdc734fcc6e3d914",
-            "6235e59045d46a45d7d784f5",
-            "ca833b6d84f2320159ad29b1",
-            "a0940ad8c9f4a5df972cb548",
-            "96024f3d62cc1022ef7e6410",
-            "62f561357033903eccbea5a3",
-            "4bd6a4fb312ce1ff3f5f6c9a",
-            "493c02ccc8e2054fb7e0f0c5",
-            "ce30c3b4aefc9717c42b1f67",
-            "a540d090d86897c09c67daa9",
-            "3871e572d724399c8d0559a9",
-            "05af6c6288466b9da3b31159",
-            "04ea42ca5745647291d31f1b",
-            "40bfc43ad6e6ee4d974b92f0",
-            "1b50fa9bf6ce403b8268c746",
-            "e5be04e9d1f336272fb94946",
-            "31dd09525ee7554053e82c55",
-            "5650b24e765ae695c394552a",
-            "268882d75970f234a0b14de7",
-            "995f077d0520662b7d7e0044",
-            "3a0a2caeb6214c552f1a4562",
-            "0ea00a3a7244c295ba0b68ae",
-            "8df6b4e37d66a2546c3f68b1",
-            "5cb1341efbd05345a5713215",
-            "2701c1c2f4928695ce591565",
-            "8efc7c2fb467442d813a519b",
-            "8df615d650eee865b2fd8fe6",
-            "fe0400fce477a8fd93cda0a8",
-            "f6499e8273a2eab7616923df",
-            "37dfdbbe6ec310f93996b829",
-            "d464f049d36611f272d41e95",
-            "ea59fb279ab0d3b4d283811f",
-            "e6f664de4210157c9dfa2849",
-            "712bb7b609bdce48626b6d99",
-            "181a0f500482c89c594f68b9",
-            "7049f81dd30689d56394bf9f",
-            "1fefbc63f94edba4fd156ba0",
-            "e632563d402fe5d587ceb410",
-            "d40dedc824550357006cdb6c",
-            "40bcea1befc79a4117f7f59b",
-            "8306d1098f8f980df000a1ae",
-            "20416b78b795c7dbdbe24393",
-            "f4a8dd347034dac666a98cf2",
-            "1102f620533fffd87de22d7c",
-            "07a782effda7f02645792494",
-            "9b302ff1caf8f72f6cb5611d",
-            "764ecb9d16ae50271d59ca4b",
-            "eb51451da48fd9ae26144d30",
-            "c18535bd4290bd99070b0415"
-          ]
-        },
-        {
-          "id": "ai-agents",
-          "category": "ai",
-          "label": "AIエージェント・開発の自動化",
-          "words": [
-            "エージェント",
-            "agent",
-            "Claude Code",
-            "Codex",
-            "自動化",
-            "交渉",
-            "開発"
-          ],
-          "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
-          "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 14,
-          "publisher_count": 6,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
-          "evidence_ids": [
-            "fa3085f0b41d58ffa6aa7faf",
-            "cd22d182c189075de7ce50bb",
-            "1ca63d3c9d578b94c4fb6b29"
-          ],
-          "article_ids": [
-            "fa3085f0b41d58ffa6aa7faf",
-            "cd22d182c189075de7ce50bb",
-            "1ca63d3c9d578b94c4fb6b29",
-            "0b1f54d7aab98c1690de7299",
-            "c1295f369f8a669a87e0cf27",
-            "1b630d07b3c62e32874f2ee5",
-            "7f03692fbf4304a5fd8703a2",
-            "bdf0da0edec68e5a8463f25a",
-            "4d2783c84d1582b32da448a4",
-            "b65e32d2365c71807ee3ca66",
-            "050dbde0c3b3438761776080",
-            "f9d10f0721842bb07809eb3e",
-            "a9abaec837df39bbc3e52285",
-            "db58989f87e1d6a1e3bc26de"
-          ]
-        },
-        {
-          "id": "parent-care",
-          "category": "parenting",
-          "label": "育児相談・家族のサポート",
-          "words": [
-            "相談",
-            "支援",
-            "サポート",
-            "助産",
-            "医師",
-            "メンタル",
-            "悩み"
-          ],
-          "insight": "育児相談を扱うサービスは、回答の速さに加えて専門家へつなぐ導線を確認したい。",
-          "question": "保護者が困った時に、相談先の選択や予約の負担を減らせるか。",
-          "count": 11,
-          "publisher_count": 9,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
-          "evidence_ids": [
-            "0f03046e662c1ed18f1bc068",
-            "22bf21e9e86841380f0fc2c3",
-            "6cff5d8c0f03616b9877004e"
-          ],
-          "article_ids": [
-            "0f03046e662c1ed18f1bc068",
-            "22bf21e9e86841380f0fc2c3",
-            "6cff5d8c0f03616b9877004e",
-            "5549da43dcdacdb73058342e",
-            "39614accf133aab4b37763e0",
-            "2d1cec434a53d2d4dc303426",
-            "ba59791cdb53436f89d2598e",
-            "5c6735678ced3487f1584d7b",
-            "383e8f18c3d2ce37791522b5",
-            "67339fe9f942db4d0ab863aa",
-            "ad05a8473585d666bb284d9f"
+            "8c03a1489f2ebb962fbb01ba",
+            "68be231464b2b5511a88a5db",
+            "9d2baec63fc9cb76fc31f64b",
+            "af5fcfb83f53db692a3fc91a",
+            "88e1ca7d1bf9e510625f7a6e",
+            "6242bcdf7bb505ca8b067f4f",
+            "b65e97a5f60c7bfc7422b63d",
+            "b767c8aaf3dd4543b140491d",
+            "d639e927a3b9ef281418ad0a"
           ]
         }
       ],
-      "total_topics": 7,
-      "insights": [
-        {
-          "category": "ai",
-          "label": "生成AI：本文からの簡易まとめ",
-          "required_ids": [
-            "c5d44da96717351baad9d9a8",
-            "aafeddcb8f6f0d02f876f7e2",
-            "4d9521ed0a9ecee96a95b465"
-          ],
-          "observation": "Our results show that GPT models have intrinsic capabilities comparable to specialized models at two stages of the workflow: backbone generation, where researchers commonly use… ／ Two amateur astronomers used Codex and Astra to look for signs of planets in public telescope data. ／ Marina Petrova is CEO and cofounder of Intentful ⁠ (opens in a new window) , a lean team that helps brands make their marketing interactive,…",
-          "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
-          "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
-          "review_method": "extractive",
-          "evidence_ids": [
-            "c5d44da96717351baad9d9a8",
-            "aafeddcb8f6f0d02f876f7e2",
-            "4d9521ed0a9ecee96a95b465"
-          ]
-        }
-      ],
+      "total_topics": 1,
+      "insights": [],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
-        "7836eae29ff2522ba3f6b250",
-        "ccfe1d53098ea73bd9468a3c",
-        "a9b8a936389389774b1a19bf",
-        "f17aafeeb0e99be655dc90b6",
-        "4f6fc9e4871316e656516025",
-        "e2378623340e791977d5b66b",
-        "fce3502ec2e10ae2058a8842",
-        "0f03046e662c1ed18f1bc068",
-        "bd0c9d17c726f15be92761ec",
-        "36b0e6dc9983e8255bf083cb",
-        "22bf21e9e86841380f0fc2c3",
-        "06bcc3566a18b4e99adab5c4",
-        "6689b3492e98d82feb65262c",
-        "32722184fd87b83aaa5de24e",
-        "46dfe8262a8ecfffc0422472",
-        "7a9e3e4476fd3892cd1bb07d",
-        "017644ada2d1989acd582d63",
-        "b44b07a5a1d438c163345d99",
-        "89572d8e5a2c5db0e5fdbd0b",
-        "e180d0de4d69410be39bd283",
-        "f010ae5c003384daf7bd79ef",
-        "6cff5d8c0f03616b9877004e",
-        "1b66f559c967cbc48ded1d4b",
-        "214d9e5f631beb6cdbc6afde",
-        "705f9d385b50d3faa000cf8c",
-        "2e7fc42961a07eebf03c3013",
-        "cfcf08dfab55c5f4f193b126",
-        "19d6ac14652d1a061fe5da1e",
-        "a4b16a625db6c74e0c347656",
-        "260680bec39e3d8dbac36c47",
-        "580ee7592711e380ed63c6c4",
-        "9f86562f66482679218a5e2b",
-        "28d241fa4eb1dc2d41b091c4",
-        "12df0d2ac4e534e15e1418c9",
-        "6777aabd566101a0433dfd9a",
-        "3efa7072931577c9d08aee28",
-        "09a7e5a70559da06b20ebf8a",
-        "415e24e13fa863ca4c0342c5",
-        "7f36e7434a6414d0d0869df2",
-        "3279a18452116f2118c62ced",
-        "f4898a6423b7ff291633d49d",
-        "173bc6052f8b4e4d1c816ff2",
-        "26f16410fdc734fcc6e3d914",
-        "6235e59045d46a45d7d784f5",
-        "ca833b6d84f2320159ad29b1",
-        "5549da43dcdacdb73058342e",
-        "7304fc46a0855134d34b84cc",
-        "fa3085f0b41d58ffa6aa7faf",
-        "2db55081a3f7b2b0cd91e5ad",
-        "a0940ad8c9f4a5df972cb548",
-        "a8e22bc0cd755bbab9fae080",
-        "96024f3d62cc1022ef7e6410",
-        "62f561357033903eccbea5a3",
-        "4bd6a4fb312ce1ff3f5f6c9a",
-        "89834c5d56133e097d7ce2ac",
-        "e0b915c88a98e95f41f7c185",
-        "493c02ccc8e2054fb7e0f0c5",
-        "ce30c3b4aefc9717c42b1f67",
-        "2c45feab1f948275b9eae8a0",
-        "bcd88b81a9a3e6903d54e95c",
-        "a540d090d86897c09c67daa9",
-        "4cce6371e2c4b5a9126916e4",
-        "45ab86b5c2bbf006cfcec2f9",
-        "3871e572d724399c8d0559a9",
-        "65bc8994afafb87c3a7452db",
-        "ba722690778ad2de3f724890",
-        "e222330ef8f2b531205439ad",
-        "cd22d182c189075de7ce50bb",
-        "10d9ae896045cd8c4eeade30",
-        "884015c14221a68ade702faf",
-        "05af6c6288466b9da3b31159",
-        "04ea42ca5745647291d31f1b",
-        "7bc9d8ec7a59ee8ebefc4f7e",
-        "40bfc43ad6e6ee4d974b92f0",
-        "fc9ef93094b7899b4d17e128",
-        "be5812131a73b60806233b85",
-        "750b4db0bf6cda60745eebc0",
-        "ba65d3cc49446dabdc309c86",
-        "1b50fa9bf6ce403b8268c746",
-        "d61e90adb87c4e7e26ae0e82",
-        "e5be04e9d1f336272fb94946",
-        "31dd09525ee7554053e82c55",
-        "39614accf133aab4b37763e0",
-        "1d3bffe5f9482b1202336093",
-        "6743a6a24d66cf471fb0c43a",
-        "469faa36f3bb007361607c0b",
-        "5650b24e765ae695c394552a",
-        "405f9eea13bc033c660cf5b3",
-        "c8d459579caabf6f0bbdd60e",
-        "14462d09f6a3c8e06cdea22f",
-        "268882d75970f234a0b14de7",
-        "de91f468a5a02daac64b1c68",
-        "37c09ad0b61c9813e9064e6e",
-        "8d5c1efb476d4955a414c460",
-        "62c24b5e80379654832573b1",
-        "028fd09bee2779d4709cfa07",
-        "995f077d0520662b7d7e0044",
-        "3a0a2caeb6214c552f1a4562",
-        "571e8b8ef57dd7f7000668fd",
-        "b6906658a64e51d16caa37ef",
-        "0ea00a3a7244c295ba0b68ae",
-        "6ed72aaef11f52265908dd75",
-        "a1d45397c35e7dd4ef9fccfc",
-        "8382b5a2e7d2fddde2adec76",
-        "8df6b4e37d66a2546c3f68b1",
-        "94b72d86c1d80ca8b1cd2503",
-        "fa8d81c99b4e765e3dc477af",
-        "5cb1341efbd05345a5713215",
-        "2701c1c2f4928695ce591565",
-        "2d1cec434a53d2d4dc303426",
-        "366bc338ec4ef1fc4c915bbe",
-        "8efc7c2fb467442d813a519b",
-        "8df615d650eee865b2fd8fe6",
-        "ba59791cdb53436f89d2598e",
-        "e24bf720e9b304be75efb2f1",
-        "75600ae8b25b54c39105138f",
-        "697ee35bdd4c9cec3f07b8a4",
-        "fe0400fce477a8fd93cda0a8",
-        "f6499e8273a2eab7616923df",
-        "075eaa4ebd3f1e06ea9cb67c",
-        "37dfdbbe6ec310f93996b829",
-        "1ca63d3c9d578b94c4fb6b29",
-        "389804dac5fffbea16faa253",
-        "f2b18a9be830266efbf40d59",
-        "833f09271c1062bd124b738b",
-        "1950eb7bcf80ebab0503db81",
-        "d464f049d36611f272d41e95",
-        "ea59fb279ab0d3b4d283811f",
-        "d3f35ec093666d38606888ee",
-        "bd54bdb87764d5c37531a32d",
-        "e6f664de4210157c9dfa2849",
-        "c2387c496352fb6daf556bf1",
-        "0b1f54d7aab98c1690de7299",
-        "ef34f223322a706b6e6f6fce",
-        "d9df7c78964a27d5a0461bc5",
-        "a52b313e78e86a5542f05d4e",
-        "33bda59875d4bf1137292ee6",
-        "c5d44da96717351baad9d9a8",
-        "712bb7b609bdce48626b6d99",
-        "aafeddcb8f6f0d02f876f7e2",
-        "5c6735678ced3487f1584d7b",
-        "98878ac79a81eb98c6b8b3a6",
-        "082bcf5851700931bf1bd98c",
-        "383e8f18c3d2ce37791522b5",
-        "bc57f55f142c289169b6c07a",
-        "4e5960fcab47d6a1af1f8c24",
-        "181a0f500482c89c594f68b9",
-        "a8fc4a17acdf8b64a3bfc7c8",
-        "d909e6f47119c0155c867704",
-        "c1295f369f8a669a87e0cf27",
-        "eb7c6049d3bdf750e887ca65",
-        "6021e5c335bee121da1a2597",
-        "67339fe9f942db4d0ab863aa",
-        "1b630d07b3c62e32874f2ee5",
-        "7f03692fbf4304a5fd8703a2",
-        "c84cfa6bf7697559bdc768db",
-        "e3dd8051c54af0f55fe79193",
-        "1fb58921ebeb3edd1f76c221",
-        "7049f81dd30689d56394bf9f",
-        "2f84b3d656ba9e4d9fe07ed8",
-        "1fefbc63f94edba4fd156ba0",
-        "36b20d91365962a30720f22f",
-        "f1406693853d7b3c54b79b13",
-        "eca45cea4cd74c4f86b86a2f",
-        "e632563d402fe5d587ceb410",
-        "10eb088edc4f9395354b9a24",
-        "339e42dfce81cb1eda89c965",
-        "4d9521ed0a9ecee96a95b465",
-        "bdf0da0edec68e5a8463f25a",
-        "4d2783c84d1582b32da448a4",
-        "b65e32d2365c71807ee3ca66",
-        "d40dedc824550357006cdb6c",
-        "a5673367d90376730ba110d3",
-        "40bcea1befc79a4117f7f59b",
-        "ad05a8473585d666bb284d9f",
-        "68f860f140b8c0baf4c55ffb",
-        "050dbde0c3b3438761776080",
-        "8306d1098f8f980df000a1ae",
-        "20416b78b795c7dbdbe24393",
-        "c57313485a9872d05145ef71",
-        "7bd88224efd73de2bb6f032f",
-        "87c677c3ff2f6baed6f69def",
-        "6a0b47bc185f2efe7f3e74f7",
-        "a3708737d7832ea68e59f527",
-        "f9d10f0721842bb07809eb3e",
-        "e8f8adeba492c02ee9941f81",
-        "eb952a01bbd9ae5643a9f984",
-        "292e43c9051f388da7d11610",
-        "c3c5f9310d7e7d73454edbbb",
-        "f4a8dd347034dac666a98cf2",
-        "15e14f93f2290b4360509487",
-        "3b5838903bbdc7a2c7428c49",
-        "3078421b3ae3ecfeb1c39587",
-        "a9abaec837df39bbc3e52285",
-        "db58989f87e1d6a1e3bc26de",
-        "1102f620533fffd87de22d7c",
-        "07a782effda7f02645792494",
-        "9b302ff1caf8f72f6cb5611d",
-        "764ecb9d16ae50271d59ca4b",
-        "eb51451da48fd9ae26144d30",
-        "f02c512f1237269a99d12188",
-        "c18535bd4290bd99070b0415"
+        "8c03a1489f2ebb962fbb01ba",
+        "68be231464b2b5511a88a5db",
+        "9d2baec63fc9cb76fc31f64b",
+        "af5fcfb83f53db692a3fc91a",
+        "88e1ca7d1bf9e510625f7a6e",
+        "6242bcdf7bb505ca8b067f4f",
+        "b65e97a5f60c7bfc7422b63d",
+        "b767c8aaf3dd4543b140491d",
+        "d639e927a3b9ef281418ad0a"
       ]
     },
     "monthly": {
@@ -78152,34 +78349,28 @@
       "kind": "monthly",
       "period_start": "2026-11-01",
       "period_end": "2026-11-30",
-      "generated_at": "2026-11-29T10:56:14.019847+09:00",
+      "generated_at": "2026-11-30T11:34:54.403670+09:00",
       "is_complete": false,
-      "article_count": 1262,
+      "article_count": 1288,
       "category_counts": {
-        "parenting": 323,
-        "tech": 290,
-        "ai": 649
+        "parenting": 338,
+        "tech": 296,
+        "ai": 654
       },
       "overview": "Our results show that GPT models have intrinsic capabilities comparable to specialized models at two stages of the workflow: backbone generation, where researchers commonly use… ／ Two amateur astronomers used Codex and Astra to look for signs of planets in public telescope data. ／ Marina Petrova is CEO and cofounder of Intentful ⁠ (opens in a new window) , a lean team that helps brands make their marketing interactive,… NVIDIA and Microsoft are extending their full-stack collaboration to help organizations build, customize and deploy intelligent applications — from next-generation infrastructure on Azure to industrial… ／ NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 ／ NVIDIAはSC26で、研究者や開発者向けにDGX Spark HPC Developer Kitを発表し、販売を開始した。DGX Spark 4台をConnectX-7でリング状に直結し、ネットワークスイッチなしで合計512GBのメモリと20TBのNVMeストレージを利用できる。4台構成では材料シミュレーションのLAMMPSなどが実演され、HPC SDKの設定・実行手順書は近日公開予定とされた。 Khan Academyの中間評価機能は、一部の設問で児童・生徒にヒントを出さずに考え方を尋ね、理解と誤解を教員向けに要約する。代数と幾何の各1問を対象にした初期調査では、最初の説明に現れなかった理解が対話で確認された割合は、代数で約20％、幾何で約36％だった。対象学年と導入範囲は資料に明記されておらず、教員が評価結果に基づく推奨学習経路を確認してから児童・生徒に示す仕組みは2027〜28年に計画されている。",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
-        "status": "partial",
-        "attempted_at": "2026-11-29T01:56:13.709503+00:00",
+        "status": "ok",
+        "attempted_at": "2026-11-30T02:34:54.229284+00:00",
         "model": null,
         "mode": "extractive",
         "new_reviews": 0,
         "updated_periods": [
           "overview",
-          "weekly",
           "monthly"
         ],
-        "errors": [
-          {
-            "article_id": "292e43c9051f388da7d11610",
-            "stage": "original_fetch"
-          }
-        ],
+        "errors": [],
         "local_codex": {
           "attempted_at": "2026-11-18T21:00:15.021788+00:00",
           "status": "partial",
@@ -78213,7 +78404,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-11-29T01:56:13.709503+00:00"
+        "last_success_at": "2026-11-30T02:34:54.229284+00:00"
       },
       "genre_briefs": [
         {
@@ -78401,7 +78592,7 @@
           ]
         }
       ],
-      "coverage_note": "原文を取得してAIで作成した要約・考察を含みます。人による内容確認は未実施です。事実は元記事で確認でき、考察は仮説であり需要の実測ではありません。 本文の自動抜粋を含みます。AI要約・翻訳ではなく、英語の原文は英語のままです。 自動作成の期間まとめは原文・要約の要点を並べたもので、横断的な考察は未作成です。 一部の記事の原文取得または要約作成に失敗しています。失敗した記事の要約は追加していません。",
+      "coverage_note": "原文を取得してAIで作成した要約・考察を含みます。人による内容確認は未実施です。事実は元記事で確認でき、考察は仮説であり需要の実測ではありません。 本文の自動抜粋を含みます。AI要約・翻訳ではなく、英語の原文は英語のままです。 自動作成の期間まとめは原文・要約の要点を並べたもので、横断的な考察は未作成です。",
       "topics": [
         {
           "id": "ai-products",
@@ -78410,15 +78601,17 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 556,
-          "publisher_count": 71,
+          "count": 559,
+          "publisher_count": 72,
           "summary": "Our results show that GPT models have intrinsic capabilities comparable to specialized models at two stages of the workflow: backbone generation, where researchers commonly use… Two amateur astronomers used Codex and Astra to look for signs of planets in public telescope data. Marina Petrova is CEO and cofounder of Intentful ⁠ (opens in a new window) , a lean team that helps brands make their marketing interactive,…",
           "evidence_ids": [
-            "fce3502ec2e10ae2058a8842",
-            "46dfe8262a8ecfffc0422472",
-            "7a9e3e4476fd3892cd1bb07d"
+            "45c210455f6a10beee3db894",
+            "d2f959a91e4d1713063a3c5d",
+            "46dfe8262a8ecfffc0422472"
           ],
           "article_ids": [
+            "45c210455f6a10beee3db894",
+            "d2f959a91e4d1713063a3c5d",
             "fce3502ec2e10ae2058a8842",
             "06bcc3566a18b4e99adab5c4",
             "46dfe8262a8ecfffc0422472",
@@ -78434,6 +78627,7 @@
             "e0b915c88a98e95f41f7c185",
             "2c45feab1f948275b9eae8a0",
             "bcd88b81a9a3e6903d54e95c",
+            "25f052a827ea55b56aced83d",
             "ba722690778ad2de3f724890",
             "e222330ef8f2b531205439ad",
             "10d9ae896045cd8c4eeade30",
@@ -78483,13 +78677,13 @@
             "da9bbe1938f62a3fa6f35110",
             "e563f7f93a413b2447af1924",
             "d5c97e5a9dcca8900e6b7e25",
+            "0062901bf0fb9c98bdaf3bd2",
             "75c6d436650d326ae671491c",
             "507b2b1ea9aaf8c3a82197b4",
             "cb645d0d63ab0388dcde8cde",
             "ec731bdcae7d902e9c97d0be",
             "9a7225dc837913131a434bee",
             "681662b776787acdd414e76b",
-            "0062901bf0fb9c98bdaf3bd2",
             "527da4d5702c321d5070ec0d",
             "28ffe705c16ca16d0319cb9e",
             "43c76041e3b3c010d6059757",
@@ -78546,6 +78740,7 @@
             "6187d8431077e3d8e17a30c0",
             "d6912e9e02e7a83d1d6690f5",
             "aae1a09eafc98dd60bbe0759",
+            "28c39baa6511a2ca2a25fb50",
             "d73990e1ee1d350fc1e52b72",
             "7341496d689522a4dd78b4ac",
             "ad35b85476b53c2a1d5bf22d",
@@ -78554,7 +78749,6 @@
             "0471d34d2add65845311d1e5",
             "71674310092d74a81a4e8295",
             "bd66d178838a7bc5a484561b",
-            "28c39baa6511a2ca2a25fb50",
             "89d4486b228eb265d520e52f",
             "67e786a68e8d7f2329e715ed",
             "be366d111c34b1ab60216f6e",
@@ -78984,20 +79178,24 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 282,
-          "publisher_count": 114,
+          "count": 288,
+          "publisher_count": 118,
           "summary": "NVIDIA and Microsoft are extending their full-stack collaboration to help organizations build, customize and deploy intelligent applications — from next-generation infrastructure on Azure to industrial… NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 NVIDIAはSC26で、研究者や開発者向けにDGX Spark HPC Developer Kitを発表し、販売を開始した。DGX Spark 4台をConnectX-7でリング状に直結し、ネットワークスイッチなしで合計512GBのメモリと20TBのNVMeストレージを利用できる。4台構成では材料シミュレーションのLAMMPSなどが実演され、HPC SDKの設定・実行手順書は近日公開予定とされた。",
           "evidence_ids": [
-            "ccfe1d53098ea73bd9468a3c",
-            "f17aafeeb0e99be655dc90b6",
-            "4f6fc9e4871316e656516025"
+            "86cfb2b135fc22ac01cd2167",
+            "fcb7ce5c6208eb8746d340b5",
+            "f17aafeeb0e99be655dc90b6"
           ],
           "article_ids": [
+            "86cfb2b135fc22ac01cd2167",
+            "fcb7ce5c6208eb8746d340b5",
             "ccfe1d53098ea73bd9468a3c",
             "f17aafeeb0e99be655dc90b6",
             "4f6fc9e4871316e656516025",
             "36b0e6dc9983e8255bf083cb",
+            "a68f2c75ff79902893e75481",
             "32722184fd87b83aaa5de24e",
+            "7b5f05ac693cb6400cd93003",
             "017644ada2d1989acd582d63",
             "b44b07a5a1d438c163345d99",
             "e180d0de4d69410be39bd283",
@@ -79052,13 +79250,13 @@
             "3d74aac9e1076c8b4feb3204",
             "82c2afbc4e77b4f94e930015",
             "52ae32e713b47d66aa26bf47",
+            "eb898ec964726573bf3dfa46",
             "f52c92e35ee6c0331e38abc0",
             "e0d28f534eb052c78c62e0d0",
-            "eb898ec964726573bf3dfa46",
             "2a9c6cbf5d08757f6378de4b",
             "d97d2d9187a841e3949663f3",
-            "0e55f1de3d61e649e8088f24",
             "badda310cca07906cc76c487",
+            "0e55f1de3d61e649e8088f24",
             "f662d79d967f759b87490f41",
             "d59c44242844114f3302544b",
             "613e9b2b0acf39cd36ec1609",
@@ -79076,6 +79274,8 @@
             "daf42bf091e951d7c3b82751",
             "0bc85f6a32a826069b2ce535",
             "2752bffa97ada6f32b40ef17",
+            "bfe60d35a235c0c93de4708c",
+            "31485ad961e471a25d120661",
             "8591a5188da7d3a59fbc79a0",
             "facadc24fbc00e37e1a70fe1",
             "72fae413e5318830ebe4dd11",
@@ -79083,9 +79283,9 @@
             "dd70783217ff6dc7b447c5d7",
             "a0ffc1cad30f4bc7e984368a",
             "c8567b3a6d5e37ca070ce631",
+            "82414312f27304de003e9bda",
             "1092dcf154631148a29bc76c",
             "93d553a9ace3920c4caefc33",
-            "bfe60d35a235c0c93de4708c",
             "19a3715cb10b4cbacdae3934",
             "b999d1039407c569945129cd",
             "40b43556d99e930437e1c0ba",
@@ -79284,22 +79484,37 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 300,
-          "publisher_count": 113,
+          "count": 315,
+          "publisher_count": 118,
           "summary": "Khan Academyの中間評価機能「Explain Your Thinking」では、一部の設問に答えた児童・生徒にAIがヒントを出さずに考え方を尋ね、理解や誤解の要約を教員に示す。初期調査では、代数220件の約20％、幾何296件の約36％で、最初の説明に現れなかった理解が対話で確認された。評価結果に基づく推奨学習経路を教員が確認してから児童・生徒に示す仕組みは2027〜28年に計画されている。 Khan Academyはコロラド大学ボルダー校のPhETと提携し、理科の記事・演習内で動かせる無料シミュレーションを提供開始した。対象は中学・高校相当と大学先修課程のAPで、自然選択、熱容量、遺伝子発現、ばねの振動などを扱う。学習者は変数を操作し、データの収集・分析や設問への回答を進められる。活動は関連するNGSS、TEKS、APの基準に対応する。 Googleは、教材に沿って段階的に学習を支援するGuided LearningをGoogle Classroomで世界向けに展開開始した。教師は課題の割り当てや学習状況の把握ができる。東京大学の学生300人超を対象とした半日の統計学の無作為化比較試験では、利用群の得点上昇は8.1ポイント、通常のウェブ教材のみの群は5.3ポイントだった。",
           "evidence_ids": [
-            "7836eae29ff2522ba3f6b250",
-            "a9b8a936389389774b1a19bf",
-            "e2378623340e791977d5b66b"
+            "8c03a1489f2ebb962fbb01ba",
+            "88e1ca7d1bf9e510625f7a6e",
+            "b65e97a5f60c7bfc7422b63d"
           ],
           "article_ids": [
+            "8c03a1489f2ebb962fbb01ba",
+            "68be231464b2b5511a88a5db",
+            "9d2baec63fc9cb76fc31f64b",
+            "af5fcfb83f53db692a3fc91a",
+            "88e1ca7d1bf9e510625f7a6e",
+            "6242bcdf7bb505ca8b067f4f",
+            "b65e97a5f60c7bfc7422b63d",
+            "b767c8aaf3dd4543b140491d",
+            "d639e927a3b9ef281418ad0a",
+            "dcc3017d3eb0dab753f72d6a",
             "7836eae29ff2522ba3f6b250",
             "a9b8a936389389774b1a19bf",
+            "de8cb8990b36ff0acb24c521",
             "e2378623340e791977d5b66b",
+            "babde9702a93b849db037f39",
             "bd0c9d17c726f15be92761ec",
+            "e057f9ada9f510abafb926fd",
             "6689b3492e98d82feb65262c",
+            "b528ff57955fbfdb56f98f89",
             "705f9d385b50d3faa000cf8c",
             "2e7fc42961a07eebf03c3013",
+            "1676baf76567bd97ca8ba0db",
             "cfcf08dfab55c5f4f193b126",
             "580ee7592711e380ed63c6c4",
             "9f86562f66482679218a5e2b",
@@ -79610,15 +79825,17 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 86,
+          "count": 88,
           "publisher_count": 29,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "fa3085f0b41d58ffa6aa7faf",
+            "01a3e8cab9a49e912e3a2bb6",
             "cd22d182c189075de7ce50bb",
             "1ca63d3c9d578b94c4fb6b29"
           ],
           "article_ids": [
+            "01a3e8cab9a49e912e3a2bb6",
+            "17cccd3c26a1e6c99f9bf29a",
             "fa3085f0b41d58ffa6aa7faf",
             "cd22d182c189075de7ce50bb",
             "1ca63d3c9d578b94c4fb6b29",
@@ -79744,8 +79961,8 @@
             "ad05a8473585d666bb284d9f",
             "a24ce09274eec3e44ceadbf0",
             "821425c51daf5b33cc6b50d6",
-            "a1e5dafa1e06ece8163d7414",
             "bb62b1e22f01e24ec00dc567",
+            "a1e5dafa1e06ece8163d7414",
             "900f5e5271373dd58111fff3",
             "27406fe6c196ba4f9f9b3c6a",
             "77c32f80a91b7eced6b0ef2a",
@@ -79810,32 +80027,55 @@
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
+        "8c03a1489f2ebb962fbb01ba",
+        "68be231464b2b5511a88a5db",
+        "9d2baec63fc9cb76fc31f64b",
+        "af5fcfb83f53db692a3fc91a",
+        "88e1ca7d1bf9e510625f7a6e",
+        "6242bcdf7bb505ca8b067f4f",
+        "b65e97a5f60c7bfc7422b63d",
+        "b767c8aaf3dd4543b140491d",
+        "d639e927a3b9ef281418ad0a",
+        "86cfb2b135fc22ac01cd2167",
+        "45c210455f6a10beee3db894",
+        "dcc3017d3eb0dab753f72d6a",
+        "d2f959a91e4d1713063a3c5d",
+        "fcb7ce5c6208eb8746d340b5",
         "7836eae29ff2522ba3f6b250",
         "ccfe1d53098ea73bd9468a3c",
         "a9b8a936389389774b1a19bf",
         "f17aafeeb0e99be655dc90b6",
         "4f6fc9e4871316e656516025",
+        "de8cb8990b36ff0acb24c521",
         "e2378623340e791977d5b66b",
         "fce3502ec2e10ae2058a8842",
+        "babde9702a93b849db037f39",
+        "01a3e8cab9a49e912e3a2bb6",
         "0f03046e662c1ed18f1bc068",
         "bd0c9d17c726f15be92761ec",
+        "e057f9ada9f510abafb926fd",
         "36b0e6dc9983e8255bf083cb",
         "22bf21e9e86841380f0fc2c3",
+        "a68f2c75ff79902893e75481",
         "06bcc3566a18b4e99adab5c4",
         "6689b3492e98d82feb65262c",
         "32722184fd87b83aaa5de24e",
         "46dfe8262a8ecfffc0422472",
         "7a9e3e4476fd3892cd1bb07d",
+        "7b5f05ac693cb6400cd93003",
+        "b528ff57955fbfdb56f98f89",
         "017644ada2d1989acd582d63",
         "b44b07a5a1d438c163345d99",
         "89572d8e5a2c5db0e5fdbd0b",
         "e180d0de4d69410be39bd283",
         "f010ae5c003384daf7bd79ef",
+        "17cccd3c26a1e6c99f9bf29a",
         "6cff5d8c0f03616b9877004e",
         "1b66f559c967cbc48ded1d4b",
         "214d9e5f631beb6cdbc6afde",
         "705f9d385b50d3faa000cf8c",
         "2e7fc42961a07eebf03c3013",
+        "1676baf76567bd97ca8ba0db",
         "cfcf08dfab55c5f4f193b126",
         "19d6ac14652d1a061fe5da1e",
         "a4b16a625db6c74e0c347656",
@@ -79875,6 +80115,7 @@
         "45ab86b5c2bbf006cfcec2f9",
         "3871e572d724399c8d0559a9",
         "65bc8994afafb87c3a7452db",
+        "25f052a827ea55b56aced83d",
         "ba722690778ad2de3f724890",
         "e222330ef8f2b531205439ad",
         "cd22d182c189075de7ce50bb",
@@ -80029,15 +80270,15 @@
         "c20ed7da4e52ad96e57058d4",
         "d5c97e5a9dcca8900e6b7e25",
         "d7e9d944b10cc586f2885a59",
+        "0152c56b3b969ca05a646c2b",
+        "0062901bf0fb9c98bdaf3bd2",
         "75c6d436650d326ae671491c",
         "507b2b1ea9aaf8c3a82197b4",
-        "0152c56b3b969ca05a646c2b",
         "cb645d0d63ab0388dcde8cde",
         "f039ecc102bd7c14287e5047",
         "ec731bdcae7d902e9c97d0be",
         "9a7225dc837913131a434bee",
         "681662b776787acdd414e76b",
-        "0062901bf0fb9c98bdaf3bd2",
         "3d74aac9e1076c8b4feb3204",
         "527da4d5702c321d5070ec0d",
         "28ffe705c16ca16d0319cb9e",
@@ -80054,6 +80295,7 @@
         "33c6e923a4df2cc8dec4d2be",
         "6bd4f119ba4bda60baba2fdc",
         "6c5998795f75d3efedb852d9",
+        "eb898ec964726573bf3dfa46",
         "57e3c0d39e56108938408568",
         "d9d4121c1331f2709d17e2d8",
         "4c2824cc81bd0191afbe1fc6",
@@ -80086,7 +80328,6 @@
         "e0d28f534eb052c78c62e0d0",
         "7d00a5e142d484956d545f1b",
         "4e5e49af44b3b73063fe859d",
-        "eb898ec964726573bf3dfa46",
         "5816f68b59b0d536027bbbfa",
         "f1faac16a2b925d0d95ae17e",
         "cba3ec9513e6b0bcfacc4f09",
@@ -80095,7 +80336,6 @@
         "2a9c6cbf5d08757f6378de4b",
         "d97d2d9187a841e3949663f3",
         "9a4fa25e8c1b1e7f3f0f77ee",
-        "0e55f1de3d61e649e8088f24",
         "ccf0ff6c4df736bba5f548ff",
         "a5bdb66a050cc57bab9e27a5",
         "afdbbe083368599ef43cd6df",
@@ -80116,6 +80356,7 @@
         "9fed3d96a2199c17b3cc8602",
         "7852d93f16e0c5a1ca7fc0cb",
         "8cc1a022bdd2cd1b0180c0d8",
+        "0e55f1de3d61e649e8088f24",
         "246c90bcae5cd08555cc1be7",
         "f662d79d967f759b87490f41",
         "ce4056ea6203ae6724b59133",
@@ -80134,13 +80375,16 @@
         "b1bfcde09e3ef06b5dc7d3b4",
         "d6912e9e02e7a83d1d6690f5",
         "aae1a09eafc98dd60bbe0759",
-        "d94c73bdb80f89e8d7406f44",
         "09473ff4c9ab5dd7ef3d8b0e",
+        "bb62b1e22f01e24ec00dc567",
+        "a143fb7d6da7f505ad7dea34",
+        "28c39baa6511a2ca2a25fb50",
+        "0aa950c0087c10dfeb7766ce",
+        "d94c73bdb80f89e8d7406f44",
         "a1e5dafa1e06ece8163d7414",
         "ea82d4d8f880677ef6a09b6c",
         "3bf4cdfd8a4820b2199ec056",
         "d73990e1ee1d350fc1e52b72",
-        "bb62b1e22f01e24ec00dc567",
         "9e84ec3309ba9164611baa63",
         "7341496d689522a4dd78b4ac",
         "348a5bf04c4bf1a89eb69d36",
@@ -80149,10 +80393,8 @@
         "07f8312225007c1912bad2da",
         "3b0ba94bbf11e5934be51967",
         "0471d34d2add65845311d1e5",
-        "a143fb7d6da7f505ad7dea34",
         "71674310092d74a81a4e8295",
         "bd66d178838a7bc5a484561b",
-        "28c39baa6511a2ca2a25fb50",
         "89d4486b228eb265d520e52f",
         "67e786a68e8d7f2329e715ed",
         "be366d111c34b1ab60216f6e",
@@ -80170,7 +80412,6 @@
         "e8ae4214208663c7fb89ac14",
         "27d68da4f032181a7fd0d1e0",
         "5ffb2fad1fa906a09bf6d39b",
-        "0aa950c0087c10dfeb7766ce",
         "912062139d77ce940b3f5308",
         "b333a2aec5fc5fcd611b01b8",
         "18e1dca7f9cdf08e63fa062d",
@@ -80220,6 +80461,8 @@
         "49145ae0adfb0c615540937a",
         "3176296307c24647856a1290",
         "2752bffa97ada6f32b40ef17",
+        "bfe60d35a235c0c93de4708c",
+        "31485ad961e471a25d120661",
         "8dc908c7bba62aa57cdd386f",
         "8591a5188da7d3a59fbc79a0",
         "facadc24fbc00e37e1a70fe1",
@@ -80255,11 +80498,11 @@
         "5cc37fadd94f0f575d5b328a",
         "0b0d91cf7d089c5e2af14f6c",
         "78fba878022e3062ec0a7a43",
+        "82414312f27304de003e9bda",
         "1092dcf154631148a29bc76c",
         "78f96530513cf026c1d713b1",
         "93d553a9ace3920c4caefc33",
         "cfe73e466d5dc57a3dc738ec",
-        "bfe60d35a235c0c93de4708c",
         "1d148ca6999c57314f2796e0",
         "b5e40fae3571b438ca969dcd",
         "003181480e2fe84566d667ae",
@@ -81075,24 +81318,18 @@
       ]
     }
   },
-  "report_updated_at": "2026-11-29T10:56:14.019847+09:00",
+  "report_updated_at": "2026-11-30T11:34:54.403670+09:00",
   "editorial_generation": {
-    "status": "partial",
-    "attempted_at": "2026-11-29T01:56:13.709503+00:00",
+    "status": "ok",
+    "attempted_at": "2026-11-30T02:34:54.229284+00:00",
     "model": null,
     "mode": "extractive",
     "new_reviews": 0,
     "updated_periods": [
       "overview",
-      "weekly",
       "monthly"
     ],
-    "errors": [
-      {
-        "article_id": "292e43c9051f388da7d11610",
-        "stage": "original_fetch"
-      }
-    ],
+    "errors": [],
     "local_codex": {
       "attempted_at": "2026-11-18T21:00:15.021788+00:00",
       "status": "partial",
@@ -81126,7 +81363,7 @@
       ],
       "last_success_at": "2026-11-18T21:00:15.021788+00:00"
     },
-    "last_success_at": "2026-11-29T01:56:13.709503+00:00"
+    "last_success_at": "2026-11-30T02:34:54.229284+00:00"
   },
   "topic_definitions": [
     {
@@ -81640,11 +81877,11 @@
     ]
   },
   "picks": [
-    "fce3502ec2e10ae2058a8842",
-    "06bcc3566a18b4e99adab5c4",
-    "ccfe1d53098ea73bd9468a3c",
-    "f17aafeeb0e99be655dc90b6",
-    "7836eae29ff2522ba3f6b250",
-    "a9b8a936389389774b1a19bf"
+    "45c210455f6a10beee3db894",
+    "d2f959a91e4d1713063a3c5d",
+    "86cfb2b135fc22ac01cd2167",
+    "fcb7ce5c6208eb8746d340b5",
+    "8c03a1489f2ebb962fbb01ba",
+    "68be231464b2b5511a88a5db"
   ]
 }
