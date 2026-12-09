@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T07:01:35.876346Z",
-  "last_attempt_at": "2026-12-08T07:01:35.876346Z",
+  "updated_at": "2026-12-09T05:25:57.675424Z",
+  "last_attempt_at": "2026-12-09T05:25:57.675424Z",
   "schedule": {
     "timezone": "Asia/Tokyo",
     "time": "06:00"
@@ -14,7 +14,7 @@
       "category": "ai",
       "status": "ok",
       "count": 60,
-      "checked_at": "2026-12-08T07:01:35.876346Z",
+      "checked_at": "2026-12-09T05:25:57.675424Z",
       "provider": "OpenAI",
       "origin_kind": "official",
       "url": "https://openai.com/news/rss.xml"
@@ -25,7 +25,7 @@
       "category": "ai",
       "status": "ok",
       "count": 12,
-      "checked_at": "2026-12-08T07:01:35.876346Z",
+      "checked_at": "2026-12-09T05:25:57.675424Z",
       "provider": "Anthropic",
       "origin_kind": "official",
       "url": "https://www.anthropic.com/news"
@@ -36,7 +36,7 @@
       "category": "ai",
       "status": "error",
       "error": "Official index contains no matching article links",
-      "checked_at": "2026-12-08T07:01:35.876346Z",
+      "checked_at": "2026-12-09T05:25:57.675424Z",
       "provider": "Google / Gemini",
       "origin_kind": "official",
       "url": "https://blog.google/innovation-and-ai/"
@@ -47,7 +47,7 @@
       "category": "ai",
       "status": "ok",
       "count": 46,
-      "checked_at": "2026-12-08T07:01:35.876346Z",
+      "checked_at": "2026-12-09T05:25:57.675424Z",
       "provider": "DeepSeek",
       "origin_kind": "official",
       "url": "https://api-docs.deepseek.com/updates/"
@@ -58,7 +58,7 @@
       "category": "ai",
       "status": "ok",
       "count": 10,
-      "checked_at": "2026-12-08T07:01:35.876346Z",
+      "checked_at": "2026-12-09T05:25:57.675424Z",
       "provider": "Kimi / Moonshot",
       "origin_kind": "official",
       "url": "https://forum.moonshot.ai/c/announcement/5.rss"
@@ -69,7 +69,7 @@
       "category": "ai",
       "status": "error",
       "error": "Feed redirected outside official domain",
-      "checked_at": "2026-12-08T07:01:35.876346Z",
+      "checked_at": "2026-12-09T05:25:57.675424Z",
       "provider": "xAI / Grok",
       "origin_kind": "official",
       "url": "https://x.ai/news"
@@ -80,7 +80,7 @@
       "category": "ai",
       "status": "ok",
       "count": 12,
-      "checked_at": "2026-12-08T07:01:35.876346Z",
+      "checked_at": "2026-12-09T05:25:57.675424Z",
       "provider": "Mistral",
       "origin_kind": "official",
       "url": "https://mistral.ai/news/"
@@ -91,7 +91,7 @@
       "category": "tech",
       "status": "ok",
       "count": 10,
-      "checked_at": "2026-12-08T07:01:35.876346Z",
+      "checked_at": "2026-12-09T05:25:57.675424Z",
       "provider": "Microsoft",
       "origin_kind": "official",
       "url": "https://devblogs.microsoft.com/commandline/feed/"
@@ -102,7 +102,7 @@
       "category": "tech",
       "status": "ok",
       "count": 18,
-      "checked_at": "2026-12-08T07:01:35.876346Z",
+      "checked_at": "2026-12-09T05:25:57.675424Z",
       "provider": "NVIDIA",
       "origin_kind": "official",
       "url": "https://blogs.nvidia.com/feed/"
@@ -113,7 +113,7 @@
       "category": "tech",
       "status": "ok",
       "count": 12,
-      "checked_at": "2026-12-08T07:01:35.876346Z",
+      "checked_at": "2026-12-09T05:25:57.675424Z",
       "provider": "Sony",
       "origin_kind": "official",
       "url": "https://www.sony-semicon.com/ja/news/index.html"
@@ -124,7 +124,7 @@
       "category": "parenting",
       "status": "ok",
       "count": 20,
-      "checked_at": "2026-12-08T07:01:35.876346Z",
+      "checked_at": "2026-12-09T05:25:57.675424Z",
       "provider": "Google for Education",
       "origin_kind": "official",
       "url": "https://blog.google/products-and-platforms/products/education/rss/"
@@ -135,7 +135,7 @@
       "category": "parenting",
       "status": "ok",
       "count": 10,
-      "checked_at": "2026-12-08T07:01:35.876346Z",
+      "checked_at": "2026-12-09T05:25:57.675424Z",
       "provider": "Khan Academy",
       "origin_kind": "official",
       "url": "https://blog.khanacademy.org/feed/"
@@ -146,7 +146,7 @@
       "category": "ai",
       "status": "ok",
       "count": 60,
-      "checked_at": "2026-12-08T07:01:35.876346Z",
+      "checked_at": "2026-12-09T05:25:57.675424Z",
       "provider": null,
       "origin_kind": "media",
       "url": "https://news.google.com/rss/search?q=OpenAI+OR+Anthropic+OR+Gemini+OR+DeepSeek+OR+Kimi+OR+Qwen+OR+Mistral+when%3A14d&hl=ja&gl=JP&ceid=JP%3Aja"
@@ -157,7 +157,7 @@
       "category": "tech",
       "status": "ok",
       "count": 60,
-      "checked_at": "2026-12-08T07:01:35.876346Z",
+      "checked_at": "2026-12-09T05:25:57.675424Z",
       "provider": null,
       "origin_kind": "media",
       "url": "https://news.google.com/rss/search?q=%28%E3%82%AB%E3%83%A1%E3%83%A9+OR+%E7%94%BB%E5%83%8F%E8%AA%8D%E8%AD%98+OR+computer-use+OR+%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%A6%E3%83%BC%E3%82%B9+OR+%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88+OR+%E9%96%8B%E7%99%BA%E8%87%AA%E5%8B%95%E5%8C%96%29+%28AI+OR+%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC+OR+%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
@@ -168,13 +168,18 @@
       "category": "parenting",
       "status": "ok",
       "count": 60,
-      "checked_at": "2026-12-08T07:01:35.876346Z",
+      "checked_at": "2026-12-09T05:25:57.675424Z",
       "provider": null,
       "origin_kind": "media",
       "url": "https://news.google.com/rss/search?q=%28%E8%82%B2%E5%85%90+OR+%E5%AD%90%E8%82%B2%E3%81%A6+OR+%E5%B9%BC%E7%A8%9A%E5%9C%92+OR+%E5%B0%8F%E5%AD%A6%E7%94%9F+OR+%E5%AD%A6%E6%A0%A1+OR+%E6%95%99%E8%82%B2+OR+%E5%AD%A6%E7%BF%92%29+%28%E3%82%A2%E3%83%97%E3%83%AA+OR+AI+OR+ICT+OR+%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB+OR+EdTech+OR+%E8%A6%8B%E5%AE%88%E3%82%8A%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-09T05:25:57.675424Z",
+      "new_count": 41,
+      "status": "partial"
+    },
     {
       "at": "2026-12-08T07:01:35.876346Z",
       "new_count": 42,
@@ -1023,6 +1028,472 @@
   ],
   "articles": [
     {
+      "id": "a27eec09e1f137adb3f56b4b",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "ワンビ、カメラ映像のAI解析でリスクの兆候を検知する「TRUST AI CAM」 - クラウド Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rWDdURkVDTjF0T3JPSmh3MkhjaUpFam9vUDBsUmVHRWlkaFdXczBmbVlCZFEzazh6cTdzWlNzX3N2cEV4eVNJNnROMnNvdEE2bTE2VGNVRElZQmJHVEpDNkNSWjFxUWc?oc=5",
+      "publisher": "クラウド Watch",
+      "summary": "ワンビ、カメラ映像のAI解析でリスクの兆候を検知する「TRUST AI CAM」 クラウド Watch",
+      "published_at": "2026-12-09T05:09:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
+      "id": "eb340b2e4b4e76a52f274d91",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "保護者の3人に1人「ショートカット教育」AIで答えを先回り - リセマム",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iUlNwd1ltS2JXU3MwLWVsUi1qaVdyeGxrYUhvREI2TVRQaFZpazRwZzd2N0xVRG1vYVgzUlhaTG5zSzZ0Yl9Fd2xQQ3VldGhIM0lzbFV1ZHdvYjlo?oc=5",
+      "publisher": "リセマム",
+      "summary": "保護者の3人に1人「ショートカット教育」AIで答えを先回り リセマム",
+      "published_at": "2026-12-09T03:45:03Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "4c8034b54d9ccf4e01570f5a",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "保護者の3人に1人「ショートカット教育」AIで答えを先回り 6枚目の写真・画像 - リセマム",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95YzlIM3VMREVQZno1cmFHVTJhd2J1U21wWXhCSWFhQmlxODVWY3F4NzBnbzdvbXRFdVlnTjh0S1JzaEhCbEVWYnpXbWhRYmpvZzZSSkkzbmJHck9Ka0RuTzNTTkdZTThOMjdaUGlR?oc=5",
+      "publisher": "リセマム",
+      "summary": "保護者の3人に1人「ショートカット教育」AIで答えを先回り 6枚目の写真・画像 リセマム",
+      "published_at": "2026-12-09T03:45:03Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "26450b304b266f1a96814a68",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "水没20秒で警告音 AIカメラがプールを監視 九州初の見守りシステム - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRLUxidFZScjAxMXliNEhnMVd5TWVnM3MtM1Y0eVVZUXpLN01sRmhHUVRKWFFXWmhUYS1udUZSdnhvbDZLNnNKWG1hSE4wVjhvSnN4WWtSUFJ3b1hsUk5z?oc=5",
+      "publisher": "TBS NEWS DIG",
+      "summary": "水没20秒で警告音 AIカメラがプールを監視 九州初の見守りシステム TBS NEWS DIG",
+      "published_at": "2026-12-09T03:15:51Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera",
+        "parenting"
+      ]
+    },
+    {
+      "id": "54f4953c3faafd255fb199a0",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "学校教育特化型AIエージェント「AI-Bou」、提出物の添削データ2.4万件の分析結果公開 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKcUdBaEdqb0tCWE8tMmVRYnh3Mk1RQnFXNDJLSDlCYzUtWnFfaExHN29uSUYxX29ENURaZFFGcW4wRTN0WXJBUnJwUjRFb3lrZ2EyOQ?oc=5",
+      "publisher": "ICT教育ニュース",
+      "summary": "学校教育特化型AIエージェント「AI-Bou」、提出物の添削データ2.4万件の分析結果公開 ICT教育ニュース",
+      "published_at": "2026-12-09T02:03:45Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "733faa5520debaef228517a7",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "「AI学習で記事数百万本を無断使用」と提訴 NYタイムズ スペースXのAI部門を - テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LYjZQdS1xNllwVHJhM0VOMHJwVlJpUUFFeU1PTUw0MlI3NGxPUTJqaEZWa0pvRWpubXJTMG9wR3JJc2psMXBXODhKVWQ2cGk3YXVlUDV1bmJ4QzBjZktFcjNTWElaTHNLMkU5bVJqVThzNTYyU3dnUEZ3?oc=5",
+      "publisher": "テレ朝NEWS",
+      "summary": "「AI学習で記事数百万本を無断使用」と提訴 NYタイムズ スペースXのAI部門を テレ朝NEWS",
+      "published_at": "2026-12-09T01:15:54Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "4782864113a14e5e5bf70a66",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "アンソロピック【ANT】：株価・株式情報 - Yahoo!ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vVDlBZzBDWDdONG5Kc1BuRkhCbEtkZEdFeFcyazVFUkZudEtsNXFONFA2cGR3Sm5CQUZvR3p6dm5sbWxWc21zRGlaeklKZw?oc=5",
+      "publisher": "Yahoo!ファイナンス",
+      "summary": "アンソロピック【ANT】：株価・株式情報 Yahoo!ファイナンス",
+      "published_at": "2026-12-09T01:09:58Z",
+      "collected_at": "2026-12-06T02:12:05.626659Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "5a0bb9c6a6b6107be6f762e0",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "（府中市 子育て支援デジタルギフト）府中市では子育て世帯にデジタルギフトを支給します・・そのメリット、デメリットは（府中市議 ゆうきりょう） - 市民派無所属 府中市議会議員 結城亮",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVY19oaFhRMUN0Tm51OEF6WDUyNk5MV0xGVG9JeEZNczZERUFOeFh4NXkxSm02Y19LeUk3UG5FRnJ6MVV5X1lwQ3BtN0lTZw?oc=5",
+      "publisher": "市民派無所属 府中市議会議員 結城亮",
+      "summary": "（府中市 子育て支援デジタルギフト）府中市では子育て世帯にデジタルギフトを支給します・・そのメリット、デメリットは（府中市議 ゆうきりょう） 市民派無所属 府中市議会議員 結城亮",
+      "published_at": "2026-12-08T23:24:24Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-care",
+      "in_scope": true,
+      "theme_ids": [
+        "parenting"
+      ]
+    },
+    {
+      "id": "e7266c7f99084b493b3d9cfa",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "「AI学習に記事を無断使用」 米紙ニューヨーク・タイムズがグロック開発元を提訴 - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5od2hvZ05sc1R0R1dMd0RjUGVELUlTX1JQbUNxWWlDMWFwSnBPUGxjcVp5VktSR19Ed3JXWno2M1dXak9rSHFXUDg1OXBVUFBUV1BWdlphcw?oc=5",
+      "publisher": "TBS NEWS DIG",
+      "summary": "「AI学習に記事を無断使用」 米紙ニューヨーク・タイムズがグロック開発元を提訴 TBS NEWS DIG",
+      "published_at": "2026-12-08T22:55:33Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "development",
+        "education"
+      ]
+    },
+    {
+      "id": "0751abd436c37ba60a72565e",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "Anthropic、「Claude」での暗号解読を禁止 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xX3BfcHRaYnNoS196V3N4WWJGZVJJZTJNZ2IxNFhLY08xVWZGMGo5VXkyMkZzRFV5MWRUeENWS0hnN0NoN3E0eTlrY094aDBGdWZweW4yR1dzNXZNNW85LWY4OVRKRkNsQ1E?oc=5",
+      "publisher": "ITmedia",
+      "summary": "Anthropic、「Claude」での暗号解読を禁止 ITmedia",
+      "published_at": "2026-12-08T22:32:55Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
+      "id": "9186c28381fe13605e3cc5d0",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "「Gemini Notebook」でマンガを作成、最新画像モデル「Nano Banana 3」を活用 - 窓の杜",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZMGtFTlE0YUpKaDFyRzJobDluQmdORjBnbWt5dWZnSXFfcXVKa3Q3M1lkcHppLThuNTBpNldxTlBFY1k1UktiNEh3a3djS0JWMXlDXy1SbHlBQVlJVFdxS2pBVDRjbGpy?oc=5",
+      "publisher": "窓の杜",
+      "summary": "「Gemini Notebook」でマンガを作成、最新画像モデル「Nano Banana 3」を活用 窓の杜",
+      "published_at": "2026-12-08T22:05:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
+      "id": "830406d1c88131c406928cd0",
+      "category": "ai",
+      "source_id": "openai",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "publisher": "OpenAI 公式",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "published_at": "2026-12-08T18:00:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": "OpenAI",
+      "origin_kind": "official",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "d97d44aa5fd17f71326d6225",
+      "category": "tech",
+      "source_id": "nvidia",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "publisher": "NVIDIA 公式ブログ",
+      "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
+      "published_at": "2026-12-08T16:12:03Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": "NVIDIA",
+      "origin_kind": "official",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "eac5c0a1cbfa129c8acd886e",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "次期ICT環境整備方針に向け初会合 学習空間・教材なども整理 - 教育新聞",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55eU84RW1uSWV5dEVlLWJDREpWanpWQ1Q2cnRvRWc5emRtdUEydEN4dGdfcjhDZlA1QXAzOElMUmRzSElrTTlBcUE4cE40QnRwZzF1THFB?oc=5",
+      "publisher": "教育新聞",
+      "summary": "次期ICT環境整備方針に向け初会合 学習空間・教材なども整理 教育新聞",
+      "published_at": "2026-12-08T11:55:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "ec91914601448dc01536920e",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "大崎町の体育館にAIカメラを設置――スポーツDXで５者が連携協定…大会や練習、学校防犯にも活用 - 南日本新聞",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hTzg5ejVoWkhMR1ZzSFpWQXF1Vm9PS2RxZWprX2dRNjNLSjBGbHZ4Q3prTHVYMjdOU00wYkstVjBxZ3V4U3ZsaTZXUlM3eDR3dzN6ZzBKbw?oc=5",
+      "publisher": "南日本新聞",
+      "summary": "大崎町の体育館にAIカメラを設置――スポーツDXで５者が連携協定…大会や練習、学校防犯にも活用 南日本新聞",
+      "published_at": "2026-12-08T11:31:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera",
+        "education"
+      ]
+    },
+    {
+      "id": "8caf26bfa193be8305952a5d",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "OpenAIのAIが「滑らかな4次元ポアンカレ予想」の反例を提示、形式証明は検査通過（ビジネス＋IT） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxR0V5dWRUMUpJelJyaUJVc0g0dXJVOVRuLU9sWGFURnBVX3ZNbDlQeEhUNWs5ZjFjb01taDFkS2JZemJIdjRoVXdUZW1KeWh1Y1FCaEJwNjN2b1NEU2JKNDBkWk9KaS15dUhQWkRhdzhQcUlJMlV2UWxBWTctNjg?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "summary": "OpenAIのAIが「滑らかな4次元ポアンカレ予想」の反例を提示、形式証明は検査通過（ビジネス＋IT） Yahoo!ニュース",
+      "published_at": "2026-12-08T11:20:07Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "24923831a9f5418c7e48006b",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "クマ検知にAIカメラやドローン活用へ 栃木県、市街地に出没想定し研修会 - 下野新聞社",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBucEZOWTY0dkY3Qm5HTnVxQkhkSDVIZ2doSV9CMzc1WmpuQnFNZmRxM3VHZUc5UldfNmF4a3phYmliSEhaYjQ2ZmN0aThMZ2NIMnpKOTJaU2ZfZnc?oc=5",
+      "publisher": "下野新聞社",
+      "summary": "クマ検知にAIカメラやドローン活用へ 栃木県、市街地に出没想定し研修会 下野新聞社",
+      "published_at": "2026-12-08T11:00:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
+      "id": "70ce8147911b43b07c89b6f0",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "水没20秒で警告音 AIカメラがプールを監視 九州初の見守りシステム（RKB毎日放送） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3Ym5EUHJvdlBKb29rN2hMM1RlcmdPdjZ0emcxNm5DWGJVdXpiVTNQTHlhdy0xYWtaUEd6UmhBTG1GZVY0MjJPZmtEOUl0N1RQQlVOVDNERm5RSlk4TFFqcjFaZlIxa0hPSFdHdzQtR2ZYeGRXMkR5bmZfc3BPTEk?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "summary": "水没20秒で警告音 AIカメラがプールを監視 九州初の見守りシステム（RKB毎日放送） Yahoo!ニュース",
+      "published_at": "2026-12-08T10:45:30Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera",
+        "parenting"
+      ]
+    },
+    {
+      "id": "76b71541a25936658a707681",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "水没20秒で警告音 AIカメラがプールを監視 九州初の見守りシステム - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zZDZHRjk3R3NtX2liZXRDakdvOUpvTHJEREVGN2ItVm1WM3dlSFJEVnlhV0pMS085VWh2eDNXaDlHZjVKRmp4X3Q0VEZBdjFMRm5WOEx4T0REUVhfQkwzdmJnZDc?oc=5",
+      "publisher": "TBS NEWS DIG",
+      "summary": "水没20秒で警告音 AIカメラがプールを監視 九州初の見守りシステム TBS NEWS DIG",
+      "published_at": "2026-12-08T10:44:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera",
+        "parenting"
+      ]
+    },
+    {
+      "id": "d1cf57a21c088319d70a65df",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "学習データを選び整えて企業独自のAIモデルづくりを支えるDatologyAI、シリーズBで1億ドルを調達 - BRIDGE（ブリッジ）",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95ckZCQW05SGs2NF9RcldmR1ZRUVY3aWQ0dWJXVG45dEFGNURnbGJaUGdoQVgyQ245NFZldWlkWU5JaGYxeXNmSDVyY0VIMnVLbFlrMEZRU1FDMWF6aUtNQzJRNjNWTVd5UnZwSg?oc=5",
+      "publisher": "BRIDGE（ブリッジ）",
+      "summary": "学習データを選び整えて企業独自のAIモデルづくりを支えるDatologyAI、シリーズBで1億ドルを調達 BRIDGE（ブリッジ）",
+      "published_at": "2026-12-08T09:38:56Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "models",
+        "education"
+      ]
+    },
+    {
+      "id": "3749276fcb061e8c6d8bde8d",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "AnthropicとOpenAI、未公開モデルの試験で暗号の弱点を発見し米政府に報告 - BRIDGE（ブリッジ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PUmNVa1VoaWk3UFd0NUlXeTVXTzNEQi1zY29LeDZ0UWJoTXhrWnpyTjIybC1LbUF1R0Q5b2NUb29kTGRVb3FBaHg4SzhFYTY0QTEyejdGaTRhVVpIWlk1WEpHc01Jai14WUM2Nml4TG04WEtPVGhmNW81WVJkV0U?oc=5",
+      "publisher": "BRIDGE（ブリッジ）",
+      "summary": "AnthropicとOpenAI、未公開モデルの試験で暗号の弱点を発見し米政府に報告 BRIDGE（ブリッジ）",
+      "published_at": "2026-12-08T09:38:41Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
+      "id": "4cf7fa5b2c7cd78e6a650508",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "スキルブリッジ、AlibabaのAI「Qwen」の日本語を改善。中国語混入問題を解決 - 株式会社インプレス",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ENG1DNmktTVJZUkd5QngtSHc2V1hyMDZuaUtEWWZYWUtJS1BjS0ttTFp5WnBObURPTDF3SWlIQk1sZU9ESFRkSk9UbTZOLThjWFlCVWdOdnZwSDE2V3ZDVmJscw?oc=5",
+      "publisher": "株式会社インプレス",
+      "summary": "スキルブリッジ、AlibabaのAI「Qwen」の日本語を改善。中国語混入問題を解決 株式会社インプレス",
+      "published_at": "2026-12-08T09:17:27Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
+      "id": "fceea227b932c4e63ad3af74",
+      "category": "ai",
+      "source_id": "openai",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "publisher": "OpenAI 公式",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "published_at": "2026-12-08T08:00:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": "OpenAI",
+      "origin_kind": "official",
+      "topic_id": "ai-agents",
+      "in_scope": true,
+      "theme_ids": [
+        "development"
+      ]
+    },
+    {
+      "id": "83739374a37ff1ae48d151e2",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "Z会、通信教育アプリを刷新 小中高一貫システムで継続率向上 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5WFFMaFNheWRGMWNSNjg1VnFTOGVxVkgtcWRyMkctbDlEbmhLT3A0aHNZQllfQzN1TUw3OXVuc0RkQWlpWnYxQVc1NklTWEhaZElmT2hObkphM2lMTS1od0NhVkpyMGJoSGh6bQ?oc=5",
+      "publisher": "日本経済新聞",
+      "summary": "Z会、通信教育アプリを刷新 小中高一貫システムで継続率向上 日本経済新聞",
+      "published_at": "2026-12-08T07:30:13Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "e858610aed36418b197e967f",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "米紙ＮＹＴがスペースＸＳＩ提訴、ＡＩ学習に記事無断使用と主張 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oX09TWHNOWTZOZDRhYVdYYldMcjA2aGNLWEsxUkNJVmtoOWZkSVZsbzhoSXk0RXRsRXE5T3VQRWNDRGt1NGd6em11U1VjeG1hbmR4aGlUWWRxenJzNC1rZXdHOUFJdEkwNW03X2xESmdFMkthQURjVjR1V2FjUms?oc=5",
+      "publisher": "Reuters",
+      "summary": "米紙ＮＹＴがスペースＸＳＩ提訴、ＡＩ学習に記事無断使用と主張 Reuters",
+      "published_at": "2026-12-08T07:18:19Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "f545a00c3a15373db82598ed",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "米紙ＮＹＴがスペースＸＳＩ提訴、ＡＩ学習に記事無断使用と主張（ロイター） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zSFg5QmVxR1pYazFVcmJkc1VidFRONkN1MzFfblVacjdFMTJpeFdsUFZ6QTExbFhrRDc1S1pVUDl1YWRCVHFTM0FwTWdWaTBiYm9lbEFiajlFdXZpMXRMUDFXU3NQOV9YeG95U2hpUjhzSjRfLUMzLWhMS3h0Zms?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "summary": "米紙ＮＹＴがスペースＸＳＩ提訴、ＡＩ学習に記事無断使用と主張（ロイター） Yahoo!ニュース",
+      "published_at": "2026-12-08T07:18:07Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
       "id": "fdf75aa7f2bafba7cbb10eb1",
       "category": "parenting",
       "source_id": "parenting",
@@ -1056,6 +1527,24 @@
       "in_scope": true,
       "theme_ids": [
         "education"
+      ]
+    },
+    {
+      "id": "10723b8de58006022c3fb926",
+      "category": "ai",
+      "source_id": "openai",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "publisher": "OpenAI 公式",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "published_at": "2026-12-08T05:00:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": "OpenAI",
+      "origin_kind": "official",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
       ]
     },
     {
@@ -1095,6 +1584,24 @@
       ]
     },
     {
+      "id": "1c8c01d87943ee42ff03bb05",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "ワンビ、AIによる監視カメラの映像解析で安全管理を支援する「TRUST AI CAM」を販売開始 - ASCII.jp",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HUm14QUw5T0plb0JfWHhJc0Z3cGdzaWdoYlhqWkMxSGxpaDVyQWtKemlLeXRsWWFQY0VwZDQxdTkweGRYOG8xMkJtalJKOHljQlA5bg?oc=5",
+      "publisher": "ASCII.jp",
+      "summary": "ワンビ、AIによる監視カメラの映像解析で安全管理を支援する「TRUST AI CAM」を販売開始 ASCII.jp",
+      "published_at": "2026-12-08T02:57:14Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
       "id": "420159bcb57e57e9ca87ccf7",
       "category": "tech",
       "source_id": "tech",
@@ -1128,6 +1635,24 @@
       "in_scope": true,
       "theme_ids": [
         "education"
+      ]
+    },
+    {
+      "id": "5d7efd10bf4257ed26b8239f",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "ヒューマノイドの頭部・胴体に搭載できるSENSING社のカメラ「SHW5G」「SHF5G」をアスメックが取り扱い開始 - ロボスタ",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iOWlsMlRHQmNaT0wyWjJtUlZDc28zclVIc0c0cEVMckE5cFpKNTMyVDFaQXBTcEUybl9KN1E1ZTJ4MVdCTVdLNmNTZXNaMFUtYUcwd3VHenBxREhvenNxQk1yNVM?oc=5",
+      "publisher": "ロボスタ",
+      "summary": "ヒューマノイドの頭部・胴体に搭載できるSENSING社のカメラ「SHW5G」「SHF5G」をアスメックが取り扱い開始 ロボスタ",
+      "published_at": "2026-12-08T01:15:02Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
       ]
     },
     {
@@ -1183,6 +1708,25 @@
       ]
     },
     {
+      "id": "0bb2a977d50c6f4c3c6b28d9",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "仕事まみれで超多忙な徳島県庁 「Gemini、Pythonの野放し開発」が現場を救ったワケ - キーマンズネット",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjcmZXUEJTT191UE9GandQMkNLRk1TbVNtVE9tSXkwUVozb0FHQ2ZMTURPWG1UeE0wRmRLVjlMTldCNGM0SzQ1ckRoSDYtOGxJVkw1VEpWQVdOVWpsRF9qa0pqU2NJZw?oc=5",
+      "publisher": "キーマンズネット",
+      "summary": "仕事まみれで超多忙な徳島県庁 「Gemini、Pythonの野放し開発」が現場を救ったワケ キーマンズネット",
+      "published_at": "2026-12-07T22:00:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-agents",
+      "in_scope": true,
+      "theme_ids": [
+        "models",
+        "development"
+      ]
+    },
+    {
       "id": "69cf032de4660b2a34de8042",
       "category": "tech",
       "source_id": "tech",
@@ -1219,6 +1763,42 @@
       ]
     },
     {
+      "id": "02ead5c9f58f13ef80f88866",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "他教科、最大９コマ減 ＡＩ時代、小・中「情報」授業増へ 学習指導要領、答申案 - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yTzhyYkkxUWtKUHJacVNsZmszWEVhUzJ0M1N0Q1VPUFNHRE50a0kyaU0tXzFSbWNvc2NFRU5KQmgzZkxrd2drbnFyMC1qUFBDV2J4WkV5V0lKNzd1?oc=5",
+      "publisher": "朝日新聞",
+      "summary": "他教科、最大９コマ減 ＡＩ時代、小・中「情報」授業増へ 学習指導要領、答申案 朝日新聞",
+      "published_at": "2026-12-07T20:00:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "2d61a15aecaf2692481803e2",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "ＡＩ学習アプリ２７年度本格導入 砺波市、個別最適な学び支援 - 北日本新聞webunプラス",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlQTl4NEM0Tl9tY0dtTDVHU3hOSmloSzUtVi1WdEphdGhPNXg5S1kxMG9PTGpUeHZIUmNqYlBzS3p6eHNzN3JmVnJxdw?oc=5",
+      "publisher": "北日本新聞webunプラス",
+      "summary": "ＡＩ学習アプリ２７年度本格導入 砺波市、個別最適な学び支援 北日本新聞webunプラス",
+      "published_at": "2026-12-07T20:00:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-care",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
       "id": "fb9efef96f63e108fa360ac7",
       "category": "tech",
       "source_id": "tech",
@@ -1246,6 +1826,42 @@
       "summary": "APS-Cセンサーの最上位カメラ対決！「ニコン Z70」 vs 「富士フイルム X-T6」 徹底検証＝同時発表となった2台を比べてみた Yahoo!ニュース",
       "published_at": "2026-12-07T16:00:00Z",
       "collected_at": "2026-12-08T07:01:35.876346Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
+      "id": "36a21f64227fc15dc6051401",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "APS-Cセンサーの最上位カメラ対決！「ニコン Z70」 vs 「富士フイルム X-T6」 徹底検証＝同時発表となった2台を比べてみた - ASCII.jp",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkTlZnXzdabTA4dVZkeGtjLTVNVlpUQ3dVaVdWWURVNm5tbENRVlFaaTdObndlQTZzV0NZTVZ0aFRjUlJ2bDRVUmhCT3RTTE45cldyYg?oc=5",
+      "publisher": "ASCII.jp",
+      "summary": "APS-Cセンサーの最上位カメラ対決！「ニコン Z70」 vs 「富士フイルム X-T6」 徹底検証＝同時発表となった2台を比べてみた ASCII.jp",
+      "published_at": "2026-12-07T16:00:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
+      "id": "74967caee7bc15352892116a",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "APS-Cセンサーの最上位カメラ対決！「ニコン Z70」 vs 「富士フイルム X-T6」 徹底検証＝同時発表となった2台を比べてみた - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZQV9uVVhwRTdwaGI3RTJzWVlOU2x6X3BSV0dGZnhJWjhjbldZdUtzYWZULWpfaEhzUUxVUGcyTlNRX0ItcWIwamtSanhhcWx1dXRzVk5rNlpjLWdWUjJkSV9DSjBpTzdoeXJHQ3Z2NlJGR19xNzdLejNaYjJYQVk?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "summary": "APS-Cセンサーの最上位カメラ対決！「ニコン Z70」 vs 「富士フイルム X-T6」 徹底検証＝同時発表となった2台を比べてみた Yahoo!ニュース",
+      "published_at": "2026-12-07T16:00:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
       "provider": null,
       "origin_kind": "media",
       "topic_id": "tech-platform",
@@ -1579,22 +2195,6 @@
       ]
     },
     {
-      "id": "4782864113a14e5e5bf70a66",
-      "category": "ai",
-      "source_id": "ai",
-      "title": "アンソロピック【ANT】：株価・株式情報 - Yahoo!ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vVDlBZzBDWDdONG5Kc1BuRkhCbEtkZEdFeFcyazVFUkZudEtsNXFONFA2cGR3Sm5CQUZvR3p6dm5sbWxWc21zRGlaeklKZw?oc=5",
-      "publisher": "Yahoo!ファイナンス",
-      "summary": "アンソロピック【ANT】：株価・株式情報 Yahoo!ファイナンス",
-      "published_at": "2026-12-06T22:05:33Z",
-      "collected_at": "2026-12-06T02:12:05.626659Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "ai-products",
-      "in_scope": true,
-      "theme_ids": []
-    },
-    {
       "id": "dfef51916f5ac32be5c20a85",
       "category": "tech",
       "source_id": "tech",
@@ -1662,6 +2262,24 @@
       "topic_id": "tech-platform",
       "in_scope": true,
       "theme_ids": []
+    },
+    {
+      "id": "30cfdd7e0aa7ca0896b3ead1",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "コーディングエージェントのための推論エンジニアリング — Philip Kiely（Baseten）｜AI Engineer - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vRlZnZERDaHZrc2c4VTFWLWswaG56MEJjaTdFU2JwY2xnYzVwQ0p6RHhIeXhJTW9PNmV3Z1VYYkUxOHI3eFY4dzc0VHgtamNVNWktbjBjSDBqcmE0eXc?oc=5",
+      "publisher": "BigGo ファイナンス",
+      "summary": "コーディングエージェントのための推論エンジニアリング — Philip Kiely（Baseten）｜AI Engineer BigGo ファイナンス",
+      "published_at": "2026-12-06T15:57:40Z",
+      "collected_at": "2026-12-07T02:23:21.859125Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "development"
+      ]
     },
     {
       "id": "08553db58f7491692f3b2627",
@@ -1932,6 +2550,24 @@
       ]
     },
     {
+      "id": "ccd04d8bf76fbb03366c88e7",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "グーグルが音声AI「Gemini 4 Live」を公開、0.39秒で応答し会話を続けながら依頼を処理する - Forbes JAPAN",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByV0RwZ3Q5djhjeWFnXzljSWRzUnlybWF1cDE5Y2xLUzBqN0dhRFNWcUNiUU9FMkFLLVBaUURGeG1aa1M1TjduMmVIRmZRYWVlS0cwTWZSdExuUQ?oc=5",
+      "publisher": "Forbes JAPAN",
+      "summary": "グーグルが音声AI「Gemini 4 Live」を公開、0.39秒で応答し会話を続けながら依頼を処理する Forbes JAPAN",
+      "published_at": "2026-12-05T03:40:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
       "id": "2d95ec647dc6433a994ec0f2",
       "category": "tech",
       "source_id": "tech",
@@ -2005,10 +2641,10 @@
       "id": "162435c15e0238e42e05bb5c",
       "category": "tech",
       "source_id": "tech",
-      "title": "AIに丸投げしたら1日でできた。ミニPCで作る「サブスク不要」のAI監視カメラ - PC Watch",
+      "title": "【今すぐ読みたい！人気記事】AIに丸投げしたら1日でできた。ミニPCで作る「サブスク不要」のAI監視カメラ - PC Watch",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11bVd6QTdBU1BQQVVnajN1aGV6WERjWTFsX25QYnJFRWlMZEhBTVpTX0t1eW9hWHdNcUtkVy0zOFZqYm1jRHF1dy1RbmFxY2NQNHhMR0tqekdLSlIyQlZjWVdzTEJXQ3RMajZXTkRSUUgwUQ?oc=5",
       "publisher": "PC Watch",
-      "summary": "AIに丸投げしたら1日でできた。ミニPCで作る「サブスク不要」のAI監視カメラ PC Watch",
+      "summary": "【今すぐ読みたい！人気記事】AIに丸投げしたら1日でできた。ミニPCで作る「サブスク不要」のAI監視カメラ PC Watch",
       "published_at": "2026-12-04T21:06:00Z",
       "collected_at": "2026-12-06T02:12:05.626659Z",
       "provider": null,
@@ -2084,24 +2720,6 @@
       "topic_id": "ai-products",
       "in_scope": true,
       "theme_ids": []
-    },
-    {
-      "id": "30cfdd7e0aa7ca0896b3ead1",
-      "category": "tech",
-      "source_id": "tech",
-      "title": "コーディングエージェントのための推論エンジニアリング — Philip Kiely（Baseten）｜AI Engineer - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vRlZnZERDaHZrc2c4VTFWLWswaG56MEJjaTdFU2JwY2xnYzVwQ0p6RHhIeXhJTW9PNmV3Z1VYYkUxOHI3eFY4dzc0VHgtamNVNWktbjBjSDBqcmE0eXc?oc=5",
-      "publisher": "BigGo ファイナンス",
-      "summary": "コーディングエージェントのための推論エンジニアリング — Philip Kiely（Baseten）｜AI Engineer BigGo ファイナンス",
-      "published_at": "2026-12-04T15:57:40Z",
-      "collected_at": "2026-12-07T02:23:21.859125Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "tech-platform",
-      "in_scope": true,
-      "theme_ids": [
-        "development"
-      ]
     },
     {
       "id": "c9603247c3218cff46e017c4",
@@ -2478,6 +3096,41 @@
       ]
     },
     {
+      "id": "bb363c73c420a695677bf9f3",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "近大生の研究が世界最高峰の国際会議「NeurIPS 2026」に採択 「形状」を重視する画像認識AIの学習メカニズムを解明 - Newscast.jp",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4xUFJGNmhKUkUwQTgtZkZKUjMybjcwNm1ZQlRQSk4xcTFMR21FMl9NWjJlbDZoYU5Bdk1BM0JlMWJuNHhWWEVr?oc=5",
+      "publisher": "Newscast.jp",
+      "summary": "近大生の研究が世界最高峰の国際会議「NeurIPS 2026」に採択 「形状」を重視する画像認識AIの学習メカニズムを解明 Newscast.jp",
+      "published_at": "2026-12-04T06:00:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera",
+        "education"
+      ]
+    },
+    {
+      "id": "80a821e9479ffa8987e228d6",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "SalesforceとOpenAI、「ChatGPTforce」を発表 No.1 AI CRMの力をChatGPTに - Salesforce",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOTk5REFEbDh1MVN2SWNOUENSamJjSlJVS3djWEVvWTB4RHBOXzJkLWViV2tDOWZpYXBLenV5VlNYc0VkWVYwWmZzZl9CczFtODNvejFDMlg0cndIMFlyMkNpWS1xT2NKdldpYWRUbWJhd1J0eUEtdUF0dEptekN4VXBqUUlaQnF0UDJRU0xDZ1o?oc=5",
+      "publisher": "Salesforce",
+      "summary": "SalesforceとOpenAI、「ChatGPTforce」を発表 No.1 AI CRMの力をChatGPTに Salesforce",
+      "published_at": "2026-12-04T05:20:16Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
       "id": "c0d2240eba6546c226690f3c",
       "category": "ai",
       "source_id": "ai",
@@ -2686,6 +3339,22 @@
       "theme_ids": [
         "models"
       ]
+    },
+    {
+      "id": "52b9e758931dd1946e0a102f",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "耐量子暗号への早期移行を促す米政府の指針を支持 - gihyo.jp",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pUWxBcy1uYnR2dFNta0l6eUxtNVZ1SXhtMEZfNU9MY1NWMDkwRzJmZnpyTHBkRGJvbWNySURsZE4zLXN0QkhNQzFBdWhjWGhCLXZGM2ZuamJSU2NrZ3BlVjBKUEZNMDVaZzFEQnNZVm0yWk94Mmx2Y3pyaUJ5anM?oc=5",
+      "publisher": "gihyo.jp",
+      "summary": "耐量子暗号への早期移行を促す米政府の指針を支持 gihyo.jp",
+      "published_at": "2026-12-04T02:07:08Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
     },
     {
       "id": "64a9dcb158a48b9878c5657b",
@@ -4801,6 +5470,24 @@
       ]
     },
     {
+      "id": "4fbbaafb25d52a8fd5df9b6b",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "マクニカ、AI映像解析プラットフォーム「Vaidio」の国内取り扱いを開始 - Newscast.jp",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mMHVJM0l0V1d6bnFibmw4U0o4djlzMjJmYm51NXpOOUlvZ3NEV01DNnZrVml1ckhtcmU3MnU0ek5LYjFsa3JMMWFDQ1BXX2M?oc=5",
+      "publisher": "Newscast.jp",
+      "summary": "マクニカ、AI映像解析プラットフォーム「Vaidio」の国内取り扱いを開始 Newscast.jp",
+      "published_at": "2026-12-02T01:00:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
       "id": "a30f8b0cf98282e5dc31982b",
       "category": "ai",
       "source_id": "ai",
@@ -5936,6 +6623,25 @@
       ]
     },
     {
+      "id": "30c2bd191169c05043c21d12",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "ClaudeのAnthropic、次期AIモデルの学習開始は早くても2027年1月に 安全対策を優先 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vSEVaQ2dSRmNmZmk3a3hVc1E1LXh2NUc1cHRiMF9kMTlfV3hrNGRPMlZrck5obmRrUTBnTFEwVTctZE9HR3NXR3RNakRfN0UxclBwMGVQQlpMT2xEOWpKcThJMnlfeTFSUUY5STRmcmZzTHRYc3FQUTk1TklPdG8?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "summary": "ClaudeのAnthropic、次期AIモデルの学習開始は早くても2027年1月に 安全対策を優先 Yahoo!ニュース",
+      "published_at": "2026-11-30T22:50:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "models",
+        "education"
+      ]
+    },
+    {
       "id": "66032b3a8362322d05c5b22b",
       "category": "tech",
       "source_id": "tech",
@@ -5990,6 +6696,22 @@
       ]
     },
     {
+      "id": "c21be9cf0b63f254cea8d638",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "子どもの個人情報が勝手にPTAへ…公立校「無断提供」の慣例、アップデートできる？ - 東京新聞",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0ySUxRVGJFRkhfcUluMXpNRjBxN1UwQ1NCdXRBN0F5c09EV2xncUs2dTZnZk16M1RnN3ZOWjRRTXY4WGR6YVA0WnI4YWk4SFZtLW5N?oc=5",
+      "publisher": "東京新聞",
+      "summary": "子どもの個人情報が勝手にPTAへ…公立校「無断提供」の慣例、アップデートできる？ 東京新聞",
+      "published_at": "2026-11-30T20:00:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": null,
+      "in_scope": false,
+      "theme_ids": []
+    },
+    {
       "id": "2393adfdd50c88f6ce61ee39",
       "category": "ai",
       "source_id": "ai",
@@ -6037,24 +6759,6 @@
       "in_scope": true,
       "theme_ids": [
         "development"
-      ]
-    },
-    {
-      "id": "b90bfa0797847b726e25b1a8",
-      "category": "ai",
-      "source_id": "ai",
-      "title": "Geminiは「誤答率が低い」、ClaudeとGPTは「正答率が高い」。主要AIの個性の話 - Gizmodo",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GYjR6TEQweGY0azRZLVNwVWM3WlhlNVE5SnJYVHBrZ3RKZ0F0emxNYzFURFdySVVNWnJtVUtEQ3diZm1VUHlXNTJuTEdad1Nobm9qMlZZekthcGxFVG1xWF9OSEo3QjNnR21JTlhtVENZZ3BvcXQtcGVWYw?oc=5",
-      "publisher": "Gizmodo",
-      "summary": "Geminiは「誤答率が低い」、ClaudeとGPTは「正答率が高い」。主要AIの個性の話 Gizmodo",
-      "published_at": "2026-11-30T13:00:00Z",
-      "collected_at": "2026-12-03T20:56:43.006076Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "ai-products",
-      "in_scope": true,
-      "theme_ids": [
-        "models"
       ]
     },
     {
@@ -6126,6 +6830,24 @@
       ]
     },
     {
+      "id": "b90bfa0797847b726e25b1a8",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "Geminiは「誤答率が低い」、ClaudeとGPTは「正答率が高い」。主要AIの個性の話 - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GYjR6TEQweGY0azRZLVNwVWM3WlhlNVE5SnJYVHBrZ3RKZ0F0emxNYzFURFdySVVNWnJtVUtEQ3diZm1VUHlXNTJuTEdad1Nobm9qMlZZekthcGxFVG1xWF9OSEo3QjNnR21JTlhtVENZZ3BvcXQtcGVWYw?oc=5",
+      "publisher": "Gizmodo",
+      "summary": "Geminiは「誤答率が低い」、ClaudeとGPTは「正答率が高い」。主要AIの個性の話 Gizmodo",
+      "published_at": "2026-11-30T08:00:00Z",
+      "collected_at": "2026-12-03T20:56:43.006076Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
       "id": "c66d32a5973254d102ac3299",
       "category": "ai",
       "source_id": "openai",
@@ -6140,6 +6862,60 @@
       "topic_id": "ai-agents",
       "in_scope": true,
       "theme_ids": []
+    },
+    {
+      "id": "a64619ec7c3fea99408d823d",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "グーグル、GeminiやAntigravity利用でのアカウント全体停止は「ない」と説明 - Impress Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zUmRySVNLUWxianlBRXlQeW9LbVNacXVtd3JCMWJibFE2MjgtdjkyN1pXUG0yMExrWGRtRTlhM1ZZTFJ0YVdQVmxfN05qa21TTV81Qmp0bjVRal9FaDB1dWxDWWw?oc=5",
+      "publisher": "Impress Watch",
+      "summary": "グーグル、GeminiやAntigravity利用でのアカウント全体停止は「ない」と説明 Impress Watch",
+      "published_at": "2026-11-30T08:00:00Z",
+      "collected_at": "2026-12-02T16:39:56.892429Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
+      "id": "c3696c3d5eb971d70a44bc50",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "学校アプリでペーパーレス、クラブ応募「半減」 子に情報届かない [鳥取県] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAta21iYlVPa2ZQUkUtZXVkU05lZ1d4TE0zUGVPdG94clhTdFktSUFvajhIV3o1MUJ5MTl3QXJuRGNaZEFHdVNiQ3lmbjhVSWdKUkZFbV9nOHBoZ1M0TDlTYzJPR2xueUE?oc=5",
+      "publisher": "朝日新聞",
+      "summary": "学校アプリでペーパーレス、クラブ応募「半減」 子に情報届かない [鳥取県] 朝日新聞",
+      "published_at": "2026-11-30T08:00:00Z",
+      "collected_at": "2026-12-01T09:48:25.467198Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "19f93dd54fdf0db6f1fbb5b7",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "グーグルの逆襲が始まった 「Gemini 4 Neon」に動画、ゲーム、3D制作をまかせてわかった実力 (1/5) - ASCII.jp",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xajVOQ1BjVUJKWnMtbmk5TTdrdlI0YTFrNkotaV80ekF0dVVrazh3RjF5ZXdmTFMxR0FVcFpsRWdPbjFzTGJOZ1dIWWdDaXl1UVFxYg?oc=5",
+      "publisher": "ASCII.jp",
+      "summary": "グーグルの逆襲が始まった 「Gemini 4 Neon」に動画、ゲーム、3D制作をまかせてわかった実力 (1/5) ASCII.jp",
+      "published_at": "2026-11-30T08:00:00Z",
+      "collected_at": "2026-12-01T09:48:25.467198Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
     },
     {
       "id": "4f5f50f8a262a2741d96a99a",
@@ -6178,18 +6954,18 @@
       ]
     },
     {
-      "id": "a64619ec7c3fea99408d823d",
+      "id": "8c28cc6ba473568d197d33f0",
       "category": "ai",
       "source_id": "ai",
-      "title": "グーグル、GeminiやAntigravity利用でのアカウント全体停止は「ない」と説明 - Impress Watch",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zUmRySVNLUWxianlBRXlQeW9LbVNacXVtd3JCMWJibFE2MjgtdjkyN1pXUG0yMExrWGRtRTlhM1ZZTFJ0YVdQVmxfN05qa21TTV81Qmp0bjVRal9FaDB1dWxDWWw?oc=5",
-      "publisher": "Impress Watch",
-      "summary": "グーグル、GeminiやAntigravity利用でのアカウント全体停止は「ない」と説明 Impress Watch",
-      "published_at": "2026-11-30T04:50:09Z",
-      "collected_at": "2026-12-02T16:39:56.892429Z",
+      "title": "【Anthropic公式謹製】あなたの仕事を自動化するClaudeの「ビジネス神スキル5選」 - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIZmY4ejNYZXpZLThOUlEwSnFJU25jRWVGb1YzZWZRWkJyRGlCaEJzV1ZCTWlJUUp0aDlGQ3BzNGVvS1BOanFXLU1GN0l1WERCaUJZ?oc=5",
+      "publisher": "ビジネス+IT",
+      "summary": "【Anthropic公式謹製】あなたの仕事を自動化するClaudeの「ビジネス神スキル5選」 ビジネス+IT",
+      "published_at": "2026-11-30T06:48:17Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
       "provider": null,
       "origin_kind": "media",
-      "topic_id": "ai-products",
+      "topic_id": "ai-agents",
       "in_scope": true,
       "theme_ids": [
         "models"
@@ -6229,24 +7005,6 @@
       "in_scope": true,
       "theme_ids": [
         "camera"
-      ]
-    },
-    {
-      "id": "c3696c3d5eb971d70a44bc50",
-      "category": "parenting",
-      "source_id": "parenting",
-      "title": "学校アプリでペーパーレス、クラブ応募「半減」 子に情報届かない [鳥取県] - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAta21iYlVPa2ZQUkUtZXVkU05lZ1d4TE0zUGVPdG94clhTdFktSUFvajhIV3o1MUJ5MTl3QXJuRGNaZEFHdVNiQ3lmbjhVSWdKUkZFbV9nOHBoZ1M0TDlTYzJPR2xueUE?oc=5",
-      "publisher": "朝日新聞",
-      "summary": "学校アプリでペーパーレス、クラブ応募「半減」 子に情報届かない [鳥取県] 朝日新聞",
-      "published_at": "2026-11-30T03:00:00Z",
-      "collected_at": "2026-12-01T09:48:25.467198Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "parent-ict",
-      "in_scope": true,
-      "theme_ids": [
-        "education"
       ]
     },
     {
@@ -6648,24 +7406,6 @@
       "in_scope": false,
       "theme_ids": [
         "education"
-      ]
-    },
-    {
-      "id": "19f93dd54fdf0db6f1fbb5b7",
-      "category": "ai",
-      "source_id": "ai",
-      "title": "グーグルの逆襲が始まった 「Gemini 4 Neon」に動画、ゲーム、3D制作をまかせてわかった実力 (1/5) - ASCII.jp",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xajVOQ1BjVUJKWnMtbmk5TTdrdlI0YTFrNkotaV80ekF0dVVrazh3RjF5ZXdmTFMxR0FVcFpsRWdPbjFzTGJOZ1dIWWdDaXl1UVFxYg?oc=5",
-      "publisher": "ASCII.jp",
-      "summary": "グーグルの逆襲が始まった 「Gemini 4 Neon」に動画、ゲーム、3D制作をまかせてわかった実力 (1/5) ASCII.jp",
-      "published_at": "2026-11-29T22:00:00Z",
-      "collected_at": "2026-12-01T09:48:25.467198Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "ai-products",
-      "in_scope": true,
-      "theme_ids": [
-        "models"
       ]
     },
     {
@@ -7449,7 +8189,7 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeXladlZuOFBEM2Fnc0MyUUF2XzlOSGp2dWh3aGlRSG5PTkpsbGZmLUNZR2ZFX2lfN2k4bFMwM0xQc1FZYlFleTVyUjlTaEQ4YThDVlF4TXdSQUp3ZEUzQ2NvSk9lVnRCSzdFcGE3Y0tsX3M0MXhUYXNab29rLWU0cm1zVHJyT0RSckxvTUNB?oc=5",
       "publisher": "Yahoo!ニュース",
       "summary": "「AIでは」メキシコの監視カメラに長い手足の“謎の影” 伝説のチュパカブラを連想する声も (Pen Online) Yahoo!ニュース",
-      "published_at": "2026-11-27T06:50:02Z",
+      "published_at": "2026-11-27T08:00:00Z",
       "collected_at": "2026-11-28T03:11:26.201002Z",
       "provider": null,
       "origin_kind": "media",
@@ -7457,6 +8197,42 @@
       "in_scope": true,
       "theme_ids": [
         "camera"
+      ]
+    },
+    {
+      "id": "a4b16a625db6c74e0c347656",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "電通が「Geminiを使いこなすFDE」ら3000人育成プログラムを開始 その内容とは？ - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51dGFxRFR2SkRoLWg2Tm9odWN2Zml3NHNFbGxwdFZXOGJ0V0IwY3RHSDlrYmJBZkxNempxa2lWS28tSzVyUXZmOWczaVM3NWs5UmwtV012UHpQdHZWTERJMUR0MkNhYjU4d21xU0szaHRndw?oc=5",
+      "publisher": "ITmedia",
+      "summary": "電通が「Geminiを使いこなすFDE」ら3000人育成プログラムを開始 その内容とは？ ITmedia",
+      "published_at": "2026-11-27T08:00:00Z",
+      "collected_at": "2026-11-28T03:11:26.201002Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
+      "id": "6aabecdfd304bb25a74a2588",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "長崎の海から世界へ！ ICT教育×海運のプロと学ぶ特別授業 | 長崎のニュース | 天気 | NBC長崎放送 (1ページ) - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WeDZkVlY5UnpzRTBWREswSzZ6ODh0dDc4NHBEUWxNaFI2eG9nQnpfbG9aNGdvdDFFajVSWGYtQThVQWFMWkNqb2lWaUNCVTFsYUdSX1lsbzBLX0RhOEVNR0J3aUFhemc?oc=5",
+      "publisher": "TBS NEWS DIG",
+      "summary": "長崎の海から世界へ！ ICT教育×海運のプロと学ぶ特別授業 | 長崎のニュース | 天気 | NBC長崎放送 (1ページ) TBS NEWS DIG",
+      "published_at": "2026-11-27T08:00:00Z",
+      "collected_at": "2026-12-04T10:35:32.628748Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
       ]
     },
     {
@@ -7703,24 +8479,6 @@
       ]
     },
     {
-      "id": "a4b16a625db6c74e0c347656",
-      "category": "ai",
-      "source_id": "ai",
-      "title": "電通が「Geminiを使いこなすFDE」ら3000人育成プログラムを開始 その内容とは？ - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51dGFxRFR2SkRoLWg2Tm9odWN2Zml3NHNFbGxwdFZXOGJ0V0IwY3RHSDlrYmJBZkxNempxa2lWS28tSzVyUXZmOWczaVM3NWs5UmwtV012UHpQdHZWTERJMUR0MkNhYjU4d21xU0szaHRndw?oc=5",
-      "publisher": "ITmedia",
-      "summary": "電通が「Geminiを使いこなすFDE」ら3000人育成プログラムを開始 その内容とは？ ITmedia",
-      "published_at": "2026-11-27T00:45:00Z",
-      "collected_at": "2026-11-28T03:11:26.201002Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "ai-products",
-      "in_scope": true,
-      "theme_ids": [
-        "models"
-      ]
-    },
-    {
       "id": "260680bec39e3d8dbac36c47",
       "category": "tech",
       "source_id": "tech",
@@ -7886,24 +8644,6 @@
       "summary": "長崎の海から世界へ！ ICT教育×海運のプロと学ぶ特別授業 TBS NEWS DIG",
       "published_at": "2026-11-26T22:00:00Z",
       "collected_at": "2026-11-29T01:56:06.796618Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "parent-ict",
-      "in_scope": true,
-      "theme_ids": [
-        "education"
-      ]
-    },
-    {
-      "id": "6aabecdfd304bb25a74a2588",
-      "category": "parenting",
-      "source_id": "parenting",
-      "title": "長崎の海から世界へ！ ICT教育×海運のプロと学ぶ特別授業 | 長崎のニュース | 天気 | NBC長崎放送 (1ページ) - TBS NEWS DIG",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WeDZkVlY5UnpzRTBWREswSzZ6ODh0dDc4NHBEUWxNaFI2eG9nQnpfbG9aNGdvdDFFajVSWGYtQThVQWFMWkNqb2lWaUNCVTFsYUdSX1lsbzBLX0RhOEVNR0J3aUFhemc?oc=5",
-      "publisher": "TBS NEWS DIG",
-      "summary": "長崎の海から世界へ！ ICT教育×海運のプロと学ぶ特別授業 | 長崎のニュース | 天気 | NBC長崎放送 (1ページ) TBS NEWS DIG",
-      "published_at": "2026-11-26T22:00:00Z",
-      "collected_at": "2026-12-04T10:35:32.628748Z",
       "provider": null,
       "origin_kind": "media",
       "topic_id": "parent-ict",
@@ -67448,25 +68188,26 @@
       "kind": "weekly",
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
-      "generated_at": "2026-12-08T16:01:43.793344+09:00",
+      "generated_at": "2026-12-09T14:26:07.016957+09:00",
       "is_complete": false,
-      "article_count": 33,
+      "article_count": 65,
       "category_counts": {
-        "parenting": 16,
-        "tech": 11,
-        "ai": 6
+        "tech": 21,
+        "parenting": 29,
+        "ai": 15
       },
-      "overview": "この期間の内容要約はまだ準備中です。収集した記事は元記事の保管庫から読めます。",
+      "overview": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. ／ Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak. ／ Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can… Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-08T07:01:43.373964+00:00",
+        "attempted_at": "2026-12-09T05:26:06.499214+00:00",
         "model": null,
         "mode": "extractive",
-        "new_reviews": 2,
+        "new_reviews": 4,
         "updated_periods": [
           "overview",
+          "weekly",
           "monthly"
         ],
         "errors": [],
@@ -67503,10 +68244,91 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-08T07:01:43.373964+00:00"
+        "last_success_at": "2026-12-09T05:26:06.499214+00:00"
       },
-      "genre_briefs": [],
-      "coverage_note": "ピックアップは発表元・技術解説で内容を確認した記事です。考察は編集上の解釈で、需要の実測ではありません。未確認の記事は保管庫に残します。",
+      "genre_briefs": [
+        {
+          "category": "ai",
+          "label": "生成AI",
+          "stories": [
+            {
+              "article_id": "830406d1c88131c406928cd0",
+              "category": "ai",
+              "headline": "Scaling a coordinated response to critical vulnerabilities",
+              "summary": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades.",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://openai.com/index/vulnerability-response-with-ai/",
+              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "OpenAI",
+              "origin_kind": "official",
+              "tags": [],
+              "review_method": "extractive",
+              "generated_at": "2026-12-09T05:26:06.499214+00:00",
+              "published_at": "2026-12-08T18:00:00Z"
+            },
+            {
+              "article_id": "fceea227b932c4e63ad3af74",
+              "category": "ai",
+              "headline": "Perplexity builds and secures AI search with Codex and Daybreak",
+              "summary": "Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak.",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/",
+              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "OpenAI",
+              "origin_kind": "official",
+              "tags": [
+                "development"
+              ],
+              "review_method": "extractive",
+              "generated_at": "2026-12-09T05:26:06.499214+00:00",
+              "published_at": "2026-12-08T08:00:00Z"
+            },
+            {
+              "article_id": "10723b8de58006022c3fb926",
+              "category": "ai",
+              "headline": "Millennium expands access to OpenAI models and expertise",
+              "summary": "Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://openai.com/index/millennium-expands-openai-access/",
+              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "OpenAI",
+              "origin_kind": "official",
+              "tags": [
+                "models"
+              ],
+              "review_method": "extractive",
+              "generated_at": "2026-12-09T05:26:06.499214+00:00",
+              "published_at": "2026-12-08T05:00:00Z"
+            }
+          ]
+        },
+        {
+          "category": "tech",
+          "label": "テック",
+          "stories": [
+            {
+              "article_id": "d97d44aa5fd17f71326d6225",
+              "category": "tech",
+              "headline": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+              "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+              "source_label": "NVIDIA 公式ブログ（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "NVIDIA",
+              "origin_kind": "official",
+              "tags": [],
+              "review_method": "extractive",
+              "generated_at": "2026-12-09T05:26:06.499214+00:00",
+              "published_at": "2026-12-08T16:12:03Z"
+            }
+          ]
+        }
+      ],
+      "coverage_note": "ピックアップは発表元・技術解説で内容を確認した記事です。考察は編集上の解釈で、需要の実測ではありません。未確認の記事は保管庫に残します。 本文の自動抜粋を含みます。AI要約・翻訳ではなく、英語の原文は英語のままです。 自動作成の期間まとめは原文・要約の要点を並べたもので、横断的な考察は未作成です。",
       "topics": [
         {
           "id": "ai-products",
@@ -67515,19 +68337,26 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 5,
-          "publisher_count": 5,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
+          "count": 12,
+          "publisher_count": 11,
+          "summary": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can…",
           "evidence_ids": [
-            "76bc731c47b4f9712717be28",
-            "db85f13de45d16bb0603fe65",
-            "da525ffe4c0bb1e92073849d"
+            "4782864113a14e5e5bf70a66",
+            "0751abd436c37ba60a72565e",
+            "9186c28381fe13605e3cc5d0"
           ],
           "article_ids": [
+            "4782864113a14e5e5bf70a66",
+            "0751abd436c37ba60a72565e",
+            "9186c28381fe13605e3cc5d0",
+            "830406d1c88131c406928cd0",
+            "8caf26bfa193be8305952a5d",
+            "3749276fcb061e8c6d8bde8d",
+            "4cf7fa5b2c7cd78e6a650508",
+            "10723b8de58006022c3fb926",
             "76bc731c47b4f9712717be28",
             "db85f13de45d16bb0603fe65",
             "da525ffe4c0bb1e92073849d",
-            "4782864113a14e5e5bf70a66",
             "cfea156f5ec01c73e7665cbf"
           ]
         },
@@ -67538,26 +68367,36 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 11,
-          "publisher_count": 10,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
+          "count": 21,
+          "publisher_count": 16,
+          "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
           "evidence_ids": [
-            "d15a4da88213280117145d09",
-            "420159bcb57e57e9ca87ccf7",
-            "69cf032de4660b2a34de8042"
+            "a27eec09e1f137adb3f56b4b",
+            "26450b304b266f1a96814a68",
+            "d97d44aa5fd17f71326d6225"
           ],
           "article_ids": [
+            "a27eec09e1f137adb3f56b4b",
+            "26450b304b266f1a96814a68",
+            "d97d44aa5fd17f71326d6225",
+            "ec91914601448dc01536920e",
+            "24923831a9f5418c7e48006b",
+            "70ce8147911b43b07c89b6f0",
             "d15a4da88213280117145d09",
+            "1c8c01d87943ee42ff03bb05",
             "420159bcb57e57e9ca87ccf7",
+            "5d7efd10bf4257ed26b8239f",
             "69cf032de4660b2a34de8042",
             "578c14805191478e8d012f32",
             "fb9efef96f63e108fa360ac7",
+            "36a21f64227fc15dc6051401",
             "6730ebc5e9f3141eae2a1de9",
             "ae80f1822bfcf19c2b692831",
             "e75687fe26b69cad566938c7",
             "c0d4e2c7a328b3af0e69e686",
             "dfef51916f5ac32be5c20a85",
-            "99926afe9b0976db783517e8"
+            "99926afe9b0976db783517e8",
+            "30cfdd7e0aa7ca0896b3ead1"
           ]
         },
         {
@@ -67567,20 +68406,31 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 15,
-          "publisher_count": 10,
+          "count": 26,
+          "publisher_count": 16,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "fdf75aa7f2bafba7cbb10eb1",
-            "468179ab72462f251d2030bf",
-            "1acfffbf75be1fb187618c82"
+            "eb340b2e4b4e76a52f274d91",
+            "54f4953c3faafd255fb199a0",
+            "733faa5520debaef228517a7"
           ],
           "article_ids": [
+            "eb340b2e4b4e76a52f274d91",
+            "4c8034b54d9ccf4e01570f5a",
+            "54f4953c3faafd255fb199a0",
+            "733faa5520debaef228517a7",
+            "e7266c7f99084b493b3d9cfa",
+            "eac5c0a1cbfa129c8acd886e",
+            "d1cf57a21c088319d70a65df",
+            "83739374a37ff1ae48d151e2",
+            "e858610aed36418b197e967f",
+            "f545a00c3a15373db82598ed",
             "fdf75aa7f2bafba7cbb10eb1",
             "468179ab72462f251d2030bf",
             "1acfffbf75be1fb187618c82",
             "aedc3035629dac82dabea3df",
             "a1757fc88c20c3f65e5aa745",
+            "02ead5c9f58f13ef80f88866",
             "71a84d96425d95ca032e6a9c",
             "668b594fe3dd0d2e176c9e37",
             "7e896866a4620b1835f2d8fa",
@@ -67591,32 +68441,6 @@
             "350a60c0e6c5ab9ed8ea50db",
             "57faed5b96cebecf162b6517",
             "b06bd40712a6e582d25b6f9a"
-          ]
-        },
-        {
-          "id": "ai-safety",
-          "category": "ai",
-          "label": "AIの権利・安全性",
-          "words": [
-            "権利",
-            "著作",
-            "訴訟",
-            "規制",
-            "保護",
-            "模倣",
-            "漏えい",
-            "安全"
-          ],
-          "insight": "AIの利用検討では、機能の評価とあわせて入力データや生成物の扱いを確認する必要がある。",
-          "question": "子どもや家族の情報を扱うなら、保存範囲と同意の設計を先に検討したい。",
-          "count": 1,
-          "publisher_count": 1,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
-          "evidence_ids": [
-            "b33b4304bb83acb6b89e7e9b"
-          ],
-          "article_ids": [
-            "b33b4304bb83acb6b89e7e9b"
           ]
         },
         {
@@ -67634,31 +68458,127 @@
           ],
           "insight": "育児相談を扱うサービスは、回答の速さに加えて専門家へつなぐ導線を確認したい。",
           "question": "保護者が困った時に、相談先の選択や予約の負担を減らせるか。",
-          "count": 1,
-          "publisher_count": 1,
+          "count": 3,
+          "publisher_count": 3,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
+            "5a0bb9c6a6b6107be6f762e0",
+            "2d61a15aecaf2692481803e2",
             "23de68bc5268022782dc7ee6"
           ],
           "article_ids": [
+            "5a0bb9c6a6b6107be6f762e0",
+            "2d61a15aecaf2692481803e2",
             "23de68bc5268022782dc7ee6"
+          ]
+        },
+        {
+          "id": "ai-agents",
+          "category": "ai",
+          "label": "AIエージェント・開発の自動化",
+          "words": [
+            "エージェント",
+            "agent",
+            "Claude Code",
+            "Codex",
+            "自動化",
+            "交渉",
+            "開発"
+          ],
+          "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
+          "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
+          "count": 2,
+          "publisher_count": 2,
+          "summary": "Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak.",
+          "evidence_ids": [
+            "fceea227b932c4e63ad3af74",
+            "0bb2a977d50c6f4c3c6b28d9"
+          ],
+          "article_ids": [
+            "fceea227b932c4e63ad3af74",
+            "0bb2a977d50c6f4c3c6b28d9"
           ]
         }
       ],
-      "total_topics": 5,
-      "insights": [],
+      "total_topics": 6,
+      "insights": [
+        {
+          "category": "ai",
+          "label": "生成AI：本文からの簡易まとめ",
+          "required_ids": [
+            "830406d1c88131c406928cd0",
+            "fceea227b932c4e63ad3af74",
+            "10723b8de58006022c3fb926"
+          ],
+          "observation": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. ／ Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak. ／ Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can…",
+          "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
+          "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
+          "review_method": "extractive",
+          "evidence_ids": [
+            "830406d1c88131c406928cd0",
+            "fceea227b932c4e63ad3af74",
+            "10723b8de58006022c3fb926"
+          ]
+        },
+        {
+          "category": "tech",
+          "label": "テック：本文からの簡易まとめ",
+          "required_ids": [
+            "d97d44aa5fd17f71326d6225"
+          ],
+          "observation": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
+          "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
+          "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
+          "review_method": "extractive",
+          "evidence_ids": [
+            "d97d44aa5fd17f71326d6225"
+          ]
+        }
+      ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
+        "a27eec09e1f137adb3f56b4b",
+        "eb340b2e4b4e76a52f274d91",
+        "4c8034b54d9ccf4e01570f5a",
+        "26450b304b266f1a96814a68",
+        "54f4953c3faafd255fb199a0",
+        "733faa5520debaef228517a7",
+        "4782864113a14e5e5bf70a66",
+        "5a0bb9c6a6b6107be6f762e0",
+        "e7266c7f99084b493b3d9cfa",
+        "0751abd436c37ba60a72565e",
+        "9186c28381fe13605e3cc5d0",
+        "830406d1c88131c406928cd0",
+        "d97d44aa5fd17f71326d6225",
+        "eac5c0a1cbfa129c8acd886e",
+        "ec91914601448dc01536920e",
+        "8caf26bfa193be8305952a5d",
+        "24923831a9f5418c7e48006b",
+        "70ce8147911b43b07c89b6f0",
+        "d1cf57a21c088319d70a65df",
+        "3749276fcb061e8c6d8bde8d",
+        "4cf7fa5b2c7cd78e6a650508",
+        "fceea227b932c4e63ad3af74",
+        "83739374a37ff1ae48d151e2",
+        "e858610aed36418b197e967f",
+        "f545a00c3a15373db82598ed",
         "fdf75aa7f2bafba7cbb10eb1",
         "468179ab72462f251d2030bf",
+        "10723b8de58006022c3fb926",
         "d15a4da88213280117145d09",
         "1acfffbf75be1fb187618c82",
+        "1c8c01d87943ee42ff03bb05",
         "420159bcb57e57e9ca87ccf7",
         "aedc3035629dac82dabea3df",
+        "5d7efd10bf4257ed26b8239f",
         "a1757fc88c20c3f65e5aa745",
+        "0bb2a977d50c6f4c3c6b28d9",
         "69cf032de4660b2a34de8042",
         "578c14805191478e8d012f32",
+        "02ead5c9f58f13ef80f88866",
+        "2d61a15aecaf2692481803e2",
         "fb9efef96f63e108fa360ac7",
+        "36a21f64227fc15dc6051401",
         "76bc731c47b4f9712717be28",
         "db85f13de45d16bb0603fe65",
         "6730ebc5e9f3141eae2a1de9",
@@ -67677,11 +68597,11 @@
         "350a60c0e6c5ab9ed8ea50db",
         "c0d4e2c7a328b3af0e69e686",
         "57faed5b96cebecf162b6517",
-        "4782864113a14e5e5bf70a66",
         "dfef51916f5ac32be5c20a85",
         "cfea156f5ec01c73e7665cbf",
         "b06bd40712a6e582d25b6f9a",
-        "99926afe9b0976db783517e8"
+        "99926afe9b0976db783517e8",
+        "30cfdd7e0aa7ca0896b3ead1"
       ]
     },
     {
@@ -67689,25 +68609,26 @@
       "kind": "monthly",
       "period_start": "2026-12-01",
       "period_end": "2026-12-31",
-      "generated_at": "2026-12-08T16:01:43.793344+09:00",
+      "generated_at": "2026-12-09T14:26:07.016957+09:00",
       "is_complete": false,
-      "article_count": 258,
+      "article_count": 294,
       "category_counts": {
-        "parenting": 65,
-        "tech": 75,
-        "ai": 118
+        "tech": 85,
+        "parenting": 79,
+        "ai": 130
       },
-      "overview": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. ／ Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. ／ This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering… When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs,… ／ At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more… ／ “We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her…",
+      "overview": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. ／ Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak. ／ Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can… Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. ／ When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs,… ／ At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more…",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-08T07:01:43.373964+00:00",
+        "attempted_at": "2026-12-09T05:26:06.499214+00:00",
         "model": null,
         "mode": "extractive",
-        "new_reviews": 2,
+        "new_reviews": 4,
         "updated_periods": [
           "overview",
+          "weekly",
           "monthly"
         ],
         "errors": [],
@@ -67744,7 +68665,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-08T07:01:43.373964+00:00"
+        "last_success_at": "2026-12-09T05:26:06.499214+00:00"
       },
       "genre_briefs": [
         {
@@ -67752,52 +68673,56 @@
           "label": "生成AI",
           "stories": [
             {
-              "article_id": "d0cfe96056fda7d73a69a4a2",
+              "article_id": "830406d1c88131c406928cd0",
               "category": "ai",
-              "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-              "summary": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.",
+              "headline": "Scaling a coordinated response to critical vulnerabilities",
+              "summary": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades.",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+              "source_url": "https://openai.com/index/vulnerability-response-with-ai/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
               "tags": [],
               "review_method": "extractive",
-              "generated_at": "2026-12-06T02:12:12.581121+00:00",
-              "published_at": "2026-12-05T09:00:00Z"
+              "generated_at": "2026-12-09T05:26:06.499214+00:00",
+              "published_at": "2026-12-08T18:00:00Z"
             },
             {
-              "article_id": "9559b243229ac868ee0fdd22",
+              "article_id": "fceea227b932c4e63ad3af74",
               "category": "ai",
-              "headline": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-              "summary": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.",
+              "headline": "Perplexity builds and secures AI search with Codex and Daybreak",
+              "summary": "Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak.",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-              "source_label": "Anthropic 公式（本文の自動抜粋）",
-              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "Anthropic",
-              "origin_kind": "official",
-              "tags": [],
-              "review_method": "extractive",
-              "generated_at": "2026-12-06T02:12:12.581121+00:00",
-              "published_at": "2026-12-05T00:00:00Z"
-            },
-            {
-              "article_id": "19eec6151b03eb812b15235c",
-              "category": "ai",
-              "headline": "Expanding AI access for California’s public servants",
-              "summary": "This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering…",
-              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/expanding-ai-access-california-government/",
+              "source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
-              "tags": [],
+              "tags": [
+                "development"
+              ],
               "review_method": "extractive",
-              "generated_at": "2026-12-05T02:50:07.881796+00:00",
-              "published_at": "2026-12-04T16:00:00Z"
+              "generated_at": "2026-12-09T05:26:06.499214+00:00",
+              "published_at": "2026-12-08T08:00:00Z"
+            },
+            {
+              "article_id": "10723b8de58006022c3fb926",
+              "category": "ai",
+              "headline": "Millennium expands access to OpenAI models and expertise",
+              "summary": "Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://openai.com/index/millennium-expands-openai-access/",
+              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "OpenAI",
+              "origin_kind": "official",
+              "tags": [
+                "models"
+              ],
+              "review_method": "extractive",
+              "generated_at": "2026-12-09T05:26:06.499214+00:00",
+              "published_at": "2026-12-08T05:00:00Z"
             }
           ]
         },
@@ -67805,6 +68730,22 @@
           "category": "tech",
           "label": "テック",
           "stories": [
+            {
+              "article_id": "d97d44aa5fd17f71326d6225",
+              "category": "tech",
+              "headline": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+              "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+              "source_label": "NVIDIA 公式ブログ（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "NVIDIA",
+              "origin_kind": "official",
+              "tags": [],
+              "review_method": "extractive",
+              "generated_at": "2026-12-09T05:26:06.499214+00:00",
+              "published_at": "2026-12-08T16:12:03Z"
+            },
             {
               "article_id": "adeefe7c45edfe2ff9bc01c6",
               "category": "tech",
@@ -67836,25 +68777,6 @@
               "review_method": "extractive",
               "generated_at": "2026-12-03T20:56:50.387208+00:00",
               "published_at": "2026-12-03T16:00:33Z"
-            },
-            {
-              "article_id": "02ea7efb4b78e44948134ed6",
-              "category": "tech",
-              "headline": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-              "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her…",
-              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-              "source_label": "NVIDIA 公式ブログ（本文の自動抜粋）",
-              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "NVIDIA",
-              "origin_kind": "official",
-              "tags": [
-                "models",
-                "development"
-              ],
-              "review_method": "extractive",
-              "generated_at": "2026-12-02T16:40:04.797789+00:00",
-              "published_at": "2026-12-01T23:13:57Z"
             }
           ]
         }
@@ -67868,19 +68790,26 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 97,
-          "publisher_count": 32,
-          "summary": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering…",
+          "count": 107,
+          "publisher_count": 34,
+          "summary": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can…",
           "evidence_ids": [
-            "76bc731c47b4f9712717be28",
-            "db85f13de45d16bb0603fe65",
-            "da525ffe4c0bb1e92073849d"
+            "4782864113a14e5e5bf70a66",
+            "0751abd436c37ba60a72565e",
+            "9186c28381fe13605e3cc5d0"
           ],
           "article_ids": [
+            "4782864113a14e5e5bf70a66",
+            "0751abd436c37ba60a72565e",
+            "9186c28381fe13605e3cc5d0",
+            "830406d1c88131c406928cd0",
+            "8caf26bfa193be8305952a5d",
+            "3749276fcb061e8c6d8bde8d",
+            "4cf7fa5b2c7cd78e6a650508",
+            "10723b8de58006022c3fb926",
             "76bc731c47b4f9712717be28",
             "db85f13de45d16bb0603fe65",
             "da525ffe4c0bb1e92073849d",
-            "4782864113a14e5e5bf70a66",
             "cfea156f5ec01c73e7665cbf",
             "27f597ac31e72168cbe5aff4",
             "96810b6cf772c5f54d4de8cc",
@@ -67893,10 +68822,12 @@
             "9b588690680f85507e2c607c",
             "f6d3cc236e05d11d2de3d210",
             "1d8ececd6f38452902446fde",
+            "ccd04d8bf76fbb03366c88e7",
             "9559b243229ac868ee0fdd22",
             "303aa7018fe80b8468d18213",
             "61e9e6f7452078e8424396d8",
             "19eec6151b03eb812b15235c",
+            "80a821e9479ffa8987e228d6",
             "8cd305ef59f25538359dcb74",
             "55895438f375e1c7b7ffa4d3",
             "93c91cd16d2a779a3cfbe158",
@@ -67905,6 +68836,7 @@
             "f8ca84d6eaea4ff436160ea3",
             "bbb5240c07ec203fc7548809",
             "31ffa38fd337f46d8c0fe9c3",
+            "52b9e758931dd1946e0a102f",
             "64a9dcb158a48b9878c5657b",
             "0fa829f6890f4ab8d4df2c12",
             "cabddae6f998ce3e9c434708",
@@ -67983,33 +68915,42 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 74,
-          "publisher_count": 43,
-          "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs,… At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more… “We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her…",
+          "count": 84,
+          "publisher_count": 47,
+          "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs,… At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more…",
           "evidence_ids": [
-            "d15a4da88213280117145d09",
-            "420159bcb57e57e9ca87ccf7",
-            "69cf032de4660b2a34de8042"
+            "a27eec09e1f137adb3f56b4b",
+            "26450b304b266f1a96814a68",
+            "d97d44aa5fd17f71326d6225"
           ],
           "article_ids": [
+            "a27eec09e1f137adb3f56b4b",
+            "26450b304b266f1a96814a68",
+            "d97d44aa5fd17f71326d6225",
+            "ec91914601448dc01536920e",
+            "24923831a9f5418c7e48006b",
+            "70ce8147911b43b07c89b6f0",
             "d15a4da88213280117145d09",
+            "1c8c01d87943ee42ff03bb05",
             "420159bcb57e57e9ca87ccf7",
+            "5d7efd10bf4257ed26b8239f",
             "69cf032de4660b2a34de8042",
             "578c14805191478e8d012f32",
             "fb9efef96f63e108fa360ac7",
+            "36a21f64227fc15dc6051401",
             "6730ebc5e9f3141eae2a1de9",
             "ae80f1822bfcf19c2b692831",
             "e75687fe26b69cad566938c7",
             "c0d4e2c7a328b3af0e69e686",
             "dfef51916f5ac32be5c20a85",
             "99926afe9b0976db783517e8",
+            "30cfdd7e0aa7ca0896b3ead1",
             "d7e690561732d27c5515a7e9",
             "001472a43a5143bf035660a5",
             "95552c57dc0240c851b2a493",
             "2d95ec647dc6433a994ec0f2",
             "162435c15e0238e42e05bb5c",
             "e6739a7ca30dcd08a4da9bf9",
-            "30cfdd7e0aa7ca0896b3ead1",
             "d4e7c8459461952de2b6b22c",
             "8919f287399c08651407ad62",
             "6ca6460a8be81000023c2a50",
@@ -68050,6 +68991,7 @@
             "e435c9dee8524cb147a471c0",
             "ccf87996e048394254cb5455",
             "b9a3ebc4d14cce9afa82938a",
+            "4fbbaafb25d52a8fd5df9b6b",
             "02ea7efb4b78e44948134ed6",
             "c6d0d8c0db6236afedbcd3ad",
             "e9406bf0b480a982a1af3801",
@@ -68075,20 +69017,31 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 61,
-          "publisher_count": 34,
+          "count": 73,
+          "publisher_count": 39,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "fdf75aa7f2bafba7cbb10eb1",
-            "468179ab72462f251d2030bf",
-            "1acfffbf75be1fb187618c82"
+            "eb340b2e4b4e76a52f274d91",
+            "54f4953c3faafd255fb199a0",
+            "733faa5520debaef228517a7"
           ],
           "article_ids": [
+            "eb340b2e4b4e76a52f274d91",
+            "4c8034b54d9ccf4e01570f5a",
+            "54f4953c3faafd255fb199a0",
+            "733faa5520debaef228517a7",
+            "e7266c7f99084b493b3d9cfa",
+            "eac5c0a1cbfa129c8acd886e",
+            "d1cf57a21c088319d70a65df",
+            "83739374a37ff1ae48d151e2",
+            "e858610aed36418b197e967f",
+            "f545a00c3a15373db82598ed",
             "fdf75aa7f2bafba7cbb10eb1",
             "468179ab72462f251d2030bf",
             "1acfffbf75be1fb187618c82",
             "aedc3035629dac82dabea3df",
             "a1757fc88c20c3f65e5aa745",
+            "02ead5c9f58f13ef80f88866",
             "71a84d96425d95ca032e6a9c",
             "668b594fe3dd0d2e176c9e37",
             "7e896866a4620b1835f2d8fa",
@@ -68144,6 +69097,7 @@
             "59526670513a18f9213cb00b",
             "ad987b863fd4093a0f320a5e",
             "f131ddd21c66f93a85fbb910",
+            "30c2bd191169c05043c21d12",
             "b651d1a7c818b895701eceb6"
           ]
         },
@@ -68162,15 +69116,17 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 15,
-          "publisher_count": 12,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
+          "count": 17,
+          "publisher_count": 13,
+          "summary": "Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak.",
           "evidence_ids": [
-            "cf7541a5c935862aa36d6779",
-            "d2c9e269099102acec6d050d",
-            "c0d2240eba6546c226690f3c"
+            "fceea227b932c4e63ad3af74",
+            "0bb2a977d50c6f4c3c6b28d9",
+            "cf7541a5c935862aa36d6779"
           ],
           "article_ids": [
+            "fceea227b932c4e63ad3af74",
+            "0bb2a977d50c6f4c3c6b28d9",
             "cf7541a5c935862aa36d6779",
             "d2c9e269099102acec6d050d",
             "c0d2240eba6546c226690f3c",
@@ -68228,51 +69184,83 @@
           "category": "ai",
           "label": "生成AI：本文からの簡易まとめ",
           "required_ids": [
-            "d0cfe96056fda7d73a69a4a2",
-            "9559b243229ac868ee0fdd22",
-            "19eec6151b03eb812b15235c"
+            "830406d1c88131c406928cd0",
+            "fceea227b932c4e63ad3af74",
+            "10723b8de58006022c3fb926"
           ],
-          "observation": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. ／ Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. ／ This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering…",
+          "observation": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. ／ Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak. ／ Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can…",
           "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
           "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
           "review_method": "extractive",
           "evidence_ids": [
-            "d0cfe96056fda7d73a69a4a2",
-            "9559b243229ac868ee0fdd22",
-            "19eec6151b03eb812b15235c"
+            "830406d1c88131c406928cd0",
+            "fceea227b932c4e63ad3af74",
+            "10723b8de58006022c3fb926"
           ]
         },
         {
           "category": "tech",
           "label": "テック：本文からの簡易まとめ",
           "required_ids": [
+            "d97d44aa5fd17f71326d6225",
             "adeefe7c45edfe2ff9bc01c6",
-            "01fa6bc0ead5694de85aa5cd",
-            "02ea7efb4b78e44948134ed6"
+            "01fa6bc0ead5694de85aa5cd"
           ],
-          "observation": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs,… ／ At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more… ／ “We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her…",
+          "observation": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. ／ When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs,… ／ At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more…",
           "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
           "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
           "review_method": "extractive",
           "evidence_ids": [
+            "d97d44aa5fd17f71326d6225",
             "adeefe7c45edfe2ff9bc01c6",
-            "01fa6bc0ead5694de85aa5cd",
-            "02ea7efb4b78e44948134ed6"
+            "01fa6bc0ead5694de85aa5cd"
           ]
         }
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
+        "a27eec09e1f137adb3f56b4b",
+        "eb340b2e4b4e76a52f274d91",
+        "4c8034b54d9ccf4e01570f5a",
+        "26450b304b266f1a96814a68",
+        "54f4953c3faafd255fb199a0",
+        "733faa5520debaef228517a7",
+        "4782864113a14e5e5bf70a66",
+        "5a0bb9c6a6b6107be6f762e0",
+        "e7266c7f99084b493b3d9cfa",
+        "0751abd436c37ba60a72565e",
+        "9186c28381fe13605e3cc5d0",
+        "830406d1c88131c406928cd0",
+        "d97d44aa5fd17f71326d6225",
+        "eac5c0a1cbfa129c8acd886e",
+        "ec91914601448dc01536920e",
+        "8caf26bfa193be8305952a5d",
+        "24923831a9f5418c7e48006b",
+        "70ce8147911b43b07c89b6f0",
+        "d1cf57a21c088319d70a65df",
+        "3749276fcb061e8c6d8bde8d",
+        "4cf7fa5b2c7cd78e6a650508",
+        "fceea227b932c4e63ad3af74",
+        "83739374a37ff1ae48d151e2",
+        "e858610aed36418b197e967f",
+        "f545a00c3a15373db82598ed",
         "fdf75aa7f2bafba7cbb10eb1",
         "468179ab72462f251d2030bf",
+        "10723b8de58006022c3fb926",
         "d15a4da88213280117145d09",
         "1acfffbf75be1fb187618c82",
+        "1c8c01d87943ee42ff03bb05",
         "420159bcb57e57e9ca87ccf7",
         "aedc3035629dac82dabea3df",
+        "5d7efd10bf4257ed26b8239f",
         "a1757fc88c20c3f65e5aa745",
+        "0bb2a977d50c6f4c3c6b28d9",
         "69cf032de4660b2a34de8042",
         "578c14805191478e8d012f32",
+        "02ead5c9f58f13ef80f88866",
+        "2d61a15aecaf2692481803e2",
         "fb9efef96f63e108fa360ac7",
+        "36a21f64227fc15dc6051401",
         "76bc731c47b4f9712717be28",
         "db85f13de45d16bb0603fe65",
         "6730ebc5e9f3141eae2a1de9",
@@ -68291,11 +69279,11 @@
         "350a60c0e6c5ab9ed8ea50db",
         "c0d4e2c7a328b3af0e69e686",
         "57faed5b96cebecf162b6517",
-        "4782864113a14e5e5bf70a66",
         "dfef51916f5ac32be5c20a85",
         "cfea156f5ec01c73e7665cbf",
         "b06bd40712a6e582d25b6f9a",
         "99926afe9b0976db783517e8",
+        "30cfdd7e0aa7ca0896b3ead1",
         "08553db58f7491692f3b2627",
         "27f597ac31e72168cbe5aff4",
         "cf7541a5c935862aa36d6779",
@@ -68312,6 +69300,7 @@
         "001472a43a5143bf035660a5",
         "95552c57dc0240c851b2a493",
         "1d8ececd6f38452902446fde",
+        "ccd04d8bf76fbb03366c88e7",
         "2d95ec647dc6433a994ec0f2",
         "1157c285f3b438820381ab1e",
         "9559b243229ac868ee0fdd22",
@@ -68321,7 +69310,6 @@
         "303aa7018fe80b8468d18213",
         "61e9e6f7452078e8424396d8",
         "19eec6151b03eb812b15235c",
-        "30cfdd7e0aa7ca0896b3ead1",
         "c9603247c3218cff46e017c4",
         "f857bee267f85bb5d40f4453",
         "d4e7c8459461952de2b6b22c",
@@ -68341,6 +69329,7 @@
         "a71ac74420e0b43918d19bed",
         "b6cfc2105f3a82b7356905a6",
         "a1e8541bde07c121ea68cf42",
+        "80a821e9479ffa8987e228d6",
         "c0d2240eba6546c226690f3c",
         "8cd305ef59f25538359dcb74",
         "55895438f375e1c7b7ffa4d3",
@@ -68352,6 +69341,7 @@
         "bbb5240c07ec203fc7548809",
         "7bdb1757975f1dc9b6e10c6a",
         "31ffa38fd337f46d8c0fe9c3",
+        "52b9e758931dd1946e0a102f",
         "64a9dcb158a48b9878c5657b",
         "0fa829f6890f4ab8d4df2c12",
         "8d0c2f9dfc98fd479daf006e",
@@ -68462,6 +69452,7 @@
         "66638accce1852a00da2d2b4",
         "e30033a11112f618d2e307ab",
         "50f8d9d4ea9116acdf088d0f",
+        "4fbbaafb25d52a8fd5df9b6b",
         "a30f8b0cf98282e5dc31982b",
         "a11684ec95bb8981553ff9f2",
         "4491b2a095515dc28cde2673",
@@ -68516,6 +69507,7 @@
         "ad987b863fd4093a0f320a5e",
         "9ebb96a1a6a37303e2aeeb7e",
         "f131ddd21c66f93a85fbb910",
+        "30c2bd191169c05043c21d12",
         "66032b3a8362322d05c5b22b",
         "b651d1a7c818b895701eceb6",
         "2393adfdd50c88f6ce61ee39",
@@ -68528,12 +69520,12 @@
       "kind": "weekly",
       "period_start": "2026-11-30",
       "period_end": "2026-12-06",
-      "generated_at": "2026-12-08T16:01:43.793344+09:00",
+      "generated_at": "2026-12-09T14:26:07.016957+09:00",
       "is_complete": true,
-      "article_count": 259,
+      "article_count": 264,
       "category_counts": {
-        "parenting": 63,
-        "ai": 123,
+        "parenting": 64,
+        "ai": 127,
         "tech": 73
       },
       "overview": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. ／ Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. ／ This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering… When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs,… ／ At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more… ／ “We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her…",
@@ -68541,12 +69533,13 @@
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-08T07:01:43.373964+00:00",
+        "attempted_at": "2026-12-09T05:26:06.499214+00:00",
         "model": null,
         "mode": "extractive",
-        "new_reviews": 2,
+        "new_reviews": 4,
         "updated_periods": [
           "overview",
+          "weekly",
           "monthly"
         ],
         "errors": [],
@@ -68583,7 +69576,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-08T07:01:43.373964+00:00"
+        "last_success_at": "2026-12-09T05:26:06.499214+00:00"
       },
       "genre_briefs": [
         {
@@ -68707,8 +69700,8 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 102,
-          "publisher_count": 31,
+          "count": 105,
+          "publisher_count": 32,
           "summary": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering…",
           "evidence_ids": [
             "27f597ac31e72168cbe5aff4",
@@ -68727,10 +69720,12 @@
             "9b588690680f85507e2c607c",
             "f6d3cc236e05d11d2de3d210",
             "1d8ececd6f38452902446fde",
+            "ccd04d8bf76fbb03366c88e7",
             "9559b243229ac868ee0fdd22",
             "303aa7018fe80b8468d18213",
             "61e9e6f7452078e8424396d8",
             "19eec6151b03eb812b15235c",
+            "80a821e9479ffa8987e228d6",
             "8cd305ef59f25538359dcb74",
             "55895438f375e1c7b7ffa4d3",
             "93c91cd16d2a779a3cfbe158",
@@ -68739,6 +69734,7 @@
             "f8ca84d6eaea4ff436160ea3",
             "bbb5240c07ec203fc7548809",
             "31ffa38fd337f46d8c0fe9c3",
+            "52b9e758931dd1946e0a102f",
             "64a9dcb158a48b9878c5657b",
             "0fa829f6890f4ab8d4df2c12",
             "cabddae6f998ce3e9c434708",
@@ -68808,15 +69804,15 @@
             "f4cb739b05e3da447eaee661",
             "9ebb96a1a6a37303e2aeeb7e",
             "8371ce8df20243ead3b3dfe4",
-            "b90bfa0797847b726e25b1a8",
             "c9b1ec325c5a67cacaae9543",
+            "b90bfa0797847b726e25b1a8",
             "a64619ec7c3fea99408d823d",
+            "19f93dd54fdf0db6f1fbb5b7",
             "5cdf9ac3ce04bb6042e7d586",
             "db501186e62b112f41506262",
             "84153f844335d9610b507d77",
             "1e2b21bf55c4b2ad4f984616",
             "00b149c41cb40574da0d6bce",
-            "19f93dd54fdf0db6f1fbb5b7",
             "7650fe67e8109e65011da5f0"
           ]
         },
@@ -68842,7 +69838,6 @@
             "2d95ec647dc6433a994ec0f2",
             "162435c15e0238e42e05bb5c",
             "e6739a7ca30dcd08a4da9bf9",
-            "30cfdd7e0aa7ca0896b3ead1",
             "d4e7c8459461952de2b6b22c",
             "8919f287399c08651407ad62",
             "6ca6460a8be81000023c2a50",
@@ -68884,6 +69879,7 @@
             "e435c9dee8524cb147a471c0",
             "ccf87996e048394254cb5455",
             "b9a3ebc4d14cce9afa82938a",
+            "4fbbaafb25d52a8fd5df9b6b",
             "02ea7efb4b78e44948134ed6",
             "c6d0d8c0db6236afedbcd3ad",
             "e9406bf0b480a982a1af3801",
@@ -68917,7 +69913,7 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 60,
+          "count": 61,
           "publisher_count": 33,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
@@ -68971,11 +69967,12 @@
             "59526670513a18f9213cb00b",
             "ad987b863fd4093a0f320a5e",
             "f131ddd21c66f93a85fbb910",
+            "30c2bd191169c05043c21d12",
             "b651d1a7c818b895701eceb6",
             "89e4aff434e5b147d3243d7a",
             "c7ed6e5807881839e08f30aa",
-            "4f5f50f8a262a2741d96a99a",
             "c3696c3d5eb971d70a44bc50",
+            "4f5f50f8a262a2741d96a99a",
             "8c03a1489f2ebb962fbb01ba",
             "68be231464b2b5511a88a5db",
             "9d2baec63fc9cb76fc31f64b",
@@ -69003,8 +70000,8 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 16,
-          "publisher_count": 12,
+          "count": 17,
+          "publisher_count": 13,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
             "cf7541a5c935862aa36d6779",
@@ -69027,7 +70024,8 @@
             "ace3166f106da6353ee5545a",
             "b38d0d509e5fc2e690768c54",
             "2393adfdd50c88f6ce61ee39",
-            "c66d32a5973254d102ac3299"
+            "c66d32a5973254d102ac3299",
+            "8c28cc6ba473568d197d33f0"
           ]
         },
         {
@@ -69120,6 +70118,7 @@
         "001472a43a5143bf035660a5",
         "95552c57dc0240c851b2a493",
         "1d8ececd6f38452902446fde",
+        "ccd04d8bf76fbb03366c88e7",
         "2d95ec647dc6433a994ec0f2",
         "1157c285f3b438820381ab1e",
         "9559b243229ac868ee0fdd22",
@@ -69129,7 +70128,6 @@
         "303aa7018fe80b8468d18213",
         "61e9e6f7452078e8424396d8",
         "19eec6151b03eb812b15235c",
-        "30cfdd7e0aa7ca0896b3ead1",
         "c9603247c3218cff46e017c4",
         "f857bee267f85bb5d40f4453",
         "d4e7c8459461952de2b6b22c",
@@ -69150,6 +70148,7 @@
         "a71ac74420e0b43918d19bed",
         "b6cfc2105f3a82b7356905a6",
         "a1e8541bde07c121ea68cf42",
+        "80a821e9479ffa8987e228d6",
         "c0d2240eba6546c226690f3c",
         "8cd305ef59f25538359dcb74",
         "55895438f375e1c7b7ffa4d3",
@@ -69161,6 +70160,7 @@
         "bbb5240c07ec203fc7548809",
         "7bdb1757975f1dc9b6e10c6a",
         "31ffa38fd337f46d8c0fe9c3",
+        "52b9e758931dd1946e0a102f",
         "64a9dcb158a48b9878c5657b",
         "0fa829f6890f4ab8d4df2c12",
         "8d0c2f9dfc98fd479daf006e",
@@ -69271,6 +70271,7 @@
         "66638accce1852a00da2d2b4",
         "e30033a11112f618d2e307ab",
         "50f8d9d4ea9116acdf088d0f",
+        "4fbbaafb25d52a8fd5df9b6b",
         "a30f8b0cf98282e5dc31982b",
         "a11684ec95bb8981553ff9f2",
         "4491b2a095515dc28cde2673",
@@ -69325,22 +70326,25 @@
         "ad987b863fd4093a0f320a5e",
         "9ebb96a1a6a37303e2aeeb7e",
         "f131ddd21c66f93a85fbb910",
+        "30c2bd191169c05043c21d12",
         "66032b3a8362322d05c5b22b",
         "b651d1a7c818b895701eceb6",
         "2393adfdd50c88f6ce61ee39",
         "8371ce8df20243ead3b3dfe4",
         "5e4958a49486028944029fee",
-        "b90bfa0797847b726e25b1a8",
         "89e4aff434e5b147d3243d7a",
         "c9b1ec325c5a67cacaae9543",
         "c7ed6e5807881839e08f30aa",
+        "b90bfa0797847b726e25b1a8",
         "c66d32a5973254d102ac3299",
+        "a64619ec7c3fea99408d823d",
+        "c3696c3d5eb971d70a44bc50",
+        "19f93dd54fdf0db6f1fbb5b7",
         "4f5f50f8a262a2741d96a99a",
         "21cc7f51d7d57d22925c85ac",
-        "a64619ec7c3fea99408d823d",
+        "8c28cc6ba473568d197d33f0",
         "183b72a9e32ef9518c73eba1",
         "48cb7e4252915ce4bebd9da9",
-        "c3696c3d5eb971d70a44bc50",
         "ecea3b8c533f85aeaa214d1f",
         "5cdf9ac3ce04bb6042e7d586",
         "7b5f05ac693cb6400cd93003",
@@ -69359,7 +70363,6 @@
         "42aad7568e94206cb36930de",
         "00b149c41cb40574da0d6bce",
         "babde9702a93b849db037f39",
-        "19f93dd54fdf0db6f1fbb5b7",
         "7650fe67e8109e65011da5f0",
         "b65e97a5f60c7bfc7422b63d",
         "b767c8aaf3dd4543b140491d"
@@ -73339,12 +74342,12 @@
       "kind": "monthly",
       "period_start": "2026-11-01",
       "period_end": "2026-11-30",
-      "generated_at": "2026-12-08T16:01:43.793344+09:00",
+      "generated_at": "2026-12-09T14:26:07.016957+09:00",
       "is_complete": true,
-      "article_count": 1338,
+      "article_count": 1339,
       "category_counts": {
-        "ai": 678,
         "parenting": 348,
+        "ai": 679,
         "tech": 312
       },
       "overview": "Netomi uses that understanding to decide whether and how to adapt content, offers, and layout together, guided by the customer’s evolving circumstances and the enterprise’s… NVIDIA and Microsoft are extending their full-stack collaboration to help organizations build, customize and deploy intelligent applications — from next-generation infrastructure on Azure to industrial… ／ NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 ／ NVIDIAはSC26で、研究者や開発者向けにDGX Spark HPC Developer Kitを発表し、販売を開始した。DGX Spark 4台をConnectX-7でリング状に直結し、ネットワークスイッチなしで合計512GBのメモリと20TBのNVMeストレージを利用できる。4台構成では材料シミュレーションのLAMMPSなどが実演され、HPC SDKの設定・実行手順書は近日公開予定とされた。 Khan Academyの中間評価機能は、一部の設問で児童・生徒にヒントを出さずに考え方を尋ね、理解と誤解を教員向けに要約する。代数と幾何の各1問を対象にした初期調査では、最初の説明に現れなかった理解が対話で確認された割合は、代数で約20％、幾何で約36％だった。対象学年と導入範囲は資料に明記されておらず、教員が評価結果に基づく推奨学習経路を確認してから児童・生徒に示す仕組みは2027〜28年に計画されている。",
@@ -73352,12 +74355,13 @@
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-08T07:01:43.373964+00:00",
+        "attempted_at": "2026-12-09T05:26:06.499214+00:00",
         "model": null,
         "mode": "extractive",
-        "new_reviews": 2,
+        "new_reviews": 4,
         "updated_periods": [
           "overview",
+          "weekly",
           "monthly"
         ],
         "errors": [],
@@ -73394,7 +74398,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-08T07:01:43.373964+00:00"
+        "last_success_at": "2026-12-09T05:26:06.499214+00:00"
       },
       "genre_briefs": [
         {
@@ -73593,20 +74597,20 @@
           "publisher_count": 73,
           "summary": "By Sam Altman, Greg Brockman, and OpenAI Our core belief is that AI should maximize human empowerment and ensure that people remain in control of… At Detroit-based ⁠ (opens in a new window) Smart Biz iT ⁠ (opens in a new window) , his team helps startups and small businesses…",
           "evidence_ids": [
-            "b90bfa0797847b726e25b1a8",
             "c9b1ec325c5a67cacaae9543",
+            "b90bfa0797847b726e25b1a8",
             "a64619ec7c3fea99408d823d"
           ],
           "article_ids": [
-            "b90bfa0797847b726e25b1a8",
             "c9b1ec325c5a67cacaae9543",
+            "b90bfa0797847b726e25b1a8",
             "a64619ec7c3fea99408d823d",
+            "19f93dd54fdf0db6f1fbb5b7",
             "5cdf9ac3ce04bb6042e7d586",
             "db501186e62b112f41506262",
             "84153f844335d9610b507d77",
             "1e2b21bf55c4b2ad4f984616",
             "00b149c41cb40574da0d6bce",
-            "19f93dd54fdf0db6f1fbb5b7",
             "7650fe67e8109e65011da5f0",
             "45c210455f6a10beee3db894",
             "d2f959a91e4d1713063a3c5d",
@@ -73615,9 +74619,9 @@
             "06bcc3566a18b4e99adab5c4",
             "46dfe8262a8ecfffc0422472",
             "7a9e3e4476fd3892cd1bb07d",
+            "a4b16a625db6c74e0c347656",
             "89572d8e5a2c5db0e5fdbd0b",
             "1b66f559c967cbc48ded1d4b",
-            "a4b16a625db6c74e0c347656",
             "09a7e5a70559da06b20ebf8a",
             "7304fc46a0855134d34b84cc",
             "a8e22bc0cd755bbab9fae080",
@@ -74510,13 +75514,13 @@
           "evidence_ids": [
             "89e4aff434e5b147d3243d7a",
             "c7ed6e5807881839e08f30aa",
-            "4f5f50f8a262a2741d96a99a"
+            "c3696c3d5eb971d70a44bc50"
           ],
           "article_ids": [
             "89e4aff434e5b147d3243d7a",
             "c7ed6e5807881839e08f30aa",
-            "4f5f50f8a262a2741d96a99a",
             "c3696c3d5eb971d70a44bc50",
+            "4f5f50f8a262a2741d96a99a",
             "8c03a1489f2ebb962fbb01ba",
             "68be231464b2b5511a88a5db",
             "9d2baec63fc9cb76fc31f64b",
@@ -74536,6 +75540,7 @@
             "e057f9ada9f510abafb926fd",
             "6689b3492e98d82feb65262c",
             "b528ff57955fbfdb56f98f89",
+            "6aabecdfd304bb25a74a2588",
             "705f9d385b50d3faa000cf8c",
             "2e7fc42961a07eebf03c3013",
             "1676baf76567bd97ca8ba0db",
@@ -74546,7 +75551,6 @@
             "6777aabd566101a0433dfd9a",
             "3efa7072931577c9d08aee28",
             "7f36e7434a6414d0d0869df2",
-            "6aabecdfd304bb25a74a2588",
             "173bc6052f8b4e4d1c816ff2",
             "26f16410fdc734fcc6e3d914",
             "6235e59045d46a45d7d784f5",
@@ -74855,16 +75859,17 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 95,
+          "count": 96,
           "publisher_count": 31,
           "summary": "Netomi uses that understanding to decide whether and how to adapt content, offers, and layout together, guided by the customer’s evolving circumstances and the enterprise’s…",
           "evidence_ids": [
             "c66d32a5973254d102ac3299",
-            "01a3e8cab9a49e912e3a2bb6",
-            "f3619d80bfc95b6df46ded2f"
+            "8c28cc6ba473568d197d33f0",
+            "01a3e8cab9a49e912e3a2bb6"
           ],
           "article_ids": [
             "c66d32a5973254d102ac3299",
+            "8c28cc6ba473568d197d33f0",
             "01a3e8cab9a49e912e3a2bb6",
             "f3619d80bfc95b6df46ded2f",
             "0f33ff6e60e244d4a0c7dd55",
@@ -75056,17 +76061,19 @@
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
-        "b90bfa0797847b726e25b1a8",
         "89e4aff434e5b147d3243d7a",
         "c9b1ec325c5a67cacaae9543",
         "c7ed6e5807881839e08f30aa",
+        "b90bfa0797847b726e25b1a8",
         "c66d32a5973254d102ac3299",
+        "a64619ec7c3fea99408d823d",
+        "c3696c3d5eb971d70a44bc50",
+        "19f93dd54fdf0db6f1fbb5b7",
         "4f5f50f8a262a2741d96a99a",
         "21cc7f51d7d57d22925c85ac",
-        "a64619ec7c3fea99408d823d",
+        "8c28cc6ba473568d197d33f0",
         "183b72a9e32ef9518c73eba1",
         "48cb7e4252915ce4bebd9da9",
-        "c3696c3d5eb971d70a44bc50",
         "ecea3b8c533f85aeaa214d1f",
         "5cdf9ac3ce04bb6042e7d586",
         "7b5f05ac693cb6400cd93003",
@@ -75085,7 +76092,6 @@
         "42aad7568e94206cb36930de",
         "00b149c41cb40574da0d6bce",
         "babde9702a93b849db037f39",
-        "19f93dd54fdf0db6f1fbb5b7",
         "7650fe67e8109e65011da5f0",
         "b65e97a5f60c7bfc7422b63d",
         "b767c8aaf3dd4543b140491d",
@@ -75127,6 +76133,8 @@
         "63f72a51ccd694c3415ec02f",
         "5ac63db63a275c20cb6f729f",
         "017644ada2d1989acd582d63",
+        "a4b16a625db6c74e0c347656",
+        "6aabecdfd304bb25a74a2588",
         "b44b07a5a1d438c163345d99",
         "89572d8e5a2c5db0e5fdbd0b",
         "e180d0de4d69410be39bd283",
@@ -75139,7 +76147,6 @@
         "1676baf76567bd97ca8ba0db",
         "cfcf08dfab55c5f4f193b126",
         "19d6ac14652d1a061fe5da1e",
-        "a4b16a625db6c74e0c347656",
         "260680bec39e3d8dbac36c47",
         "580ee7592711e380ed63c6c4",
         "9f86562f66482679218a5e2b",
@@ -75150,7 +76157,6 @@
         "09a7e5a70559da06b20ebf8a",
         "415e24e13fa863ca4c0342c5",
         "7f36e7434a6414d0d0869df2",
-        "6aabecdfd304bb25a74a2588",
         "3279a18452116f2118c62ced",
         "f4898a6423b7ff291633d49d",
         "173bc6052f8b4e4d1c816ff2",
@@ -85524,29 +86530,30 @@
   ],
   "reports": {
     "overview": {
-      "id": "c2649ea19a02a209b10e1ab1",
+      "id": "c774c7b3b5129ac493816b7b",
       "kind": "overview",
-      "period_start": "2026-12-02",
-      "period_end": "2026-12-08",
-      "generated_at": "2026-12-08T16:01:43.793344+09:00",
+      "period_start": "2026-12-03",
+      "period_end": "2026-12-09",
+      "generated_at": "2026-12-09T14:26:07.016957+09:00",
       "is_complete": false,
-      "article_count": 220,
+      "article_count": 198,
       "category_counts": {
-        "parenting": 52,
-        "tech": 63,
-        "ai": 105
+        "tech": 58,
+        "parenting": 46,
+        "ai": 94
       },
-      "overview": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. ／ Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. ／ This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering… When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs,… ／ At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more… ／ “We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her…",
+      "overview": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. ／ Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak. ／ Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can… Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. ／ When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs,… ／ At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more…",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-08T07:01:43.373964+00:00",
+        "attempted_at": "2026-12-09T05:26:06.499214+00:00",
         "model": null,
         "mode": "extractive",
-        "new_reviews": 2,
+        "new_reviews": 4,
         "updated_periods": [
           "overview",
+          "weekly",
           "monthly"
         ],
         "errors": [],
@@ -85583,7 +86590,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-08T07:01:43.373964+00:00"
+        "last_success_at": "2026-12-09T05:26:06.499214+00:00"
       },
       "genre_briefs": [
         {
@@ -85591,52 +86598,56 @@
           "label": "生成AI",
           "stories": [
             {
-              "article_id": "d0cfe96056fda7d73a69a4a2",
+              "article_id": "830406d1c88131c406928cd0",
               "category": "ai",
-              "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-              "summary": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.",
+              "headline": "Scaling a coordinated response to critical vulnerabilities",
+              "summary": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades.",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+              "source_url": "https://openai.com/index/vulnerability-response-with-ai/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
               "tags": [],
               "review_method": "extractive",
-              "generated_at": "2026-12-06T02:12:12.581121+00:00",
-              "published_at": "2026-12-05T09:00:00Z"
+              "generated_at": "2026-12-09T05:26:06.499214+00:00",
+              "published_at": "2026-12-08T18:00:00Z"
             },
             {
-              "article_id": "9559b243229ac868ee0fdd22",
+              "article_id": "fceea227b932c4e63ad3af74",
               "category": "ai",
-              "headline": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-              "summary": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.",
+              "headline": "Perplexity builds and secures AI search with Codex and Daybreak",
+              "summary": "Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak.",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-              "source_label": "Anthropic 公式（本文の自動抜粋）",
-              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "Anthropic",
-              "origin_kind": "official",
-              "tags": [],
-              "review_method": "extractive",
-              "generated_at": "2026-12-06T02:12:12.581121+00:00",
-              "published_at": "2026-12-05T00:00:00Z"
-            },
-            {
-              "article_id": "19eec6151b03eb812b15235c",
-              "category": "ai",
-              "headline": "Expanding AI access for California’s public servants",
-              "summary": "This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering…",
-              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/expanding-ai-access-california-government/",
+              "source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
-              "tags": [],
+              "tags": [
+                "development"
+              ],
               "review_method": "extractive",
-              "generated_at": "2026-12-05T02:50:07.881796+00:00",
-              "published_at": "2026-12-04T16:00:00Z"
+              "generated_at": "2026-12-09T05:26:06.499214+00:00",
+              "published_at": "2026-12-08T08:00:00Z"
+            },
+            {
+              "article_id": "10723b8de58006022c3fb926",
+              "category": "ai",
+              "headline": "Millennium expands access to OpenAI models and expertise",
+              "summary": "Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://openai.com/index/millennium-expands-openai-access/",
+              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "OpenAI",
+              "origin_kind": "official",
+              "tags": [
+                "models"
+              ],
+              "review_method": "extractive",
+              "generated_at": "2026-12-09T05:26:06.499214+00:00",
+              "published_at": "2026-12-08T05:00:00Z"
             }
           ]
         },
@@ -85644,6 +86655,22 @@
           "category": "tech",
           "label": "テック",
           "stories": [
+            {
+              "article_id": "d97d44aa5fd17f71326d6225",
+              "category": "tech",
+              "headline": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+              "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+              "source_label": "NVIDIA 公式ブログ（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "NVIDIA",
+              "origin_kind": "official",
+              "tags": [],
+              "review_method": "extractive",
+              "generated_at": "2026-12-09T05:26:06.499214+00:00",
+              "published_at": "2026-12-08T16:12:03Z"
+            },
             {
               "article_id": "adeefe7c45edfe2ff9bc01c6",
               "category": "tech",
@@ -85675,30 +86702,11 @@
               "review_method": "extractive",
               "generated_at": "2026-12-03T20:56:50.387208+00:00",
               "published_at": "2026-12-03T16:00:33Z"
-            },
-            {
-              "article_id": "02ea7efb4b78e44948134ed6",
-              "category": "tech",
-              "headline": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-              "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her…",
-              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-              "source_label": "NVIDIA 公式ブログ（本文の自動抜粋）",
-              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "NVIDIA",
-              "origin_kind": "official",
-              "tags": [
-                "models",
-                "development"
-              ],
-              "review_method": "extractive",
-              "generated_at": "2026-12-02T16:40:04.797789+00:00",
-              "published_at": "2026-12-01T23:13:57Z"
             }
           ]
         }
       ],
-      "coverage_note": "ピックアップは発表元・技術解説で内容を確認した記事です。考察は編集上の解釈で、需要の実測ではありません。未確認の記事は保管庫に残します。 本文の自動抜粋を含みます。AI要約・翻訳ではなく、英語の原文は英語のままです。 自動作成の期間まとめは原文・要約の要点を並べたもので、横断的な考察は未作成です。 継続収集の実績がまだ不足しています。",
+      "coverage_note": "ピックアップは発表元・技術解説で内容を確認した記事です。考察は編集上の解釈で、需要の実測ではありません。未確認の記事は保管庫に残します。 本文の自動抜粋を含みます。AI要約・翻訳ではなく、英語の原文は英語のままです。 自動作成の期間まとめは原文・要約の要点を並べたもので、横断的な考察は未作成です。",
       "topics": [
         {
           "id": "ai-products",
@@ -85707,19 +86715,26 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 86,
-          "publisher_count": 31,
-          "summary": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering…",
+          "count": 77,
+          "publisher_count": 32,
+          "summary": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can…",
           "evidence_ids": [
-            "76bc731c47b4f9712717be28",
-            "db85f13de45d16bb0603fe65",
-            "da525ffe4c0bb1e92073849d"
+            "4782864113a14e5e5bf70a66",
+            "0751abd436c37ba60a72565e",
+            "9186c28381fe13605e3cc5d0"
           ],
           "article_ids": [
+            "4782864113a14e5e5bf70a66",
+            "0751abd436c37ba60a72565e",
+            "9186c28381fe13605e3cc5d0",
+            "830406d1c88131c406928cd0",
+            "8caf26bfa193be8305952a5d",
+            "3749276fcb061e8c6d8bde8d",
+            "4cf7fa5b2c7cd78e6a650508",
+            "10723b8de58006022c3fb926",
             "76bc731c47b4f9712717be28",
             "db85f13de45d16bb0603fe65",
             "da525ffe4c0bb1e92073849d",
-            "4782864113a14e5e5bf70a66",
             "cfea156f5ec01c73e7665cbf",
             "27f597ac31e72168cbe5aff4",
             "96810b6cf772c5f54d4de8cc",
@@ -85732,10 +86747,12 @@
             "9b588690680f85507e2c607c",
             "f6d3cc236e05d11d2de3d210",
             "1d8ececd6f38452902446fde",
+            "ccd04d8bf76fbb03366c88e7",
             "9559b243229ac868ee0fdd22",
             "303aa7018fe80b8468d18213",
             "61e9e6f7452078e8424396d8",
             "19eec6151b03eb812b15235c",
+            "80a821e9479ffa8987e228d6",
             "8cd305ef59f25538359dcb74",
             "55895438f375e1c7b7ffa4d3",
             "93c91cd16d2a779a3cfbe158",
@@ -85744,6 +86761,7 @@
             "f8ca84d6eaea4ff436160ea3",
             "bbb5240c07ec203fc7548809",
             "31ffa38fd337f46d8c0fe9c3",
+            "52b9e758931dd1946e0a102f",
             "64a9dcb158a48b9878c5657b",
             "0fa829f6890f4ab8d4df2c12",
             "cabddae6f998ce3e9c434708",
@@ -85782,26 +86800,7 @@
             "2323c791663e520da480c421",
             "c4e86942316b21aef5e0be2f",
             "de6ff2837293ba1fabb27a76",
-            "2fbd719b71bdd2ef5b30f77a",
-            "9762993ade9169f31c313d22",
-            "2a71ab320c54d5f2b8290dd1",
-            "0fe11dfeb3b24c86d411ce27",
-            "723a2cdf816cbc6c4b1c33e9",
-            "e30033a11112f618d2e307ab",
-            "a30f8b0cf98282e5dc31982b",
-            "a11684ec95bb8981553ff9f2",
-            "4491b2a095515dc28cde2673",
-            "73fb75204baed1a1b31baaba",
-            "9fa39f5dc318ac60ba333fbb",
-            "b9fd73928da07c002e2d38c7",
-            "bfc4f421b72f3c237b05c960",
-            "a357a95f025267116ebb593d",
-            "4e0c2cef50e0f08e19261191",
-            "b1f06400ea6d93cb1321f489",
-            "045a09821eb192019b3482d7",
-            "e946b57d4e7317f035156f99",
-            "89a667cfab5675408455831f",
-            "3732fbe6c52425dba5cc925c"
+            "2fbd719b71bdd2ef5b30f77a"
           ]
         },
         {
@@ -85811,33 +86810,42 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 62,
-          "publisher_count": 39,
-          "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs,… At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more… “We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her…",
+          "count": 57,
+          "publisher_count": 35,
+          "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs,… At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more…",
           "evidence_ids": [
-            "d15a4da88213280117145d09",
-            "420159bcb57e57e9ca87ccf7",
-            "69cf032de4660b2a34de8042"
+            "a27eec09e1f137adb3f56b4b",
+            "26450b304b266f1a96814a68",
+            "d97d44aa5fd17f71326d6225"
           ],
           "article_ids": [
+            "a27eec09e1f137adb3f56b4b",
+            "26450b304b266f1a96814a68",
+            "d97d44aa5fd17f71326d6225",
+            "ec91914601448dc01536920e",
+            "24923831a9f5418c7e48006b",
+            "70ce8147911b43b07c89b6f0",
             "d15a4da88213280117145d09",
+            "1c8c01d87943ee42ff03bb05",
             "420159bcb57e57e9ca87ccf7",
+            "5d7efd10bf4257ed26b8239f",
             "69cf032de4660b2a34de8042",
             "578c14805191478e8d012f32",
             "fb9efef96f63e108fa360ac7",
+            "36a21f64227fc15dc6051401",
             "6730ebc5e9f3141eae2a1de9",
             "ae80f1822bfcf19c2b692831",
             "e75687fe26b69cad566938c7",
             "c0d4e2c7a328b3af0e69e686",
             "dfef51916f5ac32be5c20a85",
             "99926afe9b0976db783517e8",
+            "30cfdd7e0aa7ca0896b3ead1",
             "d7e690561732d27c5515a7e9",
             "001472a43a5143bf035660a5",
             "95552c57dc0240c851b2a493",
             "2d95ec647dc6433a994ec0f2",
             "162435c15e0238e42e05bb5c",
             "e6739a7ca30dcd08a4da9bf9",
-            "30cfdd7e0aa7ca0896b3ead1",
             "d4e7c8459461952de2b6b22c",
             "8919f287399c08651407ad62",
             "6ca6460a8be81000023c2a50",
@@ -85867,21 +86875,7 @@
             "827b9d7b7aeb0a392785cf17",
             "9519577a4c20b2c1ac0b4a63",
             "9b6aabeccc58c5a6980dcb78",
-            "8672e1b50d253c741d4ce44b",
-            "9eb4f0457ff9643658bf3ec2",
-            "8d09ee79e73fa933f007b083",
-            "3e32e76c25ed6bf670ba1e9a",
-            "1909f164444dff27728cd8da",
-            "5d282f9acfe5a9203f8724e4",
-            "31d74af50c5763c458aa4dc7",
-            "357c8dc3935055c66853e8fd",
-            "e435c9dee8524cb147a471c0",
-            "ccf87996e048394254cb5455",
-            "b9a3ebc4d14cce9afa82938a",
-            "02ea7efb4b78e44948134ed6",
-            "c6d0d8c0db6236afedbcd3ad",
-            "e9406bf0b480a982a1af3801",
-            "75e6b8eb33ab4377a627e89a"
+            "8672e1b50d253c741d4ce44b"
           ]
         },
         {
@@ -85891,20 +86885,31 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 48,
-          "publisher_count": 29,
+          "count": 41,
+          "publisher_count": 26,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "fdf75aa7f2bafba7cbb10eb1",
-            "468179ab72462f251d2030bf",
-            "1acfffbf75be1fb187618c82"
+            "eb340b2e4b4e76a52f274d91",
+            "54f4953c3faafd255fb199a0",
+            "733faa5520debaef228517a7"
           ],
           "article_ids": [
+            "eb340b2e4b4e76a52f274d91",
+            "4c8034b54d9ccf4e01570f5a",
+            "54f4953c3faafd255fb199a0",
+            "733faa5520debaef228517a7",
+            "e7266c7f99084b493b3d9cfa",
+            "eac5c0a1cbfa129c8acd886e",
+            "d1cf57a21c088319d70a65df",
+            "83739374a37ff1ae48d151e2",
+            "e858610aed36418b197e967f",
+            "f545a00c3a15373db82598ed",
             "fdf75aa7f2bafba7cbb10eb1",
             "468179ab72462f251d2030bf",
             "1acfffbf75be1fb187618c82",
             "aedc3035629dac82dabea3df",
             "a1757fc88c20c3f65e5aa745",
+            "02ead5c9f58f13ef80f88866",
             "71a84d96425d95ca032e6a9c",
             "668b594fe3dd0d2e176c9e37",
             "7e896866a4620b1835f2d8fa",
@@ -85929,25 +86934,7 @@
             "6af0e010357dcce9223bbc83",
             "2650f47a03fbf74ef3b7b5cd",
             "145e5ae4aedc9cfeeb0326b4",
-            "c2ba0aafd8833585f6ceaacd",
-            "2390b22c80c72db1e25dc3ae",
-            "c4723c471a851d491f3f52e8",
-            "537a05abaed8e42c311019fc",
-            "19d7f2b7973462b1bc8aab2c",
-            "73c1ac24a807e23ea07c10f5",
-            "bc75d690d77cc805abd05004",
-            "4fdc824cb0a337234f38ba2c",
-            "eacd40a994d3d0a11fd229b3",
-            "27b14cc37c45314dd7232e17",
-            "94dc51bb7e9aaa5d0063f370",
-            "c3df20ba300745fe7739678d",
-            "b145c31ba607cb3b2c499f10",
-            "d4d496fb39e77cf06ed912fa",
-            "66638accce1852a00da2d2b4",
-            "50f8d9d4ea9116acdf088d0f",
-            "a55975c76401380772aea5d4",
-            "31eb0a581cfb91d31a309edc",
-            "ccccb4ae749bd3652481e386"
+            "c2ba0aafd8833585f6ceaacd"
           ]
         },
         {
@@ -85966,14 +86953,16 @@
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
           "count": 14,
-          "publisher_count": 12,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
+          "publisher_count": 11,
+          "summary": "Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak.",
           "evidence_ids": [
-            "cf7541a5c935862aa36d6779",
-            "d2c9e269099102acec6d050d",
-            "c0d2240eba6546c226690f3c"
+            "fceea227b932c4e63ad3af74",
+            "0bb2a977d50c6f4c3c6b28d9",
+            "cf7541a5c935862aa36d6779"
           ],
           "article_ids": [
+            "fceea227b932c4e63ad3af74",
+            "0bb2a977d50c6f4c3c6b28d9",
             "cf7541a5c935862aa36d6779",
             "d2c9e269099102acec6d050d",
             "c0d2240eba6546c226690f3c",
@@ -85985,41 +86974,38 @@
             "fb8ba40d4bc67c37a1aafaad",
             "5c892fa1ca834604657eb112",
             "134ffe1a88dd94a56f7a8324",
-            "80da48c8d70606010abf652f",
-            "ace3166f106da6353ee5545a",
-            "b38d0d509e5fc2e690768c54"
+            "80da48c8d70606010abf652f"
           ]
         },
         {
-          "id": "ai-safety",
-          "category": "ai",
-          "label": "AIの権利・安全性",
+          "id": "parent-care",
+          "category": "parenting",
+          "label": "育児相談・家族のサポート",
           "words": [
-            "権利",
-            "著作",
-            "訴訟",
-            "規制",
-            "保護",
-            "模倣",
-            "漏えい",
-            "安全"
+            "相談",
+            "支援",
+            "サポート",
+            "助産",
+            "医師",
+            "メンタル",
+            "悩み"
           ],
-          "insight": "AIの利用検討では、機能の評価とあわせて入力データや生成物の扱いを確認する必要がある。",
-          "question": "子どもや家族の情報を扱うなら、保存範囲と同意の設計を先に検討したい。",
+          "insight": "育児相談を扱うサービスは、回答の速さに加えて専門家へつなぐ導線を確認したい。",
+          "question": "保護者が困った時に、相談先の選択や予約の負担を減らせるか。",
           "count": 5,
-          "publisher_count": 4,
+          "publisher_count": 5,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "b33b4304bb83acb6b89e7e9b",
-            "c9603247c3218cff46e017c4",
-            "28390f0fc77ef45e1a146ef2"
+            "5a0bb9c6a6b6107be6f762e0",
+            "2d61a15aecaf2692481803e2",
+            "23de68bc5268022782dc7ee6"
           ],
           "article_ids": [
-            "b33b4304bb83acb6b89e7e9b",
-            "c9603247c3218cff46e017c4",
-            "8d0c2f9dfc98fd479daf006e",
-            "28390f0fc77ef45e1a146ef2",
-            "c75701ee05adcbbc6e49e7b2"
+            "5a0bb9c6a6b6107be6f762e0",
+            "2d61a15aecaf2692481803e2",
+            "23de68bc5268022782dc7ee6",
+            "3162b9f4043b182348f96fc5",
+            "3c368d7aed40d11724d4a00e"
           ]
         }
       ],
@@ -86029,51 +87015,83 @@
           "category": "ai",
           "label": "生成AI：本文からの簡易まとめ",
           "required_ids": [
-            "d0cfe96056fda7d73a69a4a2",
-            "9559b243229ac868ee0fdd22",
-            "19eec6151b03eb812b15235c"
+            "830406d1c88131c406928cd0",
+            "fceea227b932c4e63ad3af74",
+            "10723b8de58006022c3fb926"
           ],
-          "observation": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. ／ Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. ／ This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering…",
+          "observation": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. ／ Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak. ／ Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can…",
           "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
           "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
           "review_method": "extractive",
           "evidence_ids": [
-            "d0cfe96056fda7d73a69a4a2",
-            "9559b243229ac868ee0fdd22",
-            "19eec6151b03eb812b15235c"
+            "830406d1c88131c406928cd0",
+            "fceea227b932c4e63ad3af74",
+            "10723b8de58006022c3fb926"
           ]
         },
         {
           "category": "tech",
           "label": "テック：本文からの簡易まとめ",
           "required_ids": [
+            "d97d44aa5fd17f71326d6225",
             "adeefe7c45edfe2ff9bc01c6",
-            "01fa6bc0ead5694de85aa5cd",
-            "02ea7efb4b78e44948134ed6"
+            "01fa6bc0ead5694de85aa5cd"
           ],
-          "observation": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs,… ／ At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more… ／ “We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her…",
+          "observation": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. ／ When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs,… ／ At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more…",
           "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
           "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
           "review_method": "extractive",
           "evidence_ids": [
+            "d97d44aa5fd17f71326d6225",
             "adeefe7c45edfe2ff9bc01c6",
-            "01fa6bc0ead5694de85aa5cd",
-            "02ea7efb4b78e44948134ed6"
+            "01fa6bc0ead5694de85aa5cd"
           ]
         }
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
+        "a27eec09e1f137adb3f56b4b",
+        "eb340b2e4b4e76a52f274d91",
+        "4c8034b54d9ccf4e01570f5a",
+        "26450b304b266f1a96814a68",
+        "54f4953c3faafd255fb199a0",
+        "733faa5520debaef228517a7",
+        "4782864113a14e5e5bf70a66",
+        "5a0bb9c6a6b6107be6f762e0",
+        "e7266c7f99084b493b3d9cfa",
+        "0751abd436c37ba60a72565e",
+        "9186c28381fe13605e3cc5d0",
+        "830406d1c88131c406928cd0",
+        "d97d44aa5fd17f71326d6225",
+        "eac5c0a1cbfa129c8acd886e",
+        "ec91914601448dc01536920e",
+        "8caf26bfa193be8305952a5d",
+        "24923831a9f5418c7e48006b",
+        "70ce8147911b43b07c89b6f0",
+        "d1cf57a21c088319d70a65df",
+        "3749276fcb061e8c6d8bde8d",
+        "4cf7fa5b2c7cd78e6a650508",
+        "fceea227b932c4e63ad3af74",
+        "83739374a37ff1ae48d151e2",
+        "e858610aed36418b197e967f",
+        "f545a00c3a15373db82598ed",
         "fdf75aa7f2bafba7cbb10eb1",
         "468179ab72462f251d2030bf",
+        "10723b8de58006022c3fb926",
         "d15a4da88213280117145d09",
         "1acfffbf75be1fb187618c82",
+        "1c8c01d87943ee42ff03bb05",
         "420159bcb57e57e9ca87ccf7",
         "aedc3035629dac82dabea3df",
+        "5d7efd10bf4257ed26b8239f",
         "a1757fc88c20c3f65e5aa745",
+        "0bb2a977d50c6f4c3c6b28d9",
         "69cf032de4660b2a34de8042",
         "578c14805191478e8d012f32",
+        "02ead5c9f58f13ef80f88866",
+        "2d61a15aecaf2692481803e2",
         "fb9efef96f63e108fa360ac7",
+        "36a21f64227fc15dc6051401",
         "76bc731c47b4f9712717be28",
         "db85f13de45d16bb0603fe65",
         "6730ebc5e9f3141eae2a1de9",
@@ -86092,11 +87110,11 @@
         "350a60c0e6c5ab9ed8ea50db",
         "c0d4e2c7a328b3af0e69e686",
         "57faed5b96cebecf162b6517",
-        "4782864113a14e5e5bf70a66",
         "dfef51916f5ac32be5c20a85",
         "cfea156f5ec01c73e7665cbf",
         "b06bd40712a6e582d25b6f9a",
         "99926afe9b0976db783517e8",
+        "30cfdd7e0aa7ca0896b3ead1",
         "08553db58f7491692f3b2627",
         "27f597ac31e72168cbe5aff4",
         "cf7541a5c935862aa36d6779",
@@ -86113,6 +87131,7 @@
         "001472a43a5143bf035660a5",
         "95552c57dc0240c851b2a493",
         "1d8ececd6f38452902446fde",
+        "ccd04d8bf76fbb03366c88e7",
         "2d95ec647dc6433a994ec0f2",
         "1157c285f3b438820381ab1e",
         "9559b243229ac868ee0fdd22",
@@ -86122,7 +87141,6 @@
         "303aa7018fe80b8468d18213",
         "61e9e6f7452078e8424396d8",
         "19eec6151b03eb812b15235c",
-        "30cfdd7e0aa7ca0896b3ead1",
         "c9603247c3218cff46e017c4",
         "f857bee267f85bb5d40f4453",
         "d4e7c8459461952de2b6b22c",
@@ -86142,6 +87160,7 @@
         "a71ac74420e0b43918d19bed",
         "b6cfc2105f3a82b7356905a6",
         "a1e8541bde07c121ea68cf42",
+        "80a821e9479ffa8987e228d6",
         "c0d2240eba6546c226690f3c",
         "8cd305ef59f25538359dcb74",
         "55895438f375e1c7b7ffa4d3",
@@ -86153,6 +87172,7 @@
         "bbb5240c07ec203fc7548809",
         "7bdb1757975f1dc9b6e10c6a",
         "31ffa38fd337f46d8c0fe9c3",
+        "52b9e758931dd1946e0a102f",
         "64a9dcb158a48b9878c5657b",
         "0fa829f6890f4ab8d4df2c12",
         "8d0c2f9dfc98fd479daf006e",
@@ -86227,63 +87247,7 @@
         "145e5ae4aedc9cfeeb0326b4",
         "c2ba0aafd8833585f6ceaacd",
         "8672e1b50d253c741d4ce44b",
-        "2fbd719b71bdd2ef5b30f77a",
-        "2390b22c80c72db1e25dc3ae",
-        "9762993ade9169f31c313d22",
-        "ace3166f106da6353ee5545a",
-        "9eb4f0457ff9643658bf3ec2",
-        "8d09ee79e73fa933f007b083",
-        "3e32e76c25ed6bf670ba1e9a",
-        "c4723c471a851d491f3f52e8",
-        "537a05abaed8e42c311019fc",
-        "1909f164444dff27728cd8da",
-        "2a71ab320c54d5f2b8290dd1",
-        "28390f0fc77ef45e1a146ef2",
-        "5d282f9acfe5a9203f8724e4",
-        "31d74af50c5763c458aa4dc7",
-        "0fe11dfeb3b24c86d411ce27",
-        "357c8dc3935055c66853e8fd",
-        "19d7f2b7973462b1bc8aab2c",
-        "73c1ac24a807e23ea07c10f5",
-        "bc75d690d77cc805abd05004",
-        "c75701ee05adcbbc6e49e7b2",
-        "4fdc824cb0a337234f38ba2c",
-        "e435c9dee8524cb147a471c0",
-        "eacd40a994d3d0a11fd229b3",
-        "ccf87996e048394254cb5455",
-        "b38d0d509e5fc2e690768c54",
-        "27b14cc37c45314dd7232e17",
-        "94dc51bb7e9aaa5d0063f370",
-        "c3df20ba300745fe7739678d",
-        "b145c31ba607cb3b2c499f10",
-        "b9a3ebc4d14cce9afa82938a",
-        "723a2cdf816cbc6c4b1c33e9",
-        "95f4ab740992c0d9be8d8cd8",
-        "d4d496fb39e77cf06ed912fa",
-        "66638accce1852a00da2d2b4",
-        "e30033a11112f618d2e307ab",
-        "50f8d9d4ea9116acdf088d0f",
-        "a30f8b0cf98282e5dc31982b",
-        "a11684ec95bb8981553ff9f2",
-        "4491b2a095515dc28cde2673",
-        "73fb75204baed1a1b31baaba",
-        "9fa39f5dc318ac60ba333fbb",
-        "b9fd73928da07c002e2d38c7",
-        "bfc4f421b72f3c237b05c960",
-        "a357a95f025267116ebb593d",
-        "02ea7efb4b78e44948134ed6",
-        "4e0c2cef50e0f08e19261191",
-        "b1f06400ea6d93cb1321f489",
-        "a55975c76401380772aea5d4",
-        "045a09821eb192019b3482d7",
-        "31eb0a581cfb91d31a309edc",
-        "c6d0d8c0db6236afedbcd3ad",
-        "e946b57d4e7317f035156f99",
-        "e9406bf0b480a982a1af3801",
-        "ccccb4ae749bd3652481e386",
-        "89a667cfab5675408455831f",
-        "75e6b8eb33ab4377a627e89a",
-        "3732fbe6c52425dba5cc925c"
+        "2fbd719b71bdd2ef5b30f77a"
       ]
     },
     "weekly": {
@@ -86291,25 +87255,26 @@
       "kind": "weekly",
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
-      "generated_at": "2026-12-08T16:01:43.793344+09:00",
+      "generated_at": "2026-12-09T14:26:07.016957+09:00",
       "is_complete": false,
-      "article_count": 33,
+      "article_count": 65,
       "category_counts": {
-        "parenting": 16,
-        "tech": 11,
-        "ai": 6
+        "tech": 21,
+        "parenting": 29,
+        "ai": 15
       },
-      "overview": "この期間の内容要約はまだ準備中です。収集した記事は元記事の保管庫から読めます。",
+      "overview": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. ／ Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak. ／ Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can… Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-08T07:01:43.373964+00:00",
+        "attempted_at": "2026-12-09T05:26:06.499214+00:00",
         "model": null,
         "mode": "extractive",
-        "new_reviews": 2,
+        "new_reviews": 4,
         "updated_periods": [
           "overview",
+          "weekly",
           "monthly"
         ],
         "errors": [],
@@ -86346,10 +87311,91 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-08T07:01:43.373964+00:00"
+        "last_success_at": "2026-12-09T05:26:06.499214+00:00"
       },
-      "genre_briefs": [],
-      "coverage_note": "ピックアップは発表元・技術解説で内容を確認した記事です。考察は編集上の解釈で、需要の実測ではありません。未確認の記事は保管庫に残します。",
+      "genre_briefs": [
+        {
+          "category": "ai",
+          "label": "生成AI",
+          "stories": [
+            {
+              "article_id": "830406d1c88131c406928cd0",
+              "category": "ai",
+              "headline": "Scaling a coordinated response to critical vulnerabilities",
+              "summary": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades.",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://openai.com/index/vulnerability-response-with-ai/",
+              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "OpenAI",
+              "origin_kind": "official",
+              "tags": [],
+              "review_method": "extractive",
+              "generated_at": "2026-12-09T05:26:06.499214+00:00",
+              "published_at": "2026-12-08T18:00:00Z"
+            },
+            {
+              "article_id": "fceea227b932c4e63ad3af74",
+              "category": "ai",
+              "headline": "Perplexity builds and secures AI search with Codex and Daybreak",
+              "summary": "Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak.",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/",
+              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "OpenAI",
+              "origin_kind": "official",
+              "tags": [
+                "development"
+              ],
+              "review_method": "extractive",
+              "generated_at": "2026-12-09T05:26:06.499214+00:00",
+              "published_at": "2026-12-08T08:00:00Z"
+            },
+            {
+              "article_id": "10723b8de58006022c3fb926",
+              "category": "ai",
+              "headline": "Millennium expands access to OpenAI models and expertise",
+              "summary": "Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://openai.com/index/millennium-expands-openai-access/",
+              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "OpenAI",
+              "origin_kind": "official",
+              "tags": [
+                "models"
+              ],
+              "review_method": "extractive",
+              "generated_at": "2026-12-09T05:26:06.499214+00:00",
+              "published_at": "2026-12-08T05:00:00Z"
+            }
+          ]
+        },
+        {
+          "category": "tech",
+          "label": "テック",
+          "stories": [
+            {
+              "article_id": "d97d44aa5fd17f71326d6225",
+              "category": "tech",
+              "headline": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+              "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+              "source_label": "NVIDIA 公式ブログ（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "NVIDIA",
+              "origin_kind": "official",
+              "tags": [],
+              "review_method": "extractive",
+              "generated_at": "2026-12-09T05:26:06.499214+00:00",
+              "published_at": "2026-12-08T16:12:03Z"
+            }
+          ]
+        }
+      ],
+      "coverage_note": "ピックアップは発表元・技術解説で内容を確認した記事です。考察は編集上の解釈で、需要の実測ではありません。未確認の記事は保管庫に残します。 本文の自動抜粋を含みます。AI要約・翻訳ではなく、英語の原文は英語のままです。 自動作成の期間まとめは原文・要約の要点を並べたもので、横断的な考察は未作成です。",
       "topics": [
         {
           "id": "ai-products",
@@ -86358,19 +87404,26 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 5,
-          "publisher_count": 5,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
+          "count": 12,
+          "publisher_count": 11,
+          "summary": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can…",
           "evidence_ids": [
-            "76bc731c47b4f9712717be28",
-            "db85f13de45d16bb0603fe65",
-            "da525ffe4c0bb1e92073849d"
+            "4782864113a14e5e5bf70a66",
+            "0751abd436c37ba60a72565e",
+            "9186c28381fe13605e3cc5d0"
           ],
           "article_ids": [
+            "4782864113a14e5e5bf70a66",
+            "0751abd436c37ba60a72565e",
+            "9186c28381fe13605e3cc5d0",
+            "830406d1c88131c406928cd0",
+            "8caf26bfa193be8305952a5d",
+            "3749276fcb061e8c6d8bde8d",
+            "4cf7fa5b2c7cd78e6a650508",
+            "10723b8de58006022c3fb926",
             "76bc731c47b4f9712717be28",
             "db85f13de45d16bb0603fe65",
             "da525ffe4c0bb1e92073849d",
-            "4782864113a14e5e5bf70a66",
             "cfea156f5ec01c73e7665cbf"
           ]
         },
@@ -86381,26 +87434,36 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 11,
-          "publisher_count": 10,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
+          "count": 21,
+          "publisher_count": 16,
+          "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
           "evidence_ids": [
-            "d15a4da88213280117145d09",
-            "420159bcb57e57e9ca87ccf7",
-            "69cf032de4660b2a34de8042"
+            "a27eec09e1f137adb3f56b4b",
+            "26450b304b266f1a96814a68",
+            "d97d44aa5fd17f71326d6225"
           ],
           "article_ids": [
+            "a27eec09e1f137adb3f56b4b",
+            "26450b304b266f1a96814a68",
+            "d97d44aa5fd17f71326d6225",
+            "ec91914601448dc01536920e",
+            "24923831a9f5418c7e48006b",
+            "70ce8147911b43b07c89b6f0",
             "d15a4da88213280117145d09",
+            "1c8c01d87943ee42ff03bb05",
             "420159bcb57e57e9ca87ccf7",
+            "5d7efd10bf4257ed26b8239f",
             "69cf032de4660b2a34de8042",
             "578c14805191478e8d012f32",
             "fb9efef96f63e108fa360ac7",
+            "36a21f64227fc15dc6051401",
             "6730ebc5e9f3141eae2a1de9",
             "ae80f1822bfcf19c2b692831",
             "e75687fe26b69cad566938c7",
             "c0d4e2c7a328b3af0e69e686",
             "dfef51916f5ac32be5c20a85",
-            "99926afe9b0976db783517e8"
+            "99926afe9b0976db783517e8",
+            "30cfdd7e0aa7ca0896b3ead1"
           ]
         },
         {
@@ -86410,20 +87473,31 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 15,
-          "publisher_count": 10,
+          "count": 26,
+          "publisher_count": 16,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "fdf75aa7f2bafba7cbb10eb1",
-            "468179ab72462f251d2030bf",
-            "1acfffbf75be1fb187618c82"
+            "eb340b2e4b4e76a52f274d91",
+            "54f4953c3faafd255fb199a0",
+            "733faa5520debaef228517a7"
           ],
           "article_ids": [
+            "eb340b2e4b4e76a52f274d91",
+            "4c8034b54d9ccf4e01570f5a",
+            "54f4953c3faafd255fb199a0",
+            "733faa5520debaef228517a7",
+            "e7266c7f99084b493b3d9cfa",
+            "eac5c0a1cbfa129c8acd886e",
+            "d1cf57a21c088319d70a65df",
+            "83739374a37ff1ae48d151e2",
+            "e858610aed36418b197e967f",
+            "f545a00c3a15373db82598ed",
             "fdf75aa7f2bafba7cbb10eb1",
             "468179ab72462f251d2030bf",
             "1acfffbf75be1fb187618c82",
             "aedc3035629dac82dabea3df",
             "a1757fc88c20c3f65e5aa745",
+            "02ead5c9f58f13ef80f88866",
             "71a84d96425d95ca032e6a9c",
             "668b594fe3dd0d2e176c9e37",
             "7e896866a4620b1835f2d8fa",
@@ -86434,32 +87508,6 @@
             "350a60c0e6c5ab9ed8ea50db",
             "57faed5b96cebecf162b6517",
             "b06bd40712a6e582d25b6f9a"
-          ]
-        },
-        {
-          "id": "ai-safety",
-          "category": "ai",
-          "label": "AIの権利・安全性",
-          "words": [
-            "権利",
-            "著作",
-            "訴訟",
-            "規制",
-            "保護",
-            "模倣",
-            "漏えい",
-            "安全"
-          ],
-          "insight": "AIの利用検討では、機能の評価とあわせて入力データや生成物の扱いを確認する必要がある。",
-          "question": "子どもや家族の情報を扱うなら、保存範囲と同意の設計を先に検討したい。",
-          "count": 1,
-          "publisher_count": 1,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
-          "evidence_ids": [
-            "b33b4304bb83acb6b89e7e9b"
-          ],
-          "article_ids": [
-            "b33b4304bb83acb6b89e7e9b"
           ]
         },
         {
@@ -86477,31 +87525,127 @@
           ],
           "insight": "育児相談を扱うサービスは、回答の速さに加えて専門家へつなぐ導線を確認したい。",
           "question": "保護者が困った時に、相談先の選択や予約の負担を減らせるか。",
-          "count": 1,
-          "publisher_count": 1,
+          "count": 3,
+          "publisher_count": 3,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
+            "5a0bb9c6a6b6107be6f762e0",
+            "2d61a15aecaf2692481803e2",
             "23de68bc5268022782dc7ee6"
           ],
           "article_ids": [
+            "5a0bb9c6a6b6107be6f762e0",
+            "2d61a15aecaf2692481803e2",
             "23de68bc5268022782dc7ee6"
+          ]
+        },
+        {
+          "id": "ai-agents",
+          "category": "ai",
+          "label": "AIエージェント・開発の自動化",
+          "words": [
+            "エージェント",
+            "agent",
+            "Claude Code",
+            "Codex",
+            "自動化",
+            "交渉",
+            "開発"
+          ],
+          "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
+          "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
+          "count": 2,
+          "publisher_count": 2,
+          "summary": "Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak.",
+          "evidence_ids": [
+            "fceea227b932c4e63ad3af74",
+            "0bb2a977d50c6f4c3c6b28d9"
+          ],
+          "article_ids": [
+            "fceea227b932c4e63ad3af74",
+            "0bb2a977d50c6f4c3c6b28d9"
           ]
         }
       ],
-      "total_topics": 5,
-      "insights": [],
+      "total_topics": 6,
+      "insights": [
+        {
+          "category": "ai",
+          "label": "生成AI：本文からの簡易まとめ",
+          "required_ids": [
+            "830406d1c88131c406928cd0",
+            "fceea227b932c4e63ad3af74",
+            "10723b8de58006022c3fb926"
+          ],
+          "observation": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. ／ Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak. ／ Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can…",
+          "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
+          "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
+          "review_method": "extractive",
+          "evidence_ids": [
+            "830406d1c88131c406928cd0",
+            "fceea227b932c4e63ad3af74",
+            "10723b8de58006022c3fb926"
+          ]
+        },
+        {
+          "category": "tech",
+          "label": "テック：本文からの簡易まとめ",
+          "required_ids": [
+            "d97d44aa5fd17f71326d6225"
+          ],
+          "observation": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
+          "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
+          "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
+          "review_method": "extractive",
+          "evidence_ids": [
+            "d97d44aa5fd17f71326d6225"
+          ]
+        }
+      ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
+        "a27eec09e1f137adb3f56b4b",
+        "eb340b2e4b4e76a52f274d91",
+        "4c8034b54d9ccf4e01570f5a",
+        "26450b304b266f1a96814a68",
+        "54f4953c3faafd255fb199a0",
+        "733faa5520debaef228517a7",
+        "4782864113a14e5e5bf70a66",
+        "5a0bb9c6a6b6107be6f762e0",
+        "e7266c7f99084b493b3d9cfa",
+        "0751abd436c37ba60a72565e",
+        "9186c28381fe13605e3cc5d0",
+        "830406d1c88131c406928cd0",
+        "d97d44aa5fd17f71326d6225",
+        "eac5c0a1cbfa129c8acd886e",
+        "ec91914601448dc01536920e",
+        "8caf26bfa193be8305952a5d",
+        "24923831a9f5418c7e48006b",
+        "70ce8147911b43b07c89b6f0",
+        "d1cf57a21c088319d70a65df",
+        "3749276fcb061e8c6d8bde8d",
+        "4cf7fa5b2c7cd78e6a650508",
+        "fceea227b932c4e63ad3af74",
+        "83739374a37ff1ae48d151e2",
+        "e858610aed36418b197e967f",
+        "f545a00c3a15373db82598ed",
         "fdf75aa7f2bafba7cbb10eb1",
         "468179ab72462f251d2030bf",
+        "10723b8de58006022c3fb926",
         "d15a4da88213280117145d09",
         "1acfffbf75be1fb187618c82",
+        "1c8c01d87943ee42ff03bb05",
         "420159bcb57e57e9ca87ccf7",
         "aedc3035629dac82dabea3df",
+        "5d7efd10bf4257ed26b8239f",
         "a1757fc88c20c3f65e5aa745",
+        "0bb2a977d50c6f4c3c6b28d9",
         "69cf032de4660b2a34de8042",
         "578c14805191478e8d012f32",
+        "02ead5c9f58f13ef80f88866",
+        "2d61a15aecaf2692481803e2",
         "fb9efef96f63e108fa360ac7",
+        "36a21f64227fc15dc6051401",
         "76bc731c47b4f9712717be28",
         "db85f13de45d16bb0603fe65",
         "6730ebc5e9f3141eae2a1de9",
@@ -86520,11 +87664,11 @@
         "350a60c0e6c5ab9ed8ea50db",
         "c0d4e2c7a328b3af0e69e686",
         "57faed5b96cebecf162b6517",
-        "4782864113a14e5e5bf70a66",
         "dfef51916f5ac32be5c20a85",
         "cfea156f5ec01c73e7665cbf",
         "b06bd40712a6e582d25b6f9a",
-        "99926afe9b0976db783517e8"
+        "99926afe9b0976db783517e8",
+        "30cfdd7e0aa7ca0896b3ead1"
       ]
     },
     "monthly": {
@@ -86532,25 +87676,26 @@
       "kind": "monthly",
       "period_start": "2026-12-01",
       "period_end": "2026-12-31",
-      "generated_at": "2026-12-08T16:01:43.793344+09:00",
+      "generated_at": "2026-12-09T14:26:07.016957+09:00",
       "is_complete": false,
-      "article_count": 258,
+      "article_count": 294,
       "category_counts": {
-        "parenting": 65,
-        "tech": 75,
-        "ai": 118
+        "tech": 85,
+        "parenting": 79,
+        "ai": 130
       },
-      "overview": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. ／ Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. ／ This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering… When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs,… ／ At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more… ／ “We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her…",
+      "overview": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. ／ Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak. ／ Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can… Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. ／ When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs,… ／ At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more…",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-08T07:01:43.373964+00:00",
+        "attempted_at": "2026-12-09T05:26:06.499214+00:00",
         "model": null,
         "mode": "extractive",
-        "new_reviews": 2,
+        "new_reviews": 4,
         "updated_periods": [
           "overview",
+          "weekly",
           "monthly"
         ],
         "errors": [],
@@ -86587,7 +87732,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-08T07:01:43.373964+00:00"
+        "last_success_at": "2026-12-09T05:26:06.499214+00:00"
       },
       "genre_briefs": [
         {
@@ -86595,52 +87740,56 @@
           "label": "生成AI",
           "stories": [
             {
-              "article_id": "d0cfe96056fda7d73a69a4a2",
+              "article_id": "830406d1c88131c406928cd0",
               "category": "ai",
-              "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-              "summary": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.",
+              "headline": "Scaling a coordinated response to critical vulnerabilities",
+              "summary": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades.",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+              "source_url": "https://openai.com/index/vulnerability-response-with-ai/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
               "tags": [],
               "review_method": "extractive",
-              "generated_at": "2026-12-06T02:12:12.581121+00:00",
-              "published_at": "2026-12-05T09:00:00Z"
+              "generated_at": "2026-12-09T05:26:06.499214+00:00",
+              "published_at": "2026-12-08T18:00:00Z"
             },
             {
-              "article_id": "9559b243229ac868ee0fdd22",
+              "article_id": "fceea227b932c4e63ad3af74",
               "category": "ai",
-              "headline": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-              "summary": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.",
+              "headline": "Perplexity builds and secures AI search with Codex and Daybreak",
+              "summary": "Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak.",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-              "source_label": "Anthropic 公式（本文の自動抜粋）",
-              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "Anthropic",
-              "origin_kind": "official",
-              "tags": [],
-              "review_method": "extractive",
-              "generated_at": "2026-12-06T02:12:12.581121+00:00",
-              "published_at": "2026-12-05T00:00:00Z"
-            },
-            {
-              "article_id": "19eec6151b03eb812b15235c",
-              "category": "ai",
-              "headline": "Expanding AI access for California’s public servants",
-              "summary": "This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering…",
-              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/expanding-ai-access-california-government/",
+              "source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
-              "tags": [],
+              "tags": [
+                "development"
+              ],
               "review_method": "extractive",
-              "generated_at": "2026-12-05T02:50:07.881796+00:00",
-              "published_at": "2026-12-04T16:00:00Z"
+              "generated_at": "2026-12-09T05:26:06.499214+00:00",
+              "published_at": "2026-12-08T08:00:00Z"
+            },
+            {
+              "article_id": "10723b8de58006022c3fb926",
+              "category": "ai",
+              "headline": "Millennium expands access to OpenAI models and expertise",
+              "summary": "Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://openai.com/index/millennium-expands-openai-access/",
+              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "OpenAI",
+              "origin_kind": "official",
+              "tags": [
+                "models"
+              ],
+              "review_method": "extractive",
+              "generated_at": "2026-12-09T05:26:06.499214+00:00",
+              "published_at": "2026-12-08T05:00:00Z"
             }
           ]
         },
@@ -86648,6 +87797,22 @@
           "category": "tech",
           "label": "テック",
           "stories": [
+            {
+              "article_id": "d97d44aa5fd17f71326d6225",
+              "category": "tech",
+              "headline": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+              "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+              "source_label": "NVIDIA 公式ブログ（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "NVIDIA",
+              "origin_kind": "official",
+              "tags": [],
+              "review_method": "extractive",
+              "generated_at": "2026-12-09T05:26:06.499214+00:00",
+              "published_at": "2026-12-08T16:12:03Z"
+            },
             {
               "article_id": "adeefe7c45edfe2ff9bc01c6",
               "category": "tech",
@@ -86679,25 +87844,6 @@
               "review_method": "extractive",
               "generated_at": "2026-12-03T20:56:50.387208+00:00",
               "published_at": "2026-12-03T16:00:33Z"
-            },
-            {
-              "article_id": "02ea7efb4b78e44948134ed6",
-              "category": "tech",
-              "headline": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-              "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her…",
-              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-              "source_label": "NVIDIA 公式ブログ（本文の自動抜粋）",
-              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "NVIDIA",
-              "origin_kind": "official",
-              "tags": [
-                "models",
-                "development"
-              ],
-              "review_method": "extractive",
-              "generated_at": "2026-12-02T16:40:04.797789+00:00",
-              "published_at": "2026-12-01T23:13:57Z"
             }
           ]
         }
@@ -86711,19 +87857,26 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 97,
-          "publisher_count": 32,
-          "summary": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering…",
+          "count": 107,
+          "publisher_count": 34,
+          "summary": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can…",
           "evidence_ids": [
-            "76bc731c47b4f9712717be28",
-            "db85f13de45d16bb0603fe65",
-            "da525ffe4c0bb1e92073849d"
+            "4782864113a14e5e5bf70a66",
+            "0751abd436c37ba60a72565e",
+            "9186c28381fe13605e3cc5d0"
           ],
           "article_ids": [
+            "4782864113a14e5e5bf70a66",
+            "0751abd436c37ba60a72565e",
+            "9186c28381fe13605e3cc5d0",
+            "830406d1c88131c406928cd0",
+            "8caf26bfa193be8305952a5d",
+            "3749276fcb061e8c6d8bde8d",
+            "4cf7fa5b2c7cd78e6a650508",
+            "10723b8de58006022c3fb926",
             "76bc731c47b4f9712717be28",
             "db85f13de45d16bb0603fe65",
             "da525ffe4c0bb1e92073849d",
-            "4782864113a14e5e5bf70a66",
             "cfea156f5ec01c73e7665cbf",
             "27f597ac31e72168cbe5aff4",
             "96810b6cf772c5f54d4de8cc",
@@ -86736,10 +87889,12 @@
             "9b588690680f85507e2c607c",
             "f6d3cc236e05d11d2de3d210",
             "1d8ececd6f38452902446fde",
+            "ccd04d8bf76fbb03366c88e7",
             "9559b243229ac868ee0fdd22",
             "303aa7018fe80b8468d18213",
             "61e9e6f7452078e8424396d8",
             "19eec6151b03eb812b15235c",
+            "80a821e9479ffa8987e228d6",
             "8cd305ef59f25538359dcb74",
             "55895438f375e1c7b7ffa4d3",
             "93c91cd16d2a779a3cfbe158",
@@ -86748,6 +87903,7 @@
             "f8ca84d6eaea4ff436160ea3",
             "bbb5240c07ec203fc7548809",
             "31ffa38fd337f46d8c0fe9c3",
+            "52b9e758931dd1946e0a102f",
             "64a9dcb158a48b9878c5657b",
             "0fa829f6890f4ab8d4df2c12",
             "cabddae6f998ce3e9c434708",
@@ -86826,33 +87982,42 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 74,
-          "publisher_count": 43,
-          "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs,… At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more… “We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her…",
+          "count": 84,
+          "publisher_count": 47,
+          "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs,… At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more…",
           "evidence_ids": [
-            "d15a4da88213280117145d09",
-            "420159bcb57e57e9ca87ccf7",
-            "69cf032de4660b2a34de8042"
+            "a27eec09e1f137adb3f56b4b",
+            "26450b304b266f1a96814a68",
+            "d97d44aa5fd17f71326d6225"
           ],
           "article_ids": [
+            "a27eec09e1f137adb3f56b4b",
+            "26450b304b266f1a96814a68",
+            "d97d44aa5fd17f71326d6225",
+            "ec91914601448dc01536920e",
+            "24923831a9f5418c7e48006b",
+            "70ce8147911b43b07c89b6f0",
             "d15a4da88213280117145d09",
+            "1c8c01d87943ee42ff03bb05",
             "420159bcb57e57e9ca87ccf7",
+            "5d7efd10bf4257ed26b8239f",
             "69cf032de4660b2a34de8042",
             "578c14805191478e8d012f32",
             "fb9efef96f63e108fa360ac7",
+            "36a21f64227fc15dc6051401",
             "6730ebc5e9f3141eae2a1de9",
             "ae80f1822bfcf19c2b692831",
             "e75687fe26b69cad566938c7",
             "c0d4e2c7a328b3af0e69e686",
             "dfef51916f5ac32be5c20a85",
             "99926afe9b0976db783517e8",
+            "30cfdd7e0aa7ca0896b3ead1",
             "d7e690561732d27c5515a7e9",
             "001472a43a5143bf035660a5",
             "95552c57dc0240c851b2a493",
             "2d95ec647dc6433a994ec0f2",
             "162435c15e0238e42e05bb5c",
             "e6739a7ca30dcd08a4da9bf9",
-            "30cfdd7e0aa7ca0896b3ead1",
             "d4e7c8459461952de2b6b22c",
             "8919f287399c08651407ad62",
             "6ca6460a8be81000023c2a50",
@@ -86893,6 +88058,7 @@
             "e435c9dee8524cb147a471c0",
             "ccf87996e048394254cb5455",
             "b9a3ebc4d14cce9afa82938a",
+            "4fbbaafb25d52a8fd5df9b6b",
             "02ea7efb4b78e44948134ed6",
             "c6d0d8c0db6236afedbcd3ad",
             "e9406bf0b480a982a1af3801",
@@ -86918,20 +88084,31 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 61,
-          "publisher_count": 34,
+          "count": 73,
+          "publisher_count": 39,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "fdf75aa7f2bafba7cbb10eb1",
-            "468179ab72462f251d2030bf",
-            "1acfffbf75be1fb187618c82"
+            "eb340b2e4b4e76a52f274d91",
+            "54f4953c3faafd255fb199a0",
+            "733faa5520debaef228517a7"
           ],
           "article_ids": [
+            "eb340b2e4b4e76a52f274d91",
+            "4c8034b54d9ccf4e01570f5a",
+            "54f4953c3faafd255fb199a0",
+            "733faa5520debaef228517a7",
+            "e7266c7f99084b493b3d9cfa",
+            "eac5c0a1cbfa129c8acd886e",
+            "d1cf57a21c088319d70a65df",
+            "83739374a37ff1ae48d151e2",
+            "e858610aed36418b197e967f",
+            "f545a00c3a15373db82598ed",
             "fdf75aa7f2bafba7cbb10eb1",
             "468179ab72462f251d2030bf",
             "1acfffbf75be1fb187618c82",
             "aedc3035629dac82dabea3df",
             "a1757fc88c20c3f65e5aa745",
+            "02ead5c9f58f13ef80f88866",
             "71a84d96425d95ca032e6a9c",
             "668b594fe3dd0d2e176c9e37",
             "7e896866a4620b1835f2d8fa",
@@ -86987,6 +88164,7 @@
             "59526670513a18f9213cb00b",
             "ad987b863fd4093a0f320a5e",
             "f131ddd21c66f93a85fbb910",
+            "30c2bd191169c05043c21d12",
             "b651d1a7c818b895701eceb6"
           ]
         },
@@ -87005,15 +88183,17 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 15,
-          "publisher_count": 12,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
+          "count": 17,
+          "publisher_count": 13,
+          "summary": "Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak.",
           "evidence_ids": [
-            "cf7541a5c935862aa36d6779",
-            "d2c9e269099102acec6d050d",
-            "c0d2240eba6546c226690f3c"
+            "fceea227b932c4e63ad3af74",
+            "0bb2a977d50c6f4c3c6b28d9",
+            "cf7541a5c935862aa36d6779"
           ],
           "article_ids": [
+            "fceea227b932c4e63ad3af74",
+            "0bb2a977d50c6f4c3c6b28d9",
             "cf7541a5c935862aa36d6779",
             "d2c9e269099102acec6d050d",
             "c0d2240eba6546c226690f3c",
@@ -87071,51 +88251,83 @@
           "category": "ai",
           "label": "生成AI：本文からの簡易まとめ",
           "required_ids": [
-            "d0cfe96056fda7d73a69a4a2",
-            "9559b243229ac868ee0fdd22",
-            "19eec6151b03eb812b15235c"
+            "830406d1c88131c406928cd0",
+            "fceea227b932c4e63ad3af74",
+            "10723b8de58006022c3fb926"
           ],
-          "observation": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. ／ Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography. ／ This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering…",
+          "observation": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. ／ Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak. ／ Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can…",
           "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
           "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
           "review_method": "extractive",
           "evidence_ids": [
-            "d0cfe96056fda7d73a69a4a2",
-            "9559b243229ac868ee0fdd22",
-            "19eec6151b03eb812b15235c"
+            "830406d1c88131c406928cd0",
+            "fceea227b932c4e63ad3af74",
+            "10723b8de58006022c3fb926"
           ]
         },
         {
           "category": "tech",
           "label": "テック：本文からの簡易まとめ",
           "required_ids": [
+            "d97d44aa5fd17f71326d6225",
             "adeefe7c45edfe2ff9bc01c6",
-            "01fa6bc0ead5694de85aa5cd",
-            "02ea7efb4b78e44948134ed6"
+            "01fa6bc0ead5694de85aa5cd"
           ],
-          "observation": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs,… ／ At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more… ／ “We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her…",
+          "observation": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. ／ When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs,… ／ At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more…",
           "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
           "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
           "review_method": "extractive",
           "evidence_ids": [
+            "d97d44aa5fd17f71326d6225",
             "adeefe7c45edfe2ff9bc01c6",
-            "01fa6bc0ead5694de85aa5cd",
-            "02ea7efb4b78e44948134ed6"
+            "01fa6bc0ead5694de85aa5cd"
           ]
         }
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
+        "a27eec09e1f137adb3f56b4b",
+        "eb340b2e4b4e76a52f274d91",
+        "4c8034b54d9ccf4e01570f5a",
+        "26450b304b266f1a96814a68",
+        "54f4953c3faafd255fb199a0",
+        "733faa5520debaef228517a7",
+        "4782864113a14e5e5bf70a66",
+        "5a0bb9c6a6b6107be6f762e0",
+        "e7266c7f99084b493b3d9cfa",
+        "0751abd436c37ba60a72565e",
+        "9186c28381fe13605e3cc5d0",
+        "830406d1c88131c406928cd0",
+        "d97d44aa5fd17f71326d6225",
+        "eac5c0a1cbfa129c8acd886e",
+        "ec91914601448dc01536920e",
+        "8caf26bfa193be8305952a5d",
+        "24923831a9f5418c7e48006b",
+        "70ce8147911b43b07c89b6f0",
+        "d1cf57a21c088319d70a65df",
+        "3749276fcb061e8c6d8bde8d",
+        "4cf7fa5b2c7cd78e6a650508",
+        "fceea227b932c4e63ad3af74",
+        "83739374a37ff1ae48d151e2",
+        "e858610aed36418b197e967f",
+        "f545a00c3a15373db82598ed",
         "fdf75aa7f2bafba7cbb10eb1",
         "468179ab72462f251d2030bf",
+        "10723b8de58006022c3fb926",
         "d15a4da88213280117145d09",
         "1acfffbf75be1fb187618c82",
+        "1c8c01d87943ee42ff03bb05",
         "420159bcb57e57e9ca87ccf7",
         "aedc3035629dac82dabea3df",
+        "5d7efd10bf4257ed26b8239f",
         "a1757fc88c20c3f65e5aa745",
+        "0bb2a977d50c6f4c3c6b28d9",
         "69cf032de4660b2a34de8042",
         "578c14805191478e8d012f32",
+        "02ead5c9f58f13ef80f88866",
+        "2d61a15aecaf2692481803e2",
         "fb9efef96f63e108fa360ac7",
+        "36a21f64227fc15dc6051401",
         "76bc731c47b4f9712717be28",
         "db85f13de45d16bb0603fe65",
         "6730ebc5e9f3141eae2a1de9",
@@ -87134,11 +88346,11 @@
         "350a60c0e6c5ab9ed8ea50db",
         "c0d4e2c7a328b3af0e69e686",
         "57faed5b96cebecf162b6517",
-        "4782864113a14e5e5bf70a66",
         "dfef51916f5ac32be5c20a85",
         "cfea156f5ec01c73e7665cbf",
         "b06bd40712a6e582d25b6f9a",
         "99926afe9b0976db783517e8",
+        "30cfdd7e0aa7ca0896b3ead1",
         "08553db58f7491692f3b2627",
         "27f597ac31e72168cbe5aff4",
         "cf7541a5c935862aa36d6779",
@@ -87155,6 +88367,7 @@
         "001472a43a5143bf035660a5",
         "95552c57dc0240c851b2a493",
         "1d8ececd6f38452902446fde",
+        "ccd04d8bf76fbb03366c88e7",
         "2d95ec647dc6433a994ec0f2",
         "1157c285f3b438820381ab1e",
         "9559b243229ac868ee0fdd22",
@@ -87164,7 +88377,6 @@
         "303aa7018fe80b8468d18213",
         "61e9e6f7452078e8424396d8",
         "19eec6151b03eb812b15235c",
-        "30cfdd7e0aa7ca0896b3ead1",
         "c9603247c3218cff46e017c4",
         "f857bee267f85bb5d40f4453",
         "d4e7c8459461952de2b6b22c",
@@ -87184,6 +88396,7 @@
         "a71ac74420e0b43918d19bed",
         "b6cfc2105f3a82b7356905a6",
         "a1e8541bde07c121ea68cf42",
+        "80a821e9479ffa8987e228d6",
         "c0d2240eba6546c226690f3c",
         "8cd305ef59f25538359dcb74",
         "55895438f375e1c7b7ffa4d3",
@@ -87195,6 +88408,7 @@
         "bbb5240c07ec203fc7548809",
         "7bdb1757975f1dc9b6e10c6a",
         "31ffa38fd337f46d8c0fe9c3",
+        "52b9e758931dd1946e0a102f",
         "64a9dcb158a48b9878c5657b",
         "0fa829f6890f4ab8d4df2c12",
         "8d0c2f9dfc98fd479daf006e",
@@ -87305,6 +88519,7 @@
         "66638accce1852a00da2d2b4",
         "e30033a11112f618d2e307ab",
         "50f8d9d4ea9116acdf088d0f",
+        "4fbbaafb25d52a8fd5df9b6b",
         "a30f8b0cf98282e5dc31982b",
         "a11684ec95bb8981553ff9f2",
         "4491b2a095515dc28cde2673",
@@ -87359,6 +88574,7 @@
         "ad987b863fd4093a0f320a5e",
         "9ebb96a1a6a37303e2aeeb7e",
         "f131ddd21c66f93a85fbb910",
+        "30c2bd191169c05043c21d12",
         "66032b3a8362322d05c5b22b",
         "b651d1a7c818b895701eceb6",
         "2393adfdd50c88f6ce61ee39",
@@ -87367,15 +88583,16 @@
       ]
     }
   },
-  "report_updated_at": "2026-12-08T16:01:43.793344+09:00",
+  "report_updated_at": "2026-12-09T14:26:07.016957+09:00",
   "editorial_generation": {
     "status": "ok",
-    "attempted_at": "2026-12-08T07:01:43.373964+00:00",
+    "attempted_at": "2026-12-09T05:26:06.499214+00:00",
     "model": null,
     "mode": "extractive",
-    "new_reviews": 2,
+    "new_reviews": 4,
     "updated_periods": [
       "overview",
+      "weekly",
       "monthly"
     ],
     "errors": [],
@@ -87412,7 +88629,7 @@
       ],
       "last_success_at": "2026-11-18T21:00:15.021788+00:00"
     },
-    "last_success_at": "2026-12-08T07:01:43.373964+00:00"
+    "last_success_at": "2026-12-09T05:26:06.499214+00:00"
   },
   "topic_definitions": [
     {
@@ -87489,20 +88706,20 @@
       {
         "provider": "OpenAI",
         "story": {
-          "article_id": "d0cfe96056fda7d73a69a4a2",
+          "article_id": "830406d1c88131c406928cd0",
           "category": "ai",
-          "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "summary": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.",
+          "headline": "Scaling a coordinated response to critical vulnerabilities",
+          "summary": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades.",
           "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-          "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "source_url": "https://openai.com/index/vulnerability-response-with-ai/",
           "source_label": "OpenAI 公式（本文の自動抜粋）",
           "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
           "provider": "OpenAI",
           "origin_kind": "official",
           "tags": [],
           "review_method": "extractive",
-          "generated_at": "2026-12-06T02:12:12.581121+00:00",
-          "published_at": "2026-12-05T09:00:00Z"
+          "generated_at": "2026-12-09T05:26:06.499214+00:00",
+          "published_at": "2026-12-08T18:00:00Z"
         }
       },
       {
@@ -87922,11 +89139,11 @@
     ]
   },
   "picks": [
-    "76bc731c47b4f9712717be28",
-    "db85f13de45d16bb0603fe65",
-    "d15a4da88213280117145d09",
-    "420159bcb57e57e9ca87ccf7",
-    "fdf75aa7f2bafba7cbb10eb1",
-    "468179ab72462f251d2030bf"
+    "4782864113a14e5e5bf70a66",
+    "0751abd436c37ba60a72565e",
+    "a27eec09e1f137adb3f56b4b",
+    "26450b304b266f1a96814a68",
+    "eb340b2e4b4e76a52f274d91",
+    "4c8034b54d9ccf4e01570f5a"
   ]
 }
