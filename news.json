@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T09:28:07.606822Z",
-  "last_attempt_at": "2026-12-16T09:28:07.606822Z",
+  "updated_at": "2026-12-17T01:44:23.984973Z",
+  "last_attempt_at": "2026-12-17T01:44:23.984973Z",
   "schedule": {
     "timezone": "Asia/Tokyo",
     "time": "06:00"
@@ -14,7 +14,7 @@
       "category": "ai",
       "status": "ok",
       "count": 60,
-      "checked_at": "2026-12-16T09:28:07.606822Z",
+      "checked_at": "2026-12-17T01:44:23.984973Z",
       "provider": "OpenAI",
       "origin_kind": "official",
       "url": "https://openai.com/news/rss.xml"
@@ -25,7 +25,7 @@
       "category": "ai",
       "status": "ok",
       "count": 12,
-      "checked_at": "2026-12-16T09:28:07.606822Z",
+      "checked_at": "2026-12-17T01:44:23.984973Z",
       "provider": "Anthropic",
       "origin_kind": "official",
       "url": "https://www.anthropic.com/news"
@@ -36,7 +36,7 @@
       "category": "ai",
       "status": "error",
       "error": "Official index contains no matching article links",
-      "checked_at": "2026-12-16T09:28:07.606822Z",
+      "checked_at": "2026-12-17T01:44:23.984973Z",
       "provider": "Google / Gemini",
       "origin_kind": "official",
       "url": "https://blog.google/innovation-and-ai/"
@@ -47,7 +47,7 @@
       "category": "ai",
       "status": "ok",
       "count": 48,
-      "checked_at": "2026-12-16T09:28:07.606822Z",
+      "checked_at": "2026-12-17T01:44:23.984973Z",
       "provider": "DeepSeek",
       "origin_kind": "official",
       "url": "https://api-docs.deepseek.com/updates/"
@@ -58,7 +58,7 @@
       "category": "ai",
       "status": "ok",
       "count": 10,
-      "checked_at": "2026-12-16T09:28:07.606822Z",
+      "checked_at": "2026-12-17T01:44:23.984973Z",
       "provider": "Kimi / Moonshot",
       "origin_kind": "official",
       "url": "https://forum.moonshot.ai/c/announcement/5.rss"
@@ -69,7 +69,7 @@
       "category": "ai",
       "status": "error",
       "error": "Feed redirected outside official domain",
-      "checked_at": "2026-12-16T09:28:07.606822Z",
+      "checked_at": "2026-12-17T01:44:23.984973Z",
       "provider": "xAI / Grok",
       "origin_kind": "official",
       "url": "https://x.ai/news"
@@ -80,7 +80,7 @@
       "category": "ai",
       "status": "ok",
       "count": 12,
-      "checked_at": "2026-12-16T09:28:07.606822Z",
+      "checked_at": "2026-12-17T01:44:23.984973Z",
       "provider": "Mistral",
       "origin_kind": "official",
       "url": "https://mistral.ai/news/"
@@ -91,7 +91,7 @@
       "category": "tech",
       "status": "ok",
       "count": 10,
-      "checked_at": "2026-12-16T09:28:07.606822Z",
+      "checked_at": "2026-12-17T01:44:23.984973Z",
       "provider": "Microsoft",
       "origin_kind": "official",
       "url": "https://devblogs.microsoft.com/commandline/feed/"
@@ -102,7 +102,7 @@
       "category": "tech",
       "status": "ok",
       "count": 18,
-      "checked_at": "2026-12-16T09:28:07.606822Z",
+      "checked_at": "2026-12-17T01:44:23.984973Z",
       "provider": "NVIDIA",
       "origin_kind": "official",
       "url": "https://blogs.nvidia.com/feed/"
@@ -113,7 +113,7 @@
       "category": "tech",
       "status": "ok",
       "count": 12,
-      "checked_at": "2026-12-16T09:28:07.606822Z",
+      "checked_at": "2026-12-17T01:44:23.984973Z",
       "provider": "Sony",
       "origin_kind": "official",
       "url": "https://www.sony-semicon.com/ja/news/index.html"
@@ -124,7 +124,7 @@
       "category": "parenting",
       "status": "ok",
       "count": 20,
-      "checked_at": "2026-12-16T09:28:07.606822Z",
+      "checked_at": "2026-12-17T01:44:23.984973Z",
       "provider": "Google for Education",
       "origin_kind": "official",
       "url": "https://blog.google/products-and-platforms/products/education/rss/"
@@ -135,7 +135,7 @@
       "category": "parenting",
       "status": "ok",
       "count": 10,
-      "checked_at": "2026-12-16T09:28:07.606822Z",
+      "checked_at": "2026-12-17T01:44:23.984973Z",
       "provider": "Khan Academy",
       "origin_kind": "official",
       "url": "https://blog.khanacademy.org/feed/"
@@ -146,7 +146,7 @@
       "category": "ai",
       "status": "ok",
       "count": 60,
-      "checked_at": "2026-12-16T09:28:07.606822Z",
+      "checked_at": "2026-12-17T01:44:23.984973Z",
       "provider": null,
       "origin_kind": "media",
       "url": "https://news.google.com/rss/search?q=OpenAI+OR+Anthropic+OR+Gemini+OR+DeepSeek+OR+Kimi+OR+Qwen+OR+Mistral+when%3A14d&hl=ja&gl=JP&ceid=JP%3Aja"
@@ -157,7 +157,7 @@
       "category": "tech",
       "status": "ok",
       "count": 60,
-      "checked_at": "2026-12-16T09:28:07.606822Z",
+      "checked_at": "2026-12-17T01:44:23.984973Z",
       "provider": null,
       "origin_kind": "media",
       "url": "https://news.google.com/rss/search?q=%28%E3%82%AB%E3%83%A1%E3%83%A9+OR+%E7%94%BB%E5%83%8F%E8%AA%8D%E8%AD%98+OR+computer-use+OR+%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%A6%E3%83%BC%E3%82%B9+OR+%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88+OR+%E9%96%8B%E7%99%BA%E8%87%AA%E5%8B%95%E5%8C%96%29+%28AI+OR+%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC+OR+%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
@@ -168,13 +168,18 @@
       "category": "parenting",
       "status": "ok",
       "count": 60,
-      "checked_at": "2026-12-16T09:28:07.606822Z",
+      "checked_at": "2026-12-17T01:44:23.984973Z",
       "provider": null,
       "origin_kind": "media",
       "url": "https://news.google.com/rss/search?q=%28%E8%82%B2%E5%85%90+OR+%E5%AD%90%E8%82%B2%E3%81%A6+OR+%E5%B9%BC%E7%A8%9A%E5%9C%92+OR+%E5%B0%8F%E5%AD%A6%E7%94%9F+OR+%E5%AD%A6%E6%A0%A1+OR+%E6%95%99%E8%82%B2+OR+%E5%AD%A6%E7%BF%92%29+%28%E3%82%A2%E3%83%97%E3%83%AA+OR+AI+OR+ICT+OR+%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB+OR+EdTech+OR+%E8%A6%8B%E5%AE%88%E3%82%8A%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-17T01:44:23.984973Z",
+      "new_count": 30,
+      "status": "partial"
+    },
     {
       "at": "2026-12-16T09:28:07.606822Z",
       "new_count": 43,
@@ -1063,6 +1068,295 @@
   ],
   "articles": [
     {
+      "id": "2c238f80575797f5624d2e4d",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "JAL、国内線の忘れ物をスムーズに返還へ、AI画像認識を活用、他空港や交通事業者の保管品も一括検索 - トラベルボイス",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pTVRzT19VSHJKbG5rNlNqY0dSOWxaemIzV01UX0lON2thSnpKek4wcHduT25jQW1JSFh6dHdfVlZodWxmTWRNUVNZXzFvNnc0UUdWRg?oc=5",
+      "publisher": "トラベルボイス",
+      "summary": "JAL、国内線の忘れ物をスムーズに返還へ、AI画像認識を活用、他空港や交通事業者の保管品も一括検索 トラベルボイス",
+      "published_at": "2026-12-17T01:41:24Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
+      "id": "f72ae0093b1c0163c4ecf988",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "日本教育メディア学会、「AI時代のメディアリテラシーの基礎基本」1月23日開催 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRdDJIR09DTlNfOTZGc3BaQVlBdkdnUlhlM3FGeEo0ZGloYnd0YlZSWGtuNGhpVTZzeEJMTlBfSnQxa1BVWDlodXljTnYxUmdGUWc?oc=5",
+      "publisher": "ICT教育ニュース",
+      "summary": "日本教育メディア学会、「AI時代のメディアリテラシーの基礎基本」1月23日開催 ICT教育ニュース",
+      "published_at": "2026-12-17T01:04:29Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "2c9b6a27de3ab653fdef89d0",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "Lister、「フィジカルAI学習データ関連企業カオスマップ」を無料公開 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oeTdjVi1SMS0yMWRkbkN3X0F3cm85UEtvNWUxYlBpYUZZM3BuTkJMblpXQU5GWWtpOFNRZVktdjNsbHVWLUpuMHNCXzljQjVL?oc=5",
+      "publisher": "ICT教育ニュース",
+      "summary": "Lister、「フィジカルAI学習データ関連企業カオスマップ」を無料公開 ICT教育ニュース",
+      "published_at": "2026-12-17T00:59:30Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "81d41534b5631ffdc15f6bbe",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "4割近い大学が試験やレポートで学生のAI活用を認める―文科省調査 - Between情報サイト",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11MWN2X3paSjd2OTZtUTRmUjlHZVNhenpwdjdPRUM5WTBPMEI1VlI5Ri1FWXRmNTIwTXhFRU5FQlAtZm5nQUZNR0xFTFQ1OWtzZjhuRXgtRDVVaVFIQjdaRWxkeWZ6WmJGYjVvQmlrZ0M?oc=5",
+      "publisher": "Between情報サイト",
+      "summary": "4割近い大学が試験やレポートで学生のAI活用を認める―文科省調査 Between情報サイト",
+      "published_at": "2026-12-17T00:09:35Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": null,
+      "in_scope": false,
+      "theme_ids": []
+    },
+    {
+      "id": "3f998c430e2aa4a86ab1fca3",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "GeminiのAI自律操作機能「Computer Use」が無料開放 — AppleアプリとのMac連携も追加され、単なるチャットツールを超え始めた - ai.freelance-job.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVSnZCV3JLUHJ1bDRxQmswQ1dJdmhGajBKcTBBRjhtOTM0MC1IR1BZSUJFZC1IQmhtOUtSTHNYUlVPQy12NkVLQzZEV2ZoSFo4V2VtaXNWNENJelFGRHpIUnVqTUh6QTZLaENUT2V3?oc=5",
+      "publisher": "ai.freelance-job.com",
+      "summary": "GeminiのAI自律操作機能「Computer Use」が無料開放 — AppleアプリとのMac連携も追加され、単なるチャットツールを超え始めた ai.freelance-job.com",
+      "published_at": "2026-12-16T23:37:49Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "models",
+        "computer-use"
+      ]
+    },
+    {
+      "id": "8f562dc4af7156443a04803f",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "Google、学校や保護者が検索の「AIモード」をオフ可能に FTCと10億ドルで和解 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xNTMwb0FNbEM3R2RjYkVHaFdHdHpXbWhsNm53bEU4aVJvYUxRNXdhOXk0ZVZNb096T253SXZxWjJCekV5SUROdTJlX1NiRkk0Uld1OHU2TVJnNTEyd0EwWGpld1hFQVBjdEE?oc=5",
+      "publisher": "ITmedia",
+      "summary": "Google、学校や保護者が検索の「AIモード」をオフ可能に FTCと10億ドルで和解 ITmedia",
+      "published_at": "2026-12-16T22:28:11Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "80c985cfe3eef641f945694e",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "グーグルが「Geminiエージェント」を投入…メタ「Muse」に対する決定的な優位性を武器に - Business Insider Japan",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JeldIeXd4eUhXcS1lRlJuYTVkZkFfMk1fbDJnVHQ1VVZHT1FETlU5aUo5WlM5a25mVXVULUxtQ3YwdnFuRDJzTGJLNVhmS1BDRE9zYlo0X2NWNWRGZDA0YzNhaUIzU1BybXprMUxhT0xaYldfanlQQkFtSHFYVUU?oc=5",
+      "publisher": "Business Insider Japan",
+      "summary": "グーグルが「Geminiエージェント」を投入…メタ「Muse」に対する決定的な優位性を武器に Business Insider Japan",
+      "published_at": "2026-12-16T22:00:00Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-agents",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
+      "id": "404480eb50624866c6e6802e",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpb2FsYlN1UXdxWjZzaWRreU8zNHZDMnBpSWVNTkhIWGJLUDg4cG04NENWWEotLWpvYk1FQW5fQnJWVHIzYU5YeTdxZDZSbFRMSkxNYWhOZWtiUFZnTTUxMXZsejQ0V2g3WEE?oc=5",
+      "publisher": "ITmedia",
+      "summary": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見 ITmedia",
+      "published_at": "2026-12-16T21:44:56Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
+      "id": "dcaeb4aab553bb0ba5452abe",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "グーグル、ＦＴＣと10億ドル支払いで和解 学校にＡＩなし検索提供へ - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVWhwN0phb21aQjZDYzB0N0VVQVZWZ3VpcnRjdTRJeHBMOWk2RGFUMGRkNTRZZVpkV2Npclh4UUQ5Z0t2TC1VQ0ZHSFh2R3RrQ0pJTEVaYUsyRlFXblRERUgwY2FkdjNIVndadEhwdUN3S20xQmYzaGlXRmk5UTdMT0dIYi0zeTYyMlk3M2FR?oc=5",
+      "publisher": "Reuters",
+      "summary": "グーグル、ＦＴＣと10億ドル支払いで和解 学校にＡＩなし検索提供へ Reuters",
+      "published_at": "2026-12-16T19:56:28Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "a81b719555760467b76f48a6",
+      "category": "parenting",
+      "source_id": "google-education",
+      "title": "Providing schools and parents controls for AI products",
+      "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+      "publisher": "Google for Education 公式",
+      "summary": "We’ve heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students.",
+      "published_at": "2026-12-16T16:16:00Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": "Google for Education",
+      "origin_kind": "official",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education",
+        "parenting"
+      ]
+    },
+    {
+      "id": "b870c966ef5d11dee641b622",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "自由進度学習で生成AIと対話～福岡市立草ヶ江小学校がEDIX福岡で授業公開 - 教育家庭新聞社",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTElyWkpEU0FYNFJvQTFoV2JZZk5zeGlwSmh5TDNHeHFGQnN3eTIwU043TXcwVWhWZUdYZUc0ZExTR01ETW9nWjZFbmtUT2t0U21CRUJR?oc=5",
+      "publisher": "教育家庭新聞社",
+      "summary": "自由進度学習で生成AIと対話～福岡市立草ヶ江小学校がEDIX福岡で授業公開 教育家庭新聞社",
+      "published_at": "2026-12-16T13:43:07Z",
+      "collected_at": "2026-12-16T09:28:07.606822Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "a8ff12f76c4442b5243b115d",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "Museみたいな、dotsみたいな「Gemini エージェント」がキタ。しかも無料 - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84amNHSHBUTV9tTzBJVVdkWkFFbzV6VG5NeUh1dEduZUNTTjNMX282d0d6NS02dElvaDh4WHFYXzI5SDBMZEhxdjlTY2tPbXc4TS12V3lzTWo1dmY5VF96U2J1ZDU?oc=5",
+      "publisher": "Gizmodo",
+      "summary": "Museみたいな、dotsみたいな「Gemini エージェント」がキタ。しかも無料 Gizmodo",
+      "published_at": "2026-12-16T12:30:00Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-agents",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
+      "id": "9213ef1652f492ee16a5b08e",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "特殊カメラや心拍センサーで“AI見守り” 福井・石川の「等愛会グループ」が独自システムを紹介 東京で国内最大規模の介護業界の展示会（福井テレビ） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zQXRvZFZDMjA1YV9DUFd2QXE2bjJLX2laMkF5bjNtNlpvNFRYTVBsa2xwbFN4a1l5WHdtTkdrOEZLVTJOaXFRN01nNnhqb1ljRXlDdV85RTBDdnB3OEJVbkh0aW80N3A3TUhTblVDNG5DZGlvQjFMaTQ1ME5aUGc?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "summary": "特殊カメラや心拍センサーで“AI見守り” 福井・石川の「等愛会グループ」が独自システムを紹介 東京で国内最大規模の介護業界の展示会（福井テレビ） Yahoo!ニュース",
+      "published_at": "2026-12-16T09:53:01Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera",
+        "parenting"
+      ]
+    },
+    {
+      "id": "78a63cb449062984e8888211",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "1bit量子化版DeepSeek-V4.1-Flash-1214は64GBメモリで動作 - PC Watch",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00ODlhRzdFNEUzYm5KSXUzUHoxQktMdTM5REJ4WnBQams4eVVwRENCRzljQ3cyUlY1VF9TMzlwTGI2RXZRQXhMVFhId016RzVNUHJ1SUJ5anFqMUNfWEpYR012cw?oc=5",
+      "publisher": "PC Watch",
+      "summary": "1bit量子化版DeepSeek-V4.1-Flash-1214は64GBメモリで動作 PC Watch",
+      "published_at": "2026-12-16T09:46:17Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
+      "id": "c529078d98f06f024cd79c28",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "中国、次世代AI人材の早期育成へ―小・中・高校の段階別教育・評価基準を整備 - Science Portal Asia Pacific",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mMlhhZDZBUWt4LUtyLXRBeDcyMldOVjFSNW4xY1NJWlh3NDJtVTNrSElNMy1rUk16UlBQQWRxN2xxODlEU1hpMTRycG1IeHlqNzlnVDE5T2w4clE1aUtudGUxaVRQUnRCNE5NdTNoRnF2MUxVSDBlMA?oc=5",
+      "publisher": "Science Portal Asia Pacific",
+      "summary": "中国、次世代AI人材の早期育成へ―小・中・高校の段階別教育・評価基準を整備 Science Portal Asia Pacific",
+      "published_at": "2026-12-16T07:39:47Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "cbaeacf199acb87b8db0a517",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "カメラ撮影とAIで工場の省エネ余地を発掘する新手法 解説動画が無料配信中 - 環境ビジネスオンライン",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Pd1RSbGxaUm43OTVhSHNCa0dPZmRKN2VQNzR0ZndiZDZjaTBGeENDTnJmd3VqRGk4SmE4RWlmOU0yb21pWmFqNFNpTk4tQk43WkhJdVRSTWktaThWVjlXRE81TkdGaWNWQkw3T01vS0VtdHdzR2FHMFFha0g?oc=5",
+      "publisher": "環境ビジネスオンライン",
+      "summary": "カメラ撮影とAIで工場の省エネ余地を発掘する新手法 解説動画が無料配信中 環境ビジネスオンライン",
+      "published_at": "2026-12-16T04:55:33Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
       "id": "6e6b02c1f94ebaffce5b4ede",
       "category": "tech",
       "source_id": "tech",
@@ -1223,21 +1517,71 @@
       "theme_ids": []
     },
     {
-      "id": "b870c966ef5d11dee641b622",
-      "category": "parenting",
-      "source_id": "parenting",
-      "title": "自由進度学習で生成AIと対話～福岡市立草ヶ江小学校がEDIX福岡で授業公開 - 教育家庭新聞社",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTElyWkpEU0FYNFJvQTFoV2JZZk5zeGlwSmh5TDNHeHFGQnN3eTIwU043TXcwVWhWZUdYZUc0ZExTR01ETW9nWjZFbmtUT2t0U21CRUJR?oc=5",
-      "publisher": "教育家庭新聞社",
-      "summary": "自由進度学習で生成AIと対話～福岡市立草ヶ江小学校がEDIX福岡で授業公開 教育家庭新聞社",
-      "published_at": "2026-12-15T23:21:16Z",
-      "collected_at": "2026-12-16T09:28:07.606822Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "parent-ict",
+      "id": "ea437e5b6dd50970aaa01a07",
+      "category": "ai",
+      "source_id": "openai",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "publisher": "OpenAI 公式",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "published_at": "2026-12-16T00:00:00Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": "OpenAI",
+      "origin_kind": "official",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "a0c31d98aee3d8f8f8fb02b0",
+      "category": "ai",
+      "source_id": "openai",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "publisher": "OpenAI 公式",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "published_at": "2026-12-16T00:00:00Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": "OpenAI",
+      "origin_kind": "official",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "2f1abae3bd91d8f27d751687",
+      "category": "ai",
+      "source_id": "anthropic",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "publisher": "Anthropic 公式",
+      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "published_at": "2026-12-16T00:00:00Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": "Anthropic",
+      "origin_kind": "official",
+      "topic_id": "ai-products",
       "in_scope": true,
       "theme_ids": [
-        "education"
+        "models"
+      ]
+    },
+    {
+      "id": "f98da814501c2e95a979ec0a",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "グーグル、「Gemini」のAIエージェントを提供開始--「Muse」や「Dots」に対抗 - ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZRzVQem9xbUNsdnR2MXpkR1dLMnJJTXJlQ0J3cFVkWjBIOXh4NHBuWGFZa0s3SmxPc2pldW9laHNUTVhrOEZ4MzI1Wk1zWXFKWmlF?oc=5",
+      "publisher": "ZDNET Japan",
+      "summary": "グーグル、「Gemini」のAIエージェントを提供開始--「Muse」や「Dots」に対抗 ZDNET Japan",
+      "published_at": "2026-12-15T23:57:00Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-agents",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
       ]
     },
     {
@@ -1255,6 +1599,24 @@
       "topic_id": "ai-products",
       "in_scope": true,
       "theme_ids": []
+    },
+    {
+      "id": "e5acfbc2b399010073de9656",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "三井不動産、警備ロボット・AIカメラを活用した新警備体制を導入‐異常の早期発見や迅速な対応へ - au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YdFA0Mmt5LUZweWRqQXYyR2NDYkVOV25IWmI1RzdVb2VKSVhQd0FJR0dNYXp4a090VWVENEdrc3N6d1U2UmhSY3h5a1NiQWlvLWN3Nm92OFJoeGxsU2lfeU9hSkNBUmI5TllnV3hB?oc=5",
+      "publisher": "au Webポータル",
+      "summary": "三井不動産、警備ロボット・AIカメラを活用した新警備体制を導入‐異常の早期発見や迅速な対応へ au Webポータル",
+      "published_at": "2026-12-15T22:15:00Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
     },
     {
       "id": "094544bdc616e14e32cb4316",
@@ -1390,6 +1752,24 @@
       "in_scope": true,
       "theme_ids": [
         "camera"
+      ]
+    },
+    {
+      "id": "66f8667ace7b6995a656e1f7",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "低価格で高性能な「DeepSeek-V4.1-Flash-1214」は欧米のAI企業を脅かすか（アスキー） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SMXJhcnhiUjczT0wxc3FkVUx1Vi1qY2ItUjhOUXExeF9acVN5Z011Z3Jhd3N1ZGtTOTFiYUJPUjhQUndRWm9YX1oxb0c5NngwczlhYlFXN1doTXM1S3hKOGdyY0JndzlDaEFPQVB0UkhmbnZoRTdiVnVpWWtMUWM?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "summary": "低価格で高性能な「DeepSeek-V4.1-Flash-1214」は欧米のAI企業を脅かすか（アスキー） Yahoo!ニュース",
+      "published_at": "2026-12-15T09:00:00Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
       ]
     },
     {
@@ -1761,6 +2141,24 @@
       ]
     },
     {
+      "id": "27bad3e375269a6e81ba1ee4",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "Google、Muse対抗「Geminiエージェント」無料公開 日本はまだ 既存の「Tasks」と違いは - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IR1ZQTWtXZ3ZlZW9KeDhCZWM2dmRtRUllSWxvdWxSMDZuSVpocENmR1ZzdHJodklzOHJpRmw0UWxDejVIak41WGstSm1PYTdjdmNWdlpQWmlZZEZ4Zm8yck5HalRKRjBWaDRFMw?oc=5",
+      "publisher": "ITmedia",
+      "summary": "Google、Muse対抗「Geminiエージェント」無料公開 日本はまだ 既存の「Tasks」と違いは ITmedia",
+      "published_at": "2026-12-15T01:35:41Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-agents",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
       "id": "56cdf89f156bb3c4db676cb3",
       "category": "tech",
       "source_id": "tech",
@@ -1952,6 +2350,24 @@
       "theme_ids": [
         "development",
         "education"
+      ]
+    },
+    {
+      "id": "766ee644ba36ea5a0a0634c2",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "大型センサーにF1.6の明るいレンズ。Webカメラ進化論のいま (ギズモード・ジャパン) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaW94WmlRajhIQ0NYLWFmR2F2QjBfTk5rUmROOTJZTnZBbWlOdTBWVDlOVE5PQ1pTMzVkNVVqek5CWmNsSUVjM1ZHOXh2clVlcGNuSG5iOS1NQ2taalVETEtObC03LVByekpPVTlzUWxNOVplS1QxVDM2aHpPcFlhUHlJUk5PemJQaUtsWTZ3?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "summary": "大型センサーにF1.6の明るいレンズ。Webカメラ進化論のいま (ギズモード・ジャパン) Yahoo!ニュース",
+      "published_at": "2026-12-14T23:30:01Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
       ]
     },
     {
@@ -2531,6 +2947,22 @@
       "theme_ids": [
         "education"
       ]
+    },
+    {
+      "id": "165178ed931af75636c006b5",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "「第70回 全国学芸サイエンスコンクール」入賞者決定 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3NmFCN1cxTUFkbzN3OFlQb1h2bVlMcVdNZUtLVFhxVHN0ZFF0ZzBZOGdRNTl4bXdxOFJubUhuSnRhRmthSnd0QlgtYnhMTmVTU0EwS3Z3?oc=5",
+      "publisher": "ICT教育ニュース",
+      "summary": "「第70回 全国学芸サイエンスコンクール」入賞者決定 ICT教育ニュース",
+      "published_at": "2026-12-14T00:59:47Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": null,
+      "in_scope": false,
+      "theme_ids": []
     },
     {
       "id": "ed12a3b50e755091cda56c25",
@@ -5638,6 +6070,25 @@
       ]
     },
     {
+      "id": "5f12cbf978b3ed13c2772d60",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "水没20秒で警告音 AIカメラがプールを監視 九州初の見守りシステム - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sLXQtWU42VzZmR29zT2ExX0QzZmtjTGctTEpBcUNrcDNDeG40TFFOQXlCaFBnaUVMZUY5MXU3R00tR1VDc25iNndSY1hrNndXLXRzTlRXamVsQQ?oc=5",
+      "publisher": "TBS NEWS DIG",
+      "summary": "水没20秒で警告音 AIカメラがプールを監視 九州初の見守りシステム TBS NEWS DIG",
+      "published_at": "2026-12-08T10:44:00Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera",
+        "parenting"
+      ]
+    },
+    {
       "id": "8bbbdfaf37bf045d8bf8132f",
       "category": "tech",
       "source_id": "tech",
@@ -5700,7 +6151,7 @@
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ENG1DNmktTVJZUkd5QngtSHc2V1hyMDZuaUtEWWZYWUtJS1BjS0ttTFp5WnBObURPTDF3SWlIQk1sZU9ESFRkSk9UbTZOLThjWFlCVWdOdnZwSDE2V3ZDVmJscw?oc=5",
       "publisher": "株式会社インプレス",
       "summary": "スキルブリッジ、AlibabaのAI「Qwen」の日本語を改善。中国語混入問題を解決 株式会社インプレス",
-      "published_at": "2026-12-08T09:17:27Z",
+      "published_at": "2026-12-08T08:00:00Z",
       "collected_at": "2026-12-09T05:25:57.675424Z",
       "provider": null,
       "origin_kind": "media",
@@ -5743,6 +6194,112 @@
       "topic_id": "ai-products",
       "in_scope": true,
       "theme_ids": []
+    },
+    {
+      "id": "468179ab72462f251d2030bf",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "妙高市の小中学校で生成AIの学習会 Myファミリールールの振り返りも - 上越妙高タウン情報",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CRGF0SDlJSjFZdXl6UjNCYnBkckl1SFJFbnltVG5pczJ5NC1aa1JISnUtQjRkUUowVk8yaHBiU2wwemU0MUpTNVdtSGgydFVSTmpESU5B?oc=5",
+      "publisher": "上越妙高タウン情報",
+      "summary": "妙高市の小中学校で生成AIの学習会 Myファミリールールの振り返りも 上越妙高タウン情報",
+      "published_at": "2026-12-08T08:00:00Z",
+      "collected_at": "2026-12-08T07:01:35.876346Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "27d606fefd1defdee865ec07",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rRDhJc1U3NmpuVXBSN1NDVTFYbVlSZXFCbzQ4ODdwTjRiSEx0ZjlweVc3dTJOai1UZGJrTUVyM09oNTh2OS1zcnBoZ3VpUG1VLWwwUUh0V3RHajJ6VWttV2lJelo4MXVZN3c?oc=5",
+      "publisher": "ITmedia",
+      "summary": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように ITmedia",
+      "published_at": "2026-12-08T08:00:00Z",
+      "collected_at": "2026-12-15T15:20:39.219454Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-agents",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "09aafcec1d16c6e05d14cbe8",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術（1/3 ページ） - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53THdvTzJxa0F2M19jLWxtNDE1eFp4VTJzZTFDZWxWVWdKTXNXZDFYbmlmNXZKbDFHU0xGQzg2Zng2aWhKbGw5cUR0UTFyak9Ga2lUcGJ5VTRXVUZtWk1HTV9oQW9QWDdDc3BKTGhadExkQQ?oc=5",
+      "publisher": "ITmedia",
+      "summary": "日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術（1/3 ページ） ITmedia",
+      "published_at": "2026-12-08T08:00:00Z",
+      "collected_at": "2026-12-15T15:20:39.219454Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
+      "id": "02ead5c9f58f13ef80f88866",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "他教科、最大９コマ減 ＡＩ時代、小・中「情報」授業増へ 学習指導要領、答申案 - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yTzhyYkkxUWtKUHJacVNsZmszWEVhUzJ0M1N0Q1VPUFNHRE50a0kyaU0tXzFSbWNvc2NFRU5KQmgzZkxrd2drbnFyMC1qUFBDV2J4WkV5V0lKNzd1?oc=5",
+      "publisher": "朝日新聞",
+      "summary": "他教科、最大９コマ減 ＡＩ時代、小・中「情報」授業増へ 学習指導要領、答申案 朝日新聞",
+      "published_at": "2026-12-08T08:00:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "36a21f64227fc15dc6051401",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "APS-Cセンサーの最上位カメラ対決！「ニコン Z70」 vs 「富士フイルム X-T6」 徹底検証＝同時発表となった2台を比べてみた - ASCII.jp",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkTlZnXzdabTA4dVZkeGtjLTVNVlpUQ3dVaVdWWURVNm5tbENRVlFaaTdObndlQTZzV0NZTVZ0aFRjUlJ2bDRVUmhCT3RTTE45cldyYg?oc=5",
+      "publisher": "ASCII.jp",
+      "summary": "APS-Cセンサーの最上位カメラ対決！「ニコン Z70」 vs 「富士フイルム X-T6」 徹底検証＝同時発表となった2台を比べてみた ASCII.jp",
+      "published_at": "2026-12-08T08:00:00Z",
+      "collected_at": "2026-12-09T05:25:57.675424Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
+      "id": "120ad002906546931540f4a4",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "Millennium は、OpenAI のモデルと専門知識へのアクセスを拡大します - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wb2lYY0o0a0dNcF9hY0hYNUQ4eDJmZ1M2NWsxek14UEE5akUzaUNUMW9QcU9HcHlOWFdUbmVkRnE5X3p1ZkFla1ZHWmx4THlkVzRyd2MwRmlFUktiX2FBTDh5SENhT0h2ejJZczUtdFRaUQ?oc=5",
+      "publisher": "OpenAI",
+      "summary": "Millennium は、OpenAI のモデルと専門知識へのアクセスを拡大します OpenAI",
+      "published_at": "2026-12-08T08:00:00Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
     },
     {
       "id": "83739374a37ff1ae48d151e2",
@@ -5807,24 +6364,6 @@
       "publisher": "日本教育新聞電子版 NIKKYOWEB",
       "summary": "ICTと学校施設、一体整備を議論 文科省WGが初会合 情報教育の充実見据え 日本教育新聞電子版 NIKKYOWEB",
       "published_at": "2026-12-08T06:11:09Z",
-      "collected_at": "2026-12-08T07:01:35.876346Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "parent-ict",
-      "in_scope": true,
-      "theme_ids": [
-        "education"
-      ]
-    },
-    {
-      "id": "468179ab72462f251d2030bf",
-      "category": "parenting",
-      "source_id": "parenting",
-      "title": "妙高市の小中学校で生成AIの学習会 Myファミリールールの振り返りも - 上越妙高タウン情報",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CRGF0SDlJSjFZdXl6UjNCYnBkckl1SFJFbnltVG5pczJ5NC1aa1JISnUtQjRkUUowVk8yaHBiU2wwemU0MUpTNVdtSGgydFVSTmpESU5B?oc=5",
-      "publisher": "上越妙高タウン情報",
-      "summary": "妙高市の小中学校で生成AIの学習会 Myファミリールールの振り返りも 上越妙高タウン情報",
-      "published_at": "2026-12-08T05:10:00Z",
       "collected_at": "2026-12-08T07:01:35.876346Z",
       "provider": null,
       "origin_kind": "media",
@@ -5997,22 +6536,6 @@
       ]
     },
     {
-      "id": "27d606fefd1defdee865ec07",
-      "category": "ai",
-      "source_id": "ai",
-      "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rRDhJc1U3NmpuVXBSN1NDVTFYbVlSZXFCbzQ4ODdwTjRiSEx0ZjlweVc3dTJOai1UZGJrTUVyM09oNTh2OS1zcnBoZ3VpUG1VLWwwUUh0V3RHajJ6VWttV2lJelo4MXVZN3c?oc=5",
-      "publisher": "ITmedia",
-      "summary": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように ITmedia",
-      "published_at": "2026-12-08T00:30:40Z",
-      "collected_at": "2026-12-15T15:20:39.219454Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "ai-agents",
-      "in_scope": true,
-      "theme_ids": []
-    },
-    {
       "id": "a204ab42917589a2ef56c60c",
       "category": "ai",
       "source_id": "ai",
@@ -6082,24 +6605,6 @@
       ]
     },
     {
-      "id": "09aafcec1d16c6e05d14cbe8",
-      "category": "ai",
-      "source_id": "ai",
-      "title": "日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術（1/3 ページ） - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53THdvTzJxa0F2M19jLWxtNDE1eFp4VTJzZTFDZWxWVWdKTXNXZDFYbmlmNXZKbDFHU0xGQzg2Zng2aWhKbGw5cUR0UTFyak9Ga2lUcGJ5VTRXVUZtWk1HTV9oQW9QWDdDc3BKTGhadExkQQ?oc=5",
-      "publisher": "ITmedia",
-      "summary": "日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術（1/3 ページ） ITmedia",
-      "published_at": "2026-12-07T22:00:00Z",
-      "collected_at": "2026-12-15T15:20:39.219454Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "ai-products",
-      "in_scope": true,
-      "theme_ids": [
-        "models"
-      ]
-    },
-    {
       "id": "5f4677fe3df4fe46d39f141d",
       "category": "tech",
       "source_id": "tech",
@@ -6154,24 +6659,6 @@
       ]
     },
     {
-      "id": "02ead5c9f58f13ef80f88866",
-      "category": "parenting",
-      "source_id": "parenting",
-      "title": "他教科、最大９コマ減 ＡＩ時代、小・中「情報」授業増へ 学習指導要領、答申案 - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yTzhyYkkxUWtKUHJacVNsZmszWEVhUzJ0M1N0Q1VPUFNHRE50a0kyaU0tXzFSbWNvc2NFRU5KQmgzZkxrd2drbnFyMC1qUFBDV2J4WkV5V0lKNzd1?oc=5",
-      "publisher": "朝日新聞",
-      "summary": "他教科、最大９コマ減 ＡＩ時代、小・中「情報」授業増へ 学習指導要領、答申案 朝日新聞",
-      "published_at": "2026-12-07T20:00:00Z",
-      "collected_at": "2026-12-09T05:25:57.675424Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "parent-ict",
-      "in_scope": true,
-      "theme_ids": [
-        "education"
-      ]
-    },
-    {
       "id": "2d61a15aecaf2692481803e2",
       "category": "parenting",
       "source_id": "parenting",
@@ -6187,6 +6674,24 @@
       "in_scope": true,
       "theme_ids": [
         "education"
+      ]
+    },
+    {
+      "id": "7d6bdc0c42b227c27c476dd0",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "「Qwen」を使い続けて大丈夫か？ 中国製AI規制で米企業が迫られる判断：コストの低さと柔軟性の高さが支持を集める - TechTargetジャパン",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mb0lvV2ZjWlFaOTFBT0F2aWlmSjVRbmpWVl9VRlBJMXFwVTIzS2psRnd3VHFud2hETmJXT1N2N1lUbkh5N2REOVVfQy10QnRfVURmTFc0X2VobGt0S2FpcXNZMnpqUVU4cFZpV1hLZno?oc=5",
+      "publisher": "TechTargetジャパン",
+      "summary": "「Qwen」を使い続けて大丈夫か？ 中国製AI規制で米企業が迫られる判断：コストの低さと柔軟性の高さが支持を集める TechTargetジャパン",
+      "published_at": "2026-12-07T20:00:00Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-safety",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
       ]
     },
     {
@@ -6217,24 +6722,6 @@
       "summary": "APS-Cセンサーの最上位カメラ対決！「ニコン Z70」 vs 「富士フイルム X-T6」 徹底検証＝同時発表となった2台を比べてみた Yahoo!ニュース",
       "published_at": "2026-12-07T16:00:00Z",
       "collected_at": "2026-12-08T07:01:35.876346Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "tech-platform",
-      "in_scope": true,
-      "theme_ids": [
-        "camera"
-      ]
-    },
-    {
-      "id": "36a21f64227fc15dc6051401",
-      "category": "tech",
-      "source_id": "tech",
-      "title": "APS-Cセンサーの最上位カメラ対決！「ニコン Z70」 vs 「富士フイルム X-T6」 徹底検証＝同時発表となった2台を比べてみた - ASCII.jp",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkTlZnXzdabTA4dVZkeGtjLTVNVlpUQ3dVaVdWWURVNm5tbENRVlFaaTdObndlQTZzV0NZTVZ0aFRjUlJ2bDRVUmhCT3RTTE45cldyYg?oc=5",
-      "publisher": "ASCII.jp",
-      "summary": "APS-Cセンサーの最上位カメラ対決！「ニコン Z70」 vs 「富士フイルム X-T6」 徹底検証＝同時発表となった2台を比べてみた ASCII.jp",
-      "published_at": "2026-12-07T16:00:00Z",
-      "collected_at": "2026-12-09T05:25:57.675424Z",
       "provider": null,
       "origin_kind": "media",
       "topic_id": "tech-platform",
@@ -6426,6 +6913,24 @@
       ]
     },
     {
+      "id": "668b594fe3dd0d2e176c9e37",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "教育のいま：授業で生成AIどう扱う？ 期待と懸念抱き、模索する教員たち - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4ySHFSei1hdkg1LWpPTWkwSmFtTFZSQlRHZjJsZXJ5cGZldFczNW5LTlBrekctZEMzc3hHLWtNQjlzYWlWU0kxWGxTMlF6TndLZl9vMnpPcHdZS0NwYk4yNDN4bmpTbk9h?oc=5",
+      "publisher": "毎日新聞",
+      "summary": "教育のいま：授業で生成AIどう扱う？ 期待と懸念抱き、模索する教員たち 毎日新聞",
+      "published_at": "2026-12-07T08:00:00Z",
+      "collected_at": "2026-12-08T07:01:35.876346Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
       "id": "da525ffe4c0bb1e92073849d",
       "category": "ai",
       "source_id": "ai",
@@ -6493,24 +6998,6 @@
       "in_scope": true,
       "theme_ids": [
         "camera"
-      ]
-    },
-    {
-      "id": "668b594fe3dd0d2e176c9e37",
-      "category": "parenting",
-      "source_id": "parenting",
-      "title": "教育のいま：授業で生成AIどう扱う？ 期待と懸念抱き、模索する教員たち - 毎日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4ySHFSei1hdkg1LWpPTWkwSmFtTFZSQlRHZjJsZXJ5cGZldFczNW5LTlBrekctZEMzc3hHLWtNQjlzYWlWU0kxWGxTMlF6TndLZl9vMnpPcHdZS0NwYk4yNDN4bmpTbk9h?oc=5",
-      "publisher": "毎日新聞",
-      "summary": "教育のいま：授業で生成AIどう扱う？ 期待と懸念抱き、模索する教員たち 毎日新聞",
-      "published_at": "2026-12-07T06:33:10Z",
-      "collected_at": "2026-12-08T07:01:35.876346Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "parent-ict",
-      "in_scope": true,
-      "theme_ids": [
-        "education"
       ]
     },
     {
@@ -6922,6 +7409,22 @@
       "theme_ids": []
     },
     {
+      "id": "cf7541a5c935862aa36d6779",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "OpenAI「dots」の開放とエージェント分散化への不安 - Impress Watch",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5heVotNXVjY3BHaVpJSHNOdk0zbE9SY09pbVFPTWNHdUhVSExYOTdNMEYxV1BzaURqSXNCZU1wMGNFaTZRVU5RSV94SGg2NjZFNU5OcFlzSkVGMkpoQjVfTDNVYWxUd1d3QUoyUGF4VEdjMjg?oc=5",
+      "publisher": "Impress Watch",
+      "summary": "OpenAI「dots」の開放とエージェント分散化への不安 Impress Watch",
+      "published_at": "2026-12-06T08:00:00Z",
+      "collected_at": "2026-12-07T02:23:21.859125Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-agents",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
       "id": "08553db58f7491692f3b2627",
       "category": "parenting",
       "source_id": "parenting",
@@ -6952,22 +7455,6 @@
       "provider": null,
       "origin_kind": "media",
       "topic_id": "ai-products",
-      "in_scope": true,
-      "theme_ids": []
-    },
-    {
-      "id": "cf7541a5c935862aa36d6779",
-      "category": "ai",
-      "source_id": "ai",
-      "title": "OpenAI「dots」の開放とエージェント分散化への不安 - Impress Watch",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5heVotNXVjY3BHaVpJSHNOdk0zbE9SY09pbVFPTWNHdUhVSExYOTdNMEYxV1BzaURqSXNCZU1wMGNFaTZRVU5RSV94SGg2NjZFNU5OcFlzSkVGMkpoQjVfTDNVYWxUd1d3QUoyUGF4VEdjMjg?oc=5",
-      "publisher": "Impress Watch",
-      "summary": "OpenAI「dots」の開放とエージェント分散化への不安 Impress Watch",
-      "published_at": "2026-12-06T00:00:00Z",
-      "collected_at": "2026-12-07T02:23:21.859125Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "ai-agents",
       "in_scope": true,
       "theme_ids": []
     },
@@ -7156,6 +7643,24 @@
       ]
     },
     {
+      "id": "23da31813f54acf9ffe7cb50",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "Dynabook、日常・学習用途の14型「dynabook M6」とAI対応の16型「C9・C8」を発売 - 教育家庭新聞社",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBdFR3MnEyVzk1TnBJRmp3Y0JtbEFzc3Z2Z0tXXzJSZ1FjbmlmajIyYzVsWVRjNmpxMmV5NE9pYmk5cmR3SkdqZERmTFQ0eWtWb2sw?oc=5",
+      "publisher": "教育家庭新聞社",
+      "summary": "Dynabook、日常・学習用途の14型「dynabook M6」とAI対応の16型「C9・C8」を発売 教育家庭新聞社",
+      "published_at": "2026-12-05T08:00:00Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
       "id": "001472a43a5143bf035660a5",
       "category": "tech",
       "source_id": "tech",
@@ -7330,6 +7835,24 @@
       "topic_id": "ai-products",
       "in_scope": true,
       "theme_ids": []
+    },
+    {
+      "id": "21843162dc3782080e6f247a",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "【AOSU】AIが「監視」から「行動理解」へ。 固定カメラと追尾カメラを1台に搭載した2in1ソーラー防犯カメラ「AOSU C9P21」を発売 - www.tv-tokyo.co.jp",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ydkM0VDN2NHVmdVdDYk9UdEZiS2lrdGg3aTFTVS1DcXVaR1FDaUlPN0lSa2taR0JVbVh2NmM5eHd1VnJrTDdvNXNBZkhqcWZ3V1Z1WldJSzl0ZnFkZWN6NUtOV3BjZUtUbC1FMXV3?oc=5",
+      "publisher": "www.tv-tokyo.co.jp",
+      "summary": "【AOSU】AIが「監視」から「行動理解」へ。 固定カメラと追尾カメラを1台に搭載した2in1ソーラー防犯カメラ「AOSU C9P21」を発売 www.tv-tokyo.co.jp",
+      "published_at": "2026-12-04T18:29:58Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
     },
     {
       "id": "19eec6151b03eb812b15235c",
@@ -7820,6 +8343,22 @@
       "summary": "【あなたのdotsを優秀なAI秘書に育てる】世界解禁したOpenAI「dots」ビジネス活用術 ビジネス+IT",
       "published_at": "2026-12-04T08:00:00Z",
       "collected_at": "2026-12-15T15:20:39.219454Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "da37f8c0ce0ff522e6741090",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "OpenAI、AIのアライメントを測る3つの手法を解説 AIがテストを見抜く問題も - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90NFNDc1VvT1RzNjV3UTh2NnNqYjhXbWJ0UFljSUo3Skx4OHBNM2xDcnFKVFJfUy1RV0piMWNwaVh4YUp0aDJzb1B3Z01ZRjM0TDJZbGhGeU1ic3ItT1ZGeXZ3V1BqRVFxeEE?oc=5",
+      "publisher": "ITmedia",
+      "summary": "OpenAI、AIのアライメントを測る3つの手法を解説 AIがテストを見抜く問題も ITmedia",
+      "published_at": "2026-12-04T08:00:00Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
       "provider": null,
       "origin_kind": "media",
       "topic_id": "ai-products",
@@ -8967,6 +9506,24 @@
       ]
     },
     {
+      "id": "a5da67563b0eda575b01b09f",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ：産業用ロボット - MONOist",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40aEZ0MVRjOW5kQi1uVms5bXdQcFhRZC04TjVnYlptN0dWLUlxNlI0c1JrbzU1bmhrSkV1LUpFNXMwblN0TWk4VWJBY1ZaSHBFelNWX3hLOFYxcVV5RGpZY0xyQ0xqdWkzdFBWczYyOA?oc=5",
+      "publisher": "MONOist",
+      "summary": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ：産業用ロボット MONOist",
+      "published_at": "2026-12-03T08:00:00Z",
+      "collected_at": "2026-12-03T20:56:43.006076Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
       "id": "1d9cb157c59421a409a1c228",
       "category": "tech",
       "source_id": "tech",
@@ -9081,24 +9638,6 @@
       "publisher": "kakaku.com",
       "summary": "ニコン、有効4102万画素センサー＆ボディ内手ブレ補正搭載のAPS-Cミラーレス「Z70」を12/25発売 kakaku.com",
       "published_at": "2026-12-03T05:03:00Z",
-      "collected_at": "2026-12-03T20:56:43.006076Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "tech-platform",
-      "in_scope": true,
-      "theme_ids": [
-        "camera"
-      ]
-    },
-    {
-      "id": "a5da67563b0eda575b01b09f",
-      "category": "tech",
-      "source_id": "tech",
-      "title": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ：産業用ロボット - MONOist",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40aEZ0MVRjOW5kQi1uVms5bXdQcFhRZC04TjVnYlptN0dWLUlxNlI0c1JrbzU1bmhrSkV1LUpFNXMwblN0TWk4VWJBY1ZaSHBFelNWX3hLOFYxcVV5RGpZY0xyQ0xqdWkzdFBWczYyOA?oc=5",
-      "publisher": "MONOist",
-      "summary": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ：産業用ロボット MONOist",
-      "published_at": "2026-12-03T05:00:00Z",
       "collected_at": "2026-12-03T20:56:43.006076Z",
       "provider": null,
       "origin_kind": "media",
@@ -73040,23 +73579,23 @@
       "kind": "weekly",
       "period_start": "2026-12-14",
       "period_end": "2026-12-20",
-      "generated_at": "2026-12-16T18:28:15.614651+09:00",
+      "generated_at": "2026-12-17T10:44:32.926138+09:00",
       "is_complete": false,
-      "article_count": 93,
+      "article_count": 115,
       "category_counts": {
-        "tech": 23,
-        "ai": 41,
-        "parenting": 29
+        "tech": 29,
+        "parenting": 35,
+        "ai": 51
       },
-      "overview": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead. ／ We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the… ／ If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request. Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem…",
+      "overview": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t… ／ She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team… ／ As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as… Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-16T09:28:15.077129+00:00",
+        "attempted_at": "2026-12-17T01:44:32.199257+00:00",
         "model": null,
         "mode": "extractive",
-        "new_reviews": 3,
+        "new_reviews": 4,
         "updated_periods": [
           "overview",
           "weekly",
@@ -73096,7 +73635,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-16T09:28:15.077129+00:00"
+        "last_success_at": "2026-12-17T01:44:32.199257+00:00"
       },
       "genre_briefs": [
         {
@@ -73104,52 +73643,54 @@
           "label": "生成AI",
           "stories": [
             {
-              "article_id": "094544bdc616e14e32cb4316",
+              "article_id": "ea437e5b6dd50970aaa01a07",
               "category": "ai",
-              "headline": "The judgement bubble",
-              "summary": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead.",
+              "headline": "How Deutsche Telekom turns conversation into connection",
+              "summary": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/the-judgement-bubble/",
+              "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
               "tags": [],
               "review_method": "extractive",
-              "generated_at": "2026-12-16T09:28:15.077129+00:00",
-              "published_at": "2026-12-15T18:00:00Z"
+              "generated_at": "2026-12-17T01:44:32.199257+00:00",
+              "published_at": "2026-12-16T00:00:00Z"
             },
             {
-              "article_id": "60f4e7a52dbdc080026b9e37",
+              "article_id": "a0c31d98aee3d8f8f8fb02b0",
               "category": "ai",
-              "headline": "Dynamic Weird Machine Programming",
-              "summary": "We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the…",
+              "headline": "How Brex is testing Daybreak to speed up security reviews",
+              "summary": "She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/dynamic-weird-machine-programming/",
+              "source_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
               "tags": [],
               "review_method": "extractive",
-              "generated_at": "2026-12-16T09:28:15.077129+00:00",
-              "published_at": "2026-12-15T18:00:00Z"
+              "generated_at": "2026-12-17T01:44:32.199257+00:00",
+              "published_at": "2026-12-16T00:00:00Z"
             },
             {
-              "article_id": "5ffe700f4b38594738b0db34",
+              "article_id": "2f1abae3bd91d8f27d751687",
               "category": "ai",
-              "headline": "How Meesho lets AI clear low-risk pull requests",
-              "summary": "If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request.",
+              "headline": "Advancing the Model Hardware Standard with Arm",
+              "summary": "As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/business/customer-stories/meesho-code-review-codex/",
-              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "source_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+              "source_label": "Anthropic 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "OpenAI",
+              "provider": "Anthropic",
               "origin_kind": "official",
-              "tags": [],
+              "tags": [
+                "models"
+              ],
               "review_method": "extractive",
-              "generated_at": "2026-12-16T09:28:15.077129+00:00",
-              "published_at": "2026-12-15T08:00:00Z"
+              "generated_at": "2026-12-17T01:44:32.199257+00:00",
+              "published_at": "2026-12-16T00:00:00Z"
             }
           ]
         },
@@ -73176,6 +73717,31 @@
               "published_at": "2026-12-14T17:00:57Z"
             }
           ]
+        },
+        {
+          "category": "parenting",
+          "label": "子育て・教育 × テック",
+          "stories": [
+            {
+              "article_id": "a81b719555760467b76f48a6",
+              "category": "parenting",
+              "headline": "Providing schools and parents controls for AI products",
+              "summary": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+              "source_label": "Google for Education 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "Google for Education",
+              "origin_kind": "official",
+              "tags": [
+                "parenting",
+                "education"
+              ],
+              "review_method": "extractive",
+              "generated_at": "2026-12-17T01:44:32.199257+00:00",
+              "published_at": "2026-12-16T16:16:00Z"
+            }
+          ]
         }
       ],
       "coverage_note": "ピックアップは発表元・技術解説で内容を確認した記事です。考察は編集上の解釈で、需要の実測ではありません。未確認の記事は保管庫に残します。 本文の自動抜粋を含みます。AI要約・翻訳ではなく、英語の原文は英語のままです。 自動作成の期間まとめは原文・要約の要点を並べたもので、横断的な考察は未作成です。 継続収集の実績がまだ不足しています。",
@@ -73187,19 +73753,25 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 28,
+          "count": 34,
           "publisher_count": 13,
-          "summary": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead. We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the… If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request.",
+          "summary": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t… She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team… As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as…",
           "evidence_ids": [
-            "0de1d5099f6bb599e9e73b7c",
-            "094544bdc616e14e32cb4316",
-            "45336182e6d8d690ab88acda"
+            "404480eb50624866c6e6802e",
+            "78a63cb449062984e8888211",
+            "ea437e5b6dd50970aaa01a07"
           ],
           "article_ids": [
+            "404480eb50624866c6e6802e",
+            "78a63cb449062984e8888211",
+            "ea437e5b6dd50970aaa01a07",
+            "a0c31d98aee3d8f8f8fb02b0",
+            "2f1abae3bd91d8f27d751687",
             "0de1d5099f6bb599e9e73b7c",
             "094544bdc616e14e32cb4316",
             "60f4e7a52dbdc080026b9e37",
             "45336182e6d8d690ab88acda",
+            "66f8667ace7b6995a656e1f7",
             "563e2e832e243e2b0b90e940",
             "0f95773f862ea050143c185f",
             "5ffe700f4b38594738b0db34",
@@ -73233,16 +73805,21 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 22,
-          "publisher_count": 17,
+          "count": 28,
+          "publisher_count": 20,
           "summary": "Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem…",
           "evidence_ids": [
-            "6e6b02c1f94ebaffce5b4ede",
-            "33f97e79b52f60ac54f3d971",
-            "569db4e372b323737aac762b"
+            "2c238f80575797f5624d2e4d",
+            "3f998c430e2aa4a86ab1fca3",
+            "9213ef1652f492ee16a5b08e"
           ],
           "article_ids": [
+            "2c238f80575797f5624d2e4d",
+            "3f998c430e2aa4a86ab1fca3",
+            "9213ef1652f492ee16a5b08e",
+            "cbaeacf199acb87b8db0a517",
             "6e6b02c1f94ebaffce5b4ede",
+            "e5acfbc2b399010073de9656",
             "33f97e79b52f60ac54f3d971",
             "569db4e372b323737aac762b",
             "6c05ef48e6cc56956b1ebee1",
@@ -73252,6 +73829,7 @@
             "e70233deebb11de0c715543c",
             "56cdf89f156bb3c4db676cb3",
             "648cd363d0a2588f94e53925",
+            "766ee644ba36ea5a0a0634c2",
             "ef33976272b9627d3ec3eaa6",
             "2504de5259608afed62ce534",
             "68ee30a743e9d5cad2d32897",
@@ -73273,20 +73851,26 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 26,
-          "publisher_count": 15,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
+          "count": 32,
+          "publisher_count": 19,
+          "summary": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
           "evidence_ids": [
-            "6c5bc1a56cc31fb105f10177",
-            "b870c966ef5d11dee641b622",
-            "f59fbe0a1b66363da8c3bc81"
+            "f72ae0093b1c0163c4ecf988",
+            "8f562dc4af7156443a04803f",
+            "dcaeb4aab553bb0ba5452abe"
           ],
           "article_ids": [
+            "f72ae0093b1c0163c4ecf988",
+            "2c9b6a27de3ab653fdef89d0",
+            "8f562dc4af7156443a04803f",
+            "dcaeb4aab553bb0ba5452abe",
+            "a81b719555760467b76f48a6",
+            "b870c966ef5d11dee641b622",
+            "c529078d98f06f024cd79c28",
             "6c5bc1a56cc31fb105f10177",
             "3a60f914be0f7df82e4479e6",
             "5beda8007d0f2246a5e37352",
             "709ea4f1e18f110c0363998f",
-            "b870c966ef5d11dee641b622",
             "f59fbe0a1b66363da8c3bc81",
             "f2599c1da3abb6c076fd97d7",
             "5d72757626be03ce365f22fc",
@@ -73325,22 +73909,26 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 12,
-          "publisher_count": 8,
+          "count": 16,
+          "publisher_count": 10,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "5dc7555a6eb60f0342d9336e",
-            "c182b426e2ccc90f1085a805",
-            "ccfb2293986b5d7e71ad8af4"
+            "80c985cfe3eef641f945694e",
+            "a8ff12f76c4442b5243b115d",
+            "5dc7555a6eb60f0342d9336e"
           ],
           "article_ids": [
+            "80c985cfe3eef641f945694e",
+            "a8ff12f76c4442b5243b115d",
             "5dc7555a6eb60f0342d9336e",
             "c182b426e2ccc90f1085a805",
             "ccfb2293986b5d7e71ad8af4",
+            "f98da814501c2e95a979ec0a",
             "9a14c0ef245bd2f386860b85",
             "960ed4d99782c817e9e26dee",
             "02990a9c891633a971c444c1",
             "3ad17a7f9f49952189c13897",
+            "27bad3e375269a6e81ba1ee4",
             "d03a3c68a833be310b262050",
             "446d6927d79d9aee12bbc652",
             "32f78ea0e6ca8d6bc38f9214",
@@ -73384,18 +73972,18 @@
           "category": "ai",
           "label": "生成AI：本文からの簡易まとめ",
           "required_ids": [
-            "094544bdc616e14e32cb4316",
-            "60f4e7a52dbdc080026b9e37",
-            "5ffe700f4b38594738b0db34"
+            "ea437e5b6dd50970aaa01a07",
+            "a0c31d98aee3d8f8f8fb02b0",
+            "2f1abae3bd91d8f27d751687"
           ],
-          "observation": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead. ／ We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the… ／ If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request.",
+          "observation": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t… ／ She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team… ／ As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as…",
           "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
           "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
           "review_method": "extractive",
           "evidence_ids": [
-            "094544bdc616e14e32cb4316",
-            "60f4e7a52dbdc080026b9e37",
-            "5ffe700f4b38594738b0db34"
+            "ea437e5b6dd50970aaa01a07",
+            "a0c31d98aee3d8f8f8fb02b0",
+            "2f1abae3bd91d8f27d751687"
           ]
         },
         {
@@ -73411,10 +73999,39 @@
           "evidence_ids": [
             "34f5f5559f860a076e1ddc9e"
           ]
+        },
+        {
+          "category": "parenting",
+          "label": "子育て・教育 × テック：本文からの簡易まとめ",
+          "required_ids": [
+            "a81b719555760467b76f48a6"
+          ],
+          "observation": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
+          "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
+          "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
+          "review_method": "extractive",
+          "evidence_ids": [
+            "a81b719555760467b76f48a6"
+          ]
         }
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
+        "2c238f80575797f5624d2e4d",
+        "f72ae0093b1c0163c4ecf988",
+        "2c9b6a27de3ab653fdef89d0",
+        "3f998c430e2aa4a86ab1fca3",
+        "8f562dc4af7156443a04803f",
+        "80c985cfe3eef641f945694e",
+        "404480eb50624866c6e6802e",
+        "dcaeb4aab553bb0ba5452abe",
+        "a81b719555760467b76f48a6",
+        "b870c966ef5d11dee641b622",
+        "a8ff12f76c4442b5243b115d",
+        "9213ef1652f492ee16a5b08e",
+        "78a63cb449062984e8888211",
+        "c529078d98f06f024cd79c28",
+        "cbaeacf199acb87b8db0a517",
         "6e6b02c1f94ebaffce5b4ede",
         "cf8d0984f675ce288c757d30",
         "5dc7555a6eb60f0342d9336e",
@@ -73424,8 +74041,12 @@
         "709ea4f1e18f110c0363998f",
         "c182b426e2ccc90f1085a805",
         "ccfb2293986b5d7e71ad8af4",
-        "b870c966ef5d11dee641b622",
+        "ea437e5b6dd50970aaa01a07",
+        "a0c31d98aee3d8f8f8fb02b0",
+        "2f1abae3bd91d8f27d751687",
+        "f98da814501c2e95a979ec0a",
         "0de1d5099f6bb599e9e73b7c",
+        "e5acfbc2b399010073de9656",
         "094544bdc616e14e32cb4316",
         "60f4e7a52dbdc080026b9e37",
         "33f97e79b52f60ac54f3d971",
@@ -73433,6 +74054,7 @@
         "f59fbe0a1b66363da8c3bc81",
         "569db4e372b323737aac762b",
         "6c05ef48e6cc56956b1ebee1",
+        "66f8667ace7b6995a656e1f7",
         "4ce53732b89261596926d219",
         "f2599c1da3abb6c076fd97d7",
         "5d72757626be03ce365f22fc",
@@ -73453,6 +74075,7 @@
         "960ed4d99782c817e9e26dee",
         "02990a9c891633a971c444c1",
         "3ad17a7f9f49952189c13897",
+        "27bad3e375269a6e81ba1ee4",
         "56cdf89f156bb3c4db676cb3",
         "7c225e9da37b250aa396e6c3",
         "648cd363d0a2588f94e53925",
@@ -73464,6 +74087,7 @@
         "36edb6b643b0c70868318d4b",
         "809707e8bb8ce3b31f566b6a",
         "2f5af0c0e48a19f78a61c71d",
+        "766ee644ba36ea5a0a0634c2",
         "1660a5ef459156d1371d0401",
         "ef33976272b9627d3ec3eaa6",
         "7014e91142af04b84c9cbaf7",
@@ -73515,12 +74139,12 @@
       "kind": "weekly",
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
-      "generated_at": "2026-12-16T18:28:15.614651+09:00",
+      "generated_at": "2026-12-17T10:44:32.926138+09:00",
       "is_complete": true,
-      "article_count": 216,
+      "article_count": 218,
       "category_counts": {
         "parenting": 74,
-        "ai": 79,
+        "ai": 81,
         "tech": 63
       },
       "overview": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. ／ Mozilla built an agentic GPT‑6 Cyber workflow that found 146 Firefox bugs in about three weeks, including 17 high-severity issues. 146 Bugs found in about… ／ San Francisco is OpenAI’s home, and we’ve long worked with local organizations to support the city’s population, strengthen small businesses and help more people benefit… NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 ／ Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
@@ -73528,10 +74152,10 @@
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-16T09:28:15.077129+00:00",
+        "attempted_at": "2026-12-17T01:44:32.199257+00:00",
         "model": null,
         "mode": "extractive",
-        "new_reviews": 3,
+        "new_reviews": 4,
         "updated_periods": [
           "overview",
           "weekly",
@@ -73571,7 +74195,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-16T09:28:15.077129+00:00"
+        "last_success_at": "2026-12-17T01:44:32.199257+00:00"
       },
       "genre_briefs": [
         {
@@ -73684,7 +74308,7 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 61,
+          "count": 62,
           "publisher_count": 21,
           "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. Mozilla built an agentic GPT‑6 Cyber workflow that found 146 Firefox bugs in about three weeks, including 17 high-severity issues. 146 Bugs found in about… San Francisco is OpenAI’s home, and we’ve long worked with local organizations to support the city’s population, strengthen small businesses and help more people benefit…",
           "evidence_ids": [
@@ -73744,10 +74368,11 @@
             "3749276fcb061e8c6d8bde8d",
             "4cf7fa5b2c7cd78e6a650508",
             "90a35ae61fb25288005eccc3",
+            "09aafcec1d16c6e05d14cbe8",
+            "120ad002906546931540f4a4",
             "10723b8de58006022c3fb926",
             "e2badd81593ee5922ae3eb35",
             "a204ab42917589a2ef56c60c",
-            "09aafcec1d16c6e05d14cbe8",
             "76bc731c47b4f9712717be28",
             "db85f13de45d16bb0603fe65",
             "2474911b4454bcad8f8638a1",
@@ -73816,6 +74441,7 @@
             "70ce8147911b43b07c89b6f0",
             "26450b304b266f1a96814a68",
             "8bbbdfaf37bf045d8bf8132f",
+            "36a21f64227fc15dc6051401",
             "d15a4da88213280117145d09",
             "1c8c01d87943ee42ff03bb05",
             "420159bcb57e57e9ca87ccf7",
@@ -73824,7 +74450,6 @@
             "69cf032de4660b2a34de8042",
             "578c14805191478e8d012f32",
             "fb9efef96f63e108fa360ac7",
-            "36a21f64227fc15dc6051401",
             "6730ebc5e9f3141eae2a1de9",
             "ae80f1822bfcf19c2b692831",
             "9e13bdbc82aa43e3dfeb953f",
@@ -73896,20 +74521,20 @@
             "4b87dae15d05bf798e0aec83",
             "eac5c0a1cbfa129c8acd886e",
             "d1cf57a21c088319d70a65df",
+            "468179ab72462f251d2030bf",
+            "02ead5c9f58f13ef80f88866",
             "83739374a37ff1ae48d151e2",
             "f545a00c3a15373db82598ed",
             "e858610aed36418b197e967f",
             "fdf75aa7f2bafba7cbb10eb1",
-            "468179ab72462f251d2030bf",
             "1acfffbf75be1fb187618c82",
             "aedc3035629dac82dabea3df",
             "a1757fc88c20c3f65e5aa745",
-            "02ead5c9f58f13ef80f88866",
             "5024f1ef7fc7f4cb028c4346",
             "b4c3d9c7234c6e0847704643",
+            "668b594fe3dd0d2e176c9e37",
             "71a84d96425d95ca032e6a9c",
             "fcd500e76caff279aa80f65a",
-            "668b594fe3dd0d2e176c9e37",
             "7e896866a4620b1835f2d8fa",
             "8b8b3f8770b9bfa9c0be4e17",
             "b9d6c35dc6d495e43be8d769",
@@ -74195,11 +74820,16 @@
         "4cf7fa5b2c7cd78e6a650508",
         "fceea227b932c4e63ad3af74",
         "90a35ae61fb25288005eccc3",
+        "468179ab72462f251d2030bf",
+        "27d606fefd1defdee865ec07",
+        "09aafcec1d16c6e05d14cbe8",
+        "02ead5c9f58f13ef80f88866",
+        "36a21f64227fc15dc6051401",
+        "120ad002906546931540f4a4",
         "83739374a37ff1ae48d151e2",
         "f545a00c3a15373db82598ed",
         "e858610aed36418b197e967f",
         "fdf75aa7f2bafba7cbb10eb1",
-        "468179ab72462f251d2030bf",
         "10723b8de58006022c3fb926",
         "d15a4da88213280117145d09",
         "1acfffbf75be1fb187618c82",
@@ -74209,17 +74839,14 @@
         "5d7efd10bf4257ed26b8239f",
         "a1757fc88c20c3f65e5aa745",
         "e2badd81593ee5922ae3eb35",
-        "27d606fefd1defdee865ec07",
         "a204ab42917589a2ef56c60c",
         "0bb2a977d50c6f4c3c6b28d9",
-        "09aafcec1d16c6e05d14cbe8",
         "5f4677fe3df4fe46d39f141d",
         "69cf032de4660b2a34de8042",
         "578c14805191478e8d012f32",
-        "02ead5c9f58f13ef80f88866",
         "2d61a15aecaf2692481803e2",
+        "7d6bdc0c42b227c27c476dd0",
         "fb9efef96f63e108fa360ac7",
-        "36a21f64227fc15dc6051401",
         "76bc731c47b4f9712717be28",
         "db85f13de45d16bb0603fe65",
         "6730ebc5e9f3141eae2a1de9",
@@ -74227,11 +74854,11 @@
         "5024f1ef7fc7f4cb028c4346",
         "b4c3d9c7234c6e0847704643",
         "2474911b4454bcad8f8638a1",
+        "668b594fe3dd0d2e176c9e37",
         "da525ffe4c0bb1e92073849d",
         "71a84d96425d95ca032e6a9c",
         "fcd500e76caff279aa80f65a",
         "9e13bdbc82aa43e3dfeb953f",
-        "668b594fe3dd0d2e176c9e37",
         "7e896866a4620b1835f2d8fa",
         "8b8b3f8770b9bfa9c0be4e17",
         "e75687fe26b69cad566938c7",
@@ -74259,23 +74886,23 @@
       "kind": "monthly",
       "period_start": "2026-12-01",
       "period_end": "2026-12-31",
-      "generated_at": "2026-12-16T18:28:15.614651+09:00",
+      "generated_at": "2026-12-17T10:44:32.926138+09:00",
       "is_complete": false,
-      "article_count": 549,
+      "article_count": 576,
       "category_counts": {
-        "tech": 154,
-        "ai": 239,
-        "parenting": 156
+        "tech": 161,
+        "parenting": 163,
+        "ai": 252
       },
-      "overview": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead. ／ We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the… ／ If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request. Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… ／ NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 ／ Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
+      "overview": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t… ／ She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team… ／ As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as… Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… ／ NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 ／ Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-16T09:28:15.077129+00:00",
+        "attempted_at": "2026-12-17T01:44:32.199257+00:00",
         "model": null,
         "mode": "extractive",
-        "new_reviews": 3,
+        "new_reviews": 4,
         "updated_periods": [
           "overview",
           "weekly",
@@ -74315,7 +74942,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-16T09:28:15.077129+00:00"
+        "last_success_at": "2026-12-17T01:44:32.199257+00:00"
       },
       "genre_briefs": [
         {
@@ -74323,52 +74950,54 @@
           "label": "生成AI",
           "stories": [
             {
-              "article_id": "094544bdc616e14e32cb4316",
+              "article_id": "ea437e5b6dd50970aaa01a07",
               "category": "ai",
-              "headline": "The judgement bubble",
-              "summary": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead.",
+              "headline": "How Deutsche Telekom turns conversation into connection",
+              "summary": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/the-judgement-bubble/",
+              "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
               "tags": [],
               "review_method": "extractive",
-              "generated_at": "2026-12-16T09:28:15.077129+00:00",
-              "published_at": "2026-12-15T18:00:00Z"
+              "generated_at": "2026-12-17T01:44:32.199257+00:00",
+              "published_at": "2026-12-16T00:00:00Z"
             },
             {
-              "article_id": "60f4e7a52dbdc080026b9e37",
+              "article_id": "a0c31d98aee3d8f8f8fb02b0",
               "category": "ai",
-              "headline": "Dynamic Weird Machine Programming",
-              "summary": "We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the…",
+              "headline": "How Brex is testing Daybreak to speed up security reviews",
+              "summary": "She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/dynamic-weird-machine-programming/",
+              "source_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
               "tags": [],
               "review_method": "extractive",
-              "generated_at": "2026-12-16T09:28:15.077129+00:00",
-              "published_at": "2026-12-15T18:00:00Z"
+              "generated_at": "2026-12-17T01:44:32.199257+00:00",
+              "published_at": "2026-12-16T00:00:00Z"
             },
             {
-              "article_id": "5ffe700f4b38594738b0db34",
+              "article_id": "2f1abae3bd91d8f27d751687",
               "category": "ai",
-              "headline": "How Meesho lets AI clear low-risk pull requests",
-              "summary": "If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request.",
+              "headline": "Advancing the Model Hardware Standard with Arm",
+              "summary": "As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/business/customer-stories/meesho-code-review-codex/",
-              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "source_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+              "source_label": "Anthropic 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "OpenAI",
+              "provider": "Anthropic",
               "origin_kind": "official",
-              "tags": [],
+              "tags": [
+                "models"
+              ],
               "review_method": "extractive",
-              "generated_at": "2026-12-16T09:28:15.077129+00:00",
-              "published_at": "2026-12-15T08:00:00Z"
+              "generated_at": "2026-12-17T01:44:32.199257+00:00",
+              "published_at": "2026-12-16T00:00:00Z"
             }
           ]
         },
@@ -74431,6 +75060,31 @@
               "published_at": "2026-12-08T16:12:03Z"
             }
           ]
+        },
+        {
+          "category": "parenting",
+          "label": "子育て・教育 × テック",
+          "stories": [
+            {
+              "article_id": "a81b719555760467b76f48a6",
+              "category": "parenting",
+              "headline": "Providing schools and parents controls for AI products",
+              "summary": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+              "source_label": "Google for Education 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "Google for Education",
+              "origin_kind": "official",
+              "tags": [
+                "parenting",
+                "education"
+              ],
+              "review_method": "extractive",
+              "generated_at": "2026-12-17T01:44:32.199257+00:00",
+              "published_at": "2026-12-16T16:16:00Z"
+            }
+          ]
         }
       ],
       "coverage_note": "原文を取得してAIで作成した要約・考察を含みます。人による内容確認は未実施です。事実は元記事で確認でき、考察は仮説であり需要の実測ではありません。 本文の自動抜粋を含みます。AI要約・翻訳ではなく、英語の原文は英語のままです。 自動作成の期間まとめは原文・要約の要点を並べたもので、横断的な考察は未作成です。 継続収集の実績がまだ不足しています。",
@@ -74442,19 +75096,25 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 188,
+          "count": 196,
           "publisher_count": 43,
-          "summary": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead. We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the… If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request.",
+          "summary": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t… She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team… As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as…",
           "evidence_ids": [
-            "0de1d5099f6bb599e9e73b7c",
-            "094544bdc616e14e32cb4316",
-            "45336182e6d8d690ab88acda"
+            "404480eb50624866c6e6802e",
+            "78a63cb449062984e8888211",
+            "ea437e5b6dd50970aaa01a07"
           ],
           "article_ids": [
+            "404480eb50624866c6e6802e",
+            "78a63cb449062984e8888211",
+            "ea437e5b6dd50970aaa01a07",
+            "a0c31d98aee3d8f8f8fb02b0",
+            "2f1abae3bd91d8f27d751687",
             "0de1d5099f6bb599e9e73b7c",
             "094544bdc616e14e32cb4316",
             "60f4e7a52dbdc080026b9e37",
             "45336182e6d8d690ab88acda",
+            "66f8667ace7b6995a656e1f7",
             "563e2e832e243e2b0b90e940",
             "0f95773f862ea050143c185f",
             "5ffe700f4b38594738b0db34",
@@ -74530,10 +75190,11 @@
             "3749276fcb061e8c6d8bde8d",
             "4cf7fa5b2c7cd78e6a650508",
             "90a35ae61fb25288005eccc3",
+            "09aafcec1d16c6e05d14cbe8",
+            "120ad002906546931540f4a4",
             "10723b8de58006022c3fb926",
             "e2badd81593ee5922ae3eb35",
             "a204ab42917589a2ef56c60c",
-            "09aafcec1d16c6e05d14cbe8",
             "76bc731c47b4f9712717be28",
             "db85f13de45d16bb0603fe65",
             "2474911b4454bcad8f8638a1",
@@ -74565,6 +75226,7 @@
             "31ffa38fd337f46d8c0fe9c3",
             "93c91cd16d2a779a3cfbe158",
             "2007ea1119bb14ac6de6fe96",
+            "da37f8c0ce0ff522e6741090",
             "80a821e9479ffa8987e228d6",
             "8cd305ef59f25538359dcb74",
             "9c4d3a3ca1c6593d15f73aeb",
@@ -74648,16 +75310,21 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 150,
-          "publisher_count": 75,
+          "count": 157,
+          "publisher_count": 77,
           "summary": "Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
           "evidence_ids": [
-            "6e6b02c1f94ebaffce5b4ede",
-            "33f97e79b52f60ac54f3d971",
-            "569db4e372b323737aac762b"
+            "2c238f80575797f5624d2e4d",
+            "3f998c430e2aa4a86ab1fca3",
+            "9213ef1652f492ee16a5b08e"
           ],
           "article_ids": [
+            "2c238f80575797f5624d2e4d",
+            "3f998c430e2aa4a86ab1fca3",
+            "9213ef1652f492ee16a5b08e",
+            "cbaeacf199acb87b8db0a517",
             "6e6b02c1f94ebaffce5b4ede",
+            "e5acfbc2b399010073de9656",
             "33f97e79b52f60ac54f3d971",
             "569db4e372b323737aac762b",
             "6c05ef48e6cc56956b1ebee1",
@@ -74667,6 +75334,7 @@
             "e70233deebb11de0c715543c",
             "56cdf89f156bb3c4db676cb3",
             "648cd363d0a2588f94e53925",
+            "766ee644ba36ea5a0a0634c2",
             "ef33976272b9627d3ec3eaa6",
             "2504de5259608afed62ce534",
             "68ee30a743e9d5cad2d32897",
@@ -74723,6 +75391,7 @@
             "70ce8147911b43b07c89b6f0",
             "26450b304b266f1a96814a68",
             "8bbbdfaf37bf045d8bf8132f",
+            "36a21f64227fc15dc6051401",
             "d15a4da88213280117145d09",
             "1c8c01d87943ee42ff03bb05",
             "420159bcb57e57e9ca87ccf7",
@@ -74731,7 +75400,6 @@
             "69cf032de4660b2a34de8042",
             "578c14805191478e8d012f32",
             "fb9efef96f63e108fa360ac7",
-            "36a21f64227fc15dc6051401",
             "6730ebc5e9f3141eae2a1de9",
             "ae80f1822bfcf19c2b692831",
             "9e13bdbc82aa43e3dfeb953f",
@@ -74747,6 +75415,7 @@
             "95552c57dc0240c851b2a493",
             "2d95ec647dc6433a994ec0f2",
             "e6739a7ca30dcd08a4da9bf9",
+            "21843162dc3782080e6f247a",
             "89afd5989b3cf8d2206048f6",
             "d4e7c8459461952de2b6b22c",
             "8919f287399c08651407ad62",
@@ -74775,9 +75444,9 @@
             "9cb78e6e597b269e96669807",
             "9519577a4c20b2c1ac0b4a63",
             "50b7cbd335b0d3190fcba13e",
+            "a5da67563b0eda575b01b09f",
             "e4a48921337e417c493435e4",
             "1fb8206786c2dec813431de3",
-            "a5da67563b0eda575b01b09f",
             "9b6aabeccc58c5a6980dcb78",
             "8672e1b50d253c741d4ce44b",
             "8d09ee79e73fa933f007b083",
@@ -74816,20 +75485,26 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 146,
-          "publisher_count": 64,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
+          "count": 153,
+          "publisher_count": 66,
+          "summary": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
           "evidence_ids": [
-            "6c5bc1a56cc31fb105f10177",
-            "b870c966ef5d11dee641b622",
-            "f59fbe0a1b66363da8c3bc81"
+            "f72ae0093b1c0163c4ecf988",
+            "8f562dc4af7156443a04803f",
+            "dcaeb4aab553bb0ba5452abe"
           ],
           "article_ids": [
+            "f72ae0093b1c0163c4ecf988",
+            "2c9b6a27de3ab653fdef89d0",
+            "8f562dc4af7156443a04803f",
+            "dcaeb4aab553bb0ba5452abe",
+            "a81b719555760467b76f48a6",
+            "b870c966ef5d11dee641b622",
+            "c529078d98f06f024cd79c28",
             "6c5bc1a56cc31fb105f10177",
             "3a60f914be0f7df82e4479e6",
             "5beda8007d0f2246a5e37352",
             "709ea4f1e18f110c0363998f",
-            "b870c966ef5d11dee641b622",
             "f59fbe0a1b66363da8c3bc81",
             "f2599c1da3abb6c076fd97d7",
             "5d72757626be03ce365f22fc",
@@ -74896,20 +75571,20 @@
             "4b87dae15d05bf798e0aec83",
             "eac5c0a1cbfa129c8acd886e",
             "d1cf57a21c088319d70a65df",
+            "468179ab72462f251d2030bf",
+            "02ead5c9f58f13ef80f88866",
             "83739374a37ff1ae48d151e2",
             "f545a00c3a15373db82598ed",
             "e858610aed36418b197e967f",
             "fdf75aa7f2bafba7cbb10eb1",
-            "468179ab72462f251d2030bf",
             "1acfffbf75be1fb187618c82",
             "aedc3035629dac82dabea3df",
             "a1757fc88c20c3f65e5aa745",
-            "02ead5c9f58f13ef80f88866",
             "5024f1ef7fc7f4cb028c4346",
             "b4c3d9c7234c6e0847704643",
+            "668b594fe3dd0d2e176c9e37",
             "71a84d96425d95ca032e6a9c",
             "fcd500e76caff279aa80f65a",
-            "668b594fe3dd0d2e176c9e37",
             "7e896866a4620b1835f2d8fa",
             "8b8b3f8770b9bfa9c0be4e17",
             "b9d6c35dc6d495e43be8d769",
@@ -74922,6 +75597,7 @@
             "57faed5b96cebecf162b6517",
             "b06bd40712a6e582d25b6f9a",
             "08553db58f7491692f3b2627",
+            "23da31813f54acf9ffe7cb50",
             "1157c285f3b438820381ab1e",
             "f857bee267f85bb5d40f4453",
             "a71ac74420e0b43918d19bed",
@@ -74988,22 +75664,26 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 44,
-          "publisher_count": 20,
+          "count": 48,
+          "publisher_count": 21,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "5dc7555a6eb60f0342d9336e",
-            "c182b426e2ccc90f1085a805",
-            "ccfb2293986b5d7e71ad8af4"
+            "80c985cfe3eef641f945694e",
+            "a8ff12f76c4442b5243b115d",
+            "5dc7555a6eb60f0342d9336e"
           ],
           "article_ids": [
+            "80c985cfe3eef641f945694e",
+            "a8ff12f76c4442b5243b115d",
             "5dc7555a6eb60f0342d9336e",
             "c182b426e2ccc90f1085a805",
             "ccfb2293986b5d7e71ad8af4",
+            "f98da814501c2e95a979ec0a",
             "9a14c0ef245bd2f386860b85",
             "960ed4d99782c817e9e26dee",
             "02990a9c891633a971c444c1",
             "3ad17a7f9f49952189c13897",
+            "27bad3e375269a6e81ba1ee4",
             "d03a3c68a833be310b262050",
             "446d6927d79d9aee12bbc652",
             "32f78ea0e6ca8d6bc38f9214",
@@ -75086,18 +75766,18 @@
           "category": "ai",
           "label": "生成AI：本文からの簡易まとめ",
           "required_ids": [
-            "094544bdc616e14e32cb4316",
-            "60f4e7a52dbdc080026b9e37",
-            "5ffe700f4b38594738b0db34"
+            "ea437e5b6dd50970aaa01a07",
+            "a0c31d98aee3d8f8f8fb02b0",
+            "2f1abae3bd91d8f27d751687"
           ],
-          "observation": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead. ／ We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the… ／ If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request.",
+          "observation": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t… ／ She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team… ／ As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as…",
           "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
           "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
           "review_method": "extractive",
           "evidence_ids": [
-            "094544bdc616e14e32cb4316",
-            "60f4e7a52dbdc080026b9e37",
-            "5ffe700f4b38594738b0db34"
+            "ea437e5b6dd50970aaa01a07",
+            "a0c31d98aee3d8f8f8fb02b0",
+            "2f1abae3bd91d8f27d751687"
           ]
         },
         {
@@ -75117,10 +75797,39 @@
             "badda310cca07906cc76c487",
             "d97d44aa5fd17f71326d6225"
           ]
+        },
+        {
+          "category": "parenting",
+          "label": "子育て・教育 × テック：本文からの簡易まとめ",
+          "required_ids": [
+            "a81b719555760467b76f48a6"
+          ],
+          "observation": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
+          "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
+          "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
+          "review_method": "extractive",
+          "evidence_ids": [
+            "a81b719555760467b76f48a6"
+          ]
         }
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
+        "2c238f80575797f5624d2e4d",
+        "f72ae0093b1c0163c4ecf988",
+        "2c9b6a27de3ab653fdef89d0",
+        "3f998c430e2aa4a86ab1fca3",
+        "8f562dc4af7156443a04803f",
+        "80c985cfe3eef641f945694e",
+        "404480eb50624866c6e6802e",
+        "dcaeb4aab553bb0ba5452abe",
+        "a81b719555760467b76f48a6",
+        "b870c966ef5d11dee641b622",
+        "a8ff12f76c4442b5243b115d",
+        "9213ef1652f492ee16a5b08e",
+        "78a63cb449062984e8888211",
+        "c529078d98f06f024cd79c28",
+        "cbaeacf199acb87b8db0a517",
         "6e6b02c1f94ebaffce5b4ede",
         "cf8d0984f675ce288c757d30",
         "5dc7555a6eb60f0342d9336e",
@@ -75130,8 +75839,12 @@
         "709ea4f1e18f110c0363998f",
         "c182b426e2ccc90f1085a805",
         "ccfb2293986b5d7e71ad8af4",
-        "b870c966ef5d11dee641b622",
+        "ea437e5b6dd50970aaa01a07",
+        "a0c31d98aee3d8f8f8fb02b0",
+        "2f1abae3bd91d8f27d751687",
+        "f98da814501c2e95a979ec0a",
         "0de1d5099f6bb599e9e73b7c",
+        "e5acfbc2b399010073de9656",
         "094544bdc616e14e32cb4316",
         "60f4e7a52dbdc080026b9e37",
         "33f97e79b52f60ac54f3d971",
@@ -75139,6 +75852,7 @@
         "f59fbe0a1b66363da8c3bc81",
         "569db4e372b323737aac762b",
         "6c05ef48e6cc56956b1ebee1",
+        "66f8667ace7b6995a656e1f7",
         "4ce53732b89261596926d219",
         "f2599c1da3abb6c076fd97d7",
         "5d72757626be03ce365f22fc",
@@ -75159,6 +75873,7 @@
         "960ed4d99782c817e9e26dee",
         "02990a9c891633a971c444c1",
         "3ad17a7f9f49952189c13897",
+        "27bad3e375269a6e81ba1ee4",
         "56cdf89f156bb3c4db676cb3",
         "7c225e9da37b250aa396e6c3",
         "648cd363d0a2588f94e53925",
@@ -75170,6 +75885,7 @@
         "36edb6b643b0c70868318d4b",
         "809707e8bb8ce3b31f566b6a",
         "2f5af0c0e48a19f78a61c71d",
+        "766ee644ba36ea5a0a0634c2",
         "1660a5ef459156d1371d0401",
         "ef33976272b9627d3ec3eaa6",
         "7014e91142af04b84c9cbaf7",
@@ -75373,11 +76089,16 @@
         "4cf7fa5b2c7cd78e6a650508",
         "fceea227b932c4e63ad3af74",
         "90a35ae61fb25288005eccc3",
+        "468179ab72462f251d2030bf",
+        "27d606fefd1defdee865ec07",
+        "09aafcec1d16c6e05d14cbe8",
+        "02ead5c9f58f13ef80f88866",
+        "36a21f64227fc15dc6051401",
+        "120ad002906546931540f4a4",
         "83739374a37ff1ae48d151e2",
         "f545a00c3a15373db82598ed",
         "e858610aed36418b197e967f",
         "fdf75aa7f2bafba7cbb10eb1",
-        "468179ab72462f251d2030bf",
         "10723b8de58006022c3fb926",
         "d15a4da88213280117145d09",
         "1acfffbf75be1fb187618c82",
@@ -75387,17 +76108,14 @@
         "5d7efd10bf4257ed26b8239f",
         "a1757fc88c20c3f65e5aa745",
         "e2badd81593ee5922ae3eb35",
-        "27d606fefd1defdee865ec07",
         "a204ab42917589a2ef56c60c",
         "0bb2a977d50c6f4c3c6b28d9",
-        "09aafcec1d16c6e05d14cbe8",
         "5f4677fe3df4fe46d39f141d",
         "69cf032de4660b2a34de8042",
         "578c14805191478e8d012f32",
-        "02ead5c9f58f13ef80f88866",
         "2d61a15aecaf2692481803e2",
+        "7d6bdc0c42b227c27c476dd0",
         "fb9efef96f63e108fa360ac7",
-        "36a21f64227fc15dc6051401",
         "76bc731c47b4f9712717be28",
         "db85f13de45d16bb0603fe65",
         "6730ebc5e9f3141eae2a1de9",
@@ -75405,11 +76123,11 @@
         "5024f1ef7fc7f4cb028c4346",
         "b4c3d9c7234c6e0847704643",
         "2474911b4454bcad8f8638a1",
+        "668b594fe3dd0d2e176c9e37",
         "da525ffe4c0bb1e92073849d",
         "71a84d96425d95ca032e6a9c",
         "fcd500e76caff279aa80f65a",
         "9e13bdbc82aa43e3dfeb953f",
-        "668b594fe3dd0d2e176c9e37",
         "7e896866a4620b1835f2d8fa",
         "8b8b3f8770b9bfa9c0be4e17",
         "e75687fe26b69cad566938c7",
@@ -75433,9 +76151,9 @@
         "89b5284468170cec21827e39",
         "a80bec4e79b685b6c92aaeb2",
         "48939fcb84d527875bdb2f9f",
+        "cf7541a5c935862aa36d6779",
         "08553db58f7491692f3b2627",
         "27f597ac31e72168cbe5aff4",
-        "cf7541a5c935862aa36d6779",
         "96810b6cf772c5f54d4de8cc",
         "b177930e025602a61ab4a979",
         "6f891f58f372ab22b509ebd5",
@@ -75447,6 +76165,7 @@
         "f6d3cc236e05d11d2de3d210",
         "303aa7018fe80b8468d18213",
         "162435c15e0238e42e05bb5c",
+        "23da31813f54acf9ffe7cb50",
         "001472a43a5143bf035660a5",
         "95552c57dc0240c851b2a493",
         "1d8ececd6f38452902446fde",
@@ -75457,6 +76176,7 @@
         "d2c9e269099102acec6d050d",
         "e6739a7ca30dcd08a4da9bf9",
         "61e9e6f7452078e8424396d8",
+        "21843162dc3782080e6f247a",
         "19eec6151b03eb812b15235c",
         "bfb8e2379f04da387077a687",
         "c9603247c3218cff46e017c4",
@@ -75483,6 +76203,7 @@
         "93c91cd16d2a779a3cfbe158",
         "5beb708b0ff662df677d2e59",
         "2007ea1119bb14ac6de6fe96",
+        "da37f8c0ce0ff522e6741090",
         "333f925151a87f0d63ac173a",
         "f5e76033b366c90cf33e50f2",
         "a71ac74420e0b43918d19bed",
@@ -75543,13 +76264,13 @@
         "145e5ae4aedc9cfeeb0326b4",
         "9762993ade9169f31c313d22",
         "50b7cbd335b0d3190fcba13e",
+        "a5da67563b0eda575b01b09f",
         "6af0e010357dcce9223bbc83",
         "e4a48921337e417c493435e4",
         "a78bee8ec3cdf6fc45de5512",
         "b4329e72e66ed5a73218ea16",
         "c52dcc0e8d8496319a2e65c2",
         "1fb8206786c2dec813431de3",
-        "a5da67563b0eda575b01b09f",
         "0b12d581901b8b29013bced7",
         "2650f47a03fbf74ef3b7b5cd",
         "2d0b44bf1d1ffb15c7795fdf",
@@ -80513,7 +81234,7 @@
       "kind": "monthly",
       "period_start": "2026-11-01",
       "period_end": "2026-11-30",
-      "generated_at": "2026-12-16T18:28:15.614651+09:00",
+      "generated_at": "2026-12-17T10:44:32.926138+09:00",
       "is_complete": true,
       "article_count": 1338,
       "category_counts": {
@@ -80526,10 +81247,10 @@
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-16T09:28:15.077129+00:00",
+        "attempted_at": "2026-12-17T01:44:32.199257+00:00",
         "model": null,
         "mode": "extractive",
-        "new_reviews": 3,
+        "new_reviews": 4,
         "updated_periods": [
           "overview",
           "weekly",
@@ -80569,7 +81290,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-16T09:28:15.077129+00:00"
+        "last_success_at": "2026-12-17T01:44:32.199257+00:00"
       },
       "genre_briefs": [
         {
@@ -92689,27 +93410,27 @@
   ],
   "reports": {
     "overview": {
-      "id": "2b1f5af330fcb3b9918deb07",
+      "id": "c8a9e9f4c8f29ca60b5259fd",
       "kind": "overview",
-      "period_start": "2026-12-10",
-      "period_end": "2026-12-16",
-      "generated_at": "2026-12-16T18:28:15.614651+09:00",
+      "period_start": "2026-12-11",
+      "period_end": "2026-12-17",
+      "generated_at": "2026-12-17T10:44:32.926138+09:00",
       "is_complete": false,
-      "article_count": 203,
+      "article_count": 183,
       "category_counts": {
-        "tech": 57,
-        "ai": 94,
-        "parenting": 52
+        "tech": 50,
+        "parenting": 49,
+        "ai": 84
       },
-      "overview": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead. ／ We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the… ／ If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request. Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… ／ NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。",
+      "overview": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t… ／ She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team… ／ As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as… Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… ／ NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-16T09:28:15.077129+00:00",
+        "attempted_at": "2026-12-17T01:44:32.199257+00:00",
         "model": null,
         "mode": "extractive",
-        "new_reviews": 3,
+        "new_reviews": 4,
         "updated_periods": [
           "overview",
           "weekly",
@@ -92749,7 +93470,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-16T09:28:15.077129+00:00"
+        "last_success_at": "2026-12-17T01:44:32.199257+00:00"
       },
       "genre_briefs": [
         {
@@ -92757,52 +93478,54 @@
           "label": "生成AI",
           "stories": [
             {
-              "article_id": "094544bdc616e14e32cb4316",
+              "article_id": "ea437e5b6dd50970aaa01a07",
               "category": "ai",
-              "headline": "The judgement bubble",
-              "summary": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead.",
+              "headline": "How Deutsche Telekom turns conversation into connection",
+              "summary": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/the-judgement-bubble/",
+              "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
               "tags": [],
               "review_method": "extractive",
-              "generated_at": "2026-12-16T09:28:15.077129+00:00",
-              "published_at": "2026-12-15T18:00:00Z"
+              "generated_at": "2026-12-17T01:44:32.199257+00:00",
+              "published_at": "2026-12-16T00:00:00Z"
             },
             {
-              "article_id": "60f4e7a52dbdc080026b9e37",
+              "article_id": "a0c31d98aee3d8f8f8fb02b0",
               "category": "ai",
-              "headline": "Dynamic Weird Machine Programming",
-              "summary": "We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the…",
+              "headline": "How Brex is testing Daybreak to speed up security reviews",
+              "summary": "She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/dynamic-weird-machine-programming/",
+              "source_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
               "tags": [],
               "review_method": "extractive",
-              "generated_at": "2026-12-16T09:28:15.077129+00:00",
-              "published_at": "2026-12-15T18:00:00Z"
+              "generated_at": "2026-12-17T01:44:32.199257+00:00",
+              "published_at": "2026-12-16T00:00:00Z"
             },
             {
-              "article_id": "5ffe700f4b38594738b0db34",
+              "article_id": "2f1abae3bd91d8f27d751687",
               "category": "ai",
-              "headline": "How Meesho lets AI clear low-risk pull requests",
-              "summary": "If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request.",
+              "headline": "Advancing the Model Hardware Standard with Arm",
+              "summary": "As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/business/customer-stories/meesho-code-review-codex/",
-              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "source_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+              "source_label": "Anthropic 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "OpenAI",
+              "provider": "Anthropic",
               "origin_kind": "official",
-              "tags": [],
+              "tags": [
+                "models"
+              ],
               "review_method": "extractive",
-              "generated_at": "2026-12-16T09:28:15.077129+00:00",
-              "published_at": "2026-12-15T08:00:00Z"
+              "generated_at": "2026-12-17T01:44:32.199257+00:00",
+              "published_at": "2026-12-16T00:00:00Z"
             }
           ]
         },
@@ -92849,6 +93572,31 @@
               "published_at": "2026-12-10T17:00:35Z"
             }
           ]
+        },
+        {
+          "category": "parenting",
+          "label": "子育て・教育 × テック",
+          "stories": [
+            {
+              "article_id": "a81b719555760467b76f48a6",
+              "category": "parenting",
+              "headline": "Providing schools and parents controls for AI products",
+              "summary": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+              "source_label": "Google for Education 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "Google for Education",
+              "origin_kind": "official",
+              "tags": [
+                "parenting",
+                "education"
+              ],
+              "review_method": "extractive",
+              "generated_at": "2026-12-17T01:44:32.199257+00:00",
+              "published_at": "2026-12-16T16:16:00Z"
+            }
+          ]
         }
       ],
       "coverage_note": "原文を取得してAIで作成した要約・考察を含みます。人による内容確認は未実施です。事実は元記事で確認でき、考察は仮説であり需要の実測ではありません。 本文の自動抜粋を含みます。AI要約・翻訳ではなく、英語の原文は英語のままです。 自動作成の期間まとめは原文・要約の要点を並べたもので、横断的な考察は未作成です。 継続収集の実績がまだ不足しています。",
@@ -92860,19 +93608,25 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 69,
-          "publisher_count": 22,
-          "summary": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead. We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the… If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request.",
+          "count": 62,
+          "publisher_count": 20,
+          "summary": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t… She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team… As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as…",
           "evidence_ids": [
-            "0de1d5099f6bb599e9e73b7c",
-            "094544bdc616e14e32cb4316",
-            "45336182e6d8d690ab88acda"
+            "404480eb50624866c6e6802e",
+            "78a63cb449062984e8888211",
+            "ea437e5b6dd50970aaa01a07"
           ],
           "article_ids": [
+            "404480eb50624866c6e6802e",
+            "78a63cb449062984e8888211",
+            "ea437e5b6dd50970aaa01a07",
+            "a0c31d98aee3d8f8f8fb02b0",
+            "2f1abae3bd91d8f27d751687",
             "0de1d5099f6bb599e9e73b7c",
             "094544bdc616e14e32cb4316",
             "60f4e7a52dbdc080026b9e37",
             "45336182e6d8d690ab88acda",
+            "66f8667ace7b6995a656e1f7",
             "563e2e832e243e2b0b90e940",
             "0f95773f862ea050143c185f",
             "5ffe700f4b38594738b0db34",
@@ -92924,20 +93678,7 @@
             "1110e97c9c3a53ecd8092a0f",
             "2492e4bb26e9792d171089a3",
             "6e04f7ca0db289814df38a36",
-            "26da8b26ddfad6fc0ceb9777",
-            "98bb8d6d406c34bb3eb2fad9",
-            "f93c6eae9ac08108f207b914",
-            "746ee1f414df21f4d32d3801",
-            "487b64d9eea368314b6cf0d6",
-            "0b29613eabc2f0f521f4b331",
-            "efd44710e37d713e16ccbf84",
-            "4782864113a14e5e5bf70a66",
-            "8a3a20f505f19ce75310172f",
-            "a910995ef754d62fd3fd0bd6",
-            "63cd1bf6ac74f1c79ae0c880",
-            "4ecdf75ce8c2c542e78b6281",
-            "e0b5e11d8728239af286cce3",
-            "7490e17ca2f554524547846c"
+            "26da8b26ddfad6fc0ceb9777"
           ]
         },
         {
@@ -92947,16 +93688,21 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 54,
-          "publisher_count": 34,
+          "count": 49,
+          "publisher_count": 31,
           "summary": "Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。",
           "evidence_ids": [
-            "6e6b02c1f94ebaffce5b4ede",
-            "33f97e79b52f60ac54f3d971",
-            "569db4e372b323737aac762b"
+            "2c238f80575797f5624d2e4d",
+            "3f998c430e2aa4a86ab1fca3",
+            "9213ef1652f492ee16a5b08e"
           ],
           "article_ids": [
+            "2c238f80575797f5624d2e4d",
+            "3f998c430e2aa4a86ab1fca3",
+            "9213ef1652f492ee16a5b08e",
+            "cbaeacf199acb87b8db0a517",
             "6e6b02c1f94ebaffce5b4ede",
+            "e5acfbc2b399010073de9656",
             "33f97e79b52f60ac54f3d971",
             "569db4e372b323737aac762b",
             "6c05ef48e6cc56956b1ebee1",
@@ -92966,6 +93712,7 @@
             "e70233deebb11de0c715543c",
             "56cdf89f156bb3c4db676cb3",
             "648cd363d0a2588f94e53925",
+            "766ee644ba36ea5a0a0634c2",
             "ef33976272b9627d3ec3eaa6",
             "2504de5259608afed62ce534",
             "68ee30a743e9d5cad2d32897",
@@ -92998,18 +93745,7 @@
             "ffea2cd2e03c17abaf5847ee",
             "849afe22a6bc6b872613a876",
             "e00057a585c8533761b3ea8b",
-            "badda310cca07906cc76c487",
-            "83d62358778b47e745539d26",
-            "00d1e2be1c11cd36ccd0ce0c",
-            "f5c4cbffe82e7b303632004b",
-            "68a62eab4c7222c027945c5f",
-            "b46786e692d1955a6702fc1b",
-            "57140435537c3b4b6db251aa",
-            "dc1888116f4c0b77a65f0f5a",
-            "bc6936cc0f2ace5e22176661",
-            "86f124783dd9f5a547af1887",
-            "bb20ac3878642b6e1dc32657",
-            "7693f5858128e3a5977a5700"
+            "badda310cca07906cc76c487"
           ]
         },
         {
@@ -93019,20 +93755,26 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 49,
+          "count": 46,
           "publisher_count": 28,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
+          "summary": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
           "evidence_ids": [
-            "6c5bc1a56cc31fb105f10177",
-            "b870c966ef5d11dee641b622",
-            "f59fbe0a1b66363da8c3bc81"
+            "f72ae0093b1c0163c4ecf988",
+            "8f562dc4af7156443a04803f",
+            "dcaeb4aab553bb0ba5452abe"
           ],
           "article_ids": [
+            "f72ae0093b1c0163c4ecf988",
+            "2c9b6a27de3ab653fdef89d0",
+            "8f562dc4af7156443a04803f",
+            "dcaeb4aab553bb0ba5452abe",
+            "a81b719555760467b76f48a6",
+            "b870c966ef5d11dee641b622",
+            "c529078d98f06f024cd79c28",
             "6c5bc1a56cc31fb105f10177",
             "3a60f914be0f7df82e4479e6",
             "5beda8007d0f2246a5e37352",
             "709ea4f1e18f110c0363998f",
-            "b870c966ef5d11dee641b622",
             "f59fbe0a1b66363da8c3bc81",
             "f2599c1da3abb6c076fd97d7",
             "5d72757626be03ce365f22fc",
@@ -93067,16 +93809,7 @@
             "036b1baeb6761d7297f6ef6a",
             "2b2a1f03c4694c89174b9fc0",
             "5ce4594306277e0ad5ae877a",
-            "ea9ee12180b47605bc7a1b7b",
-            "d1fcd4a9de5f69a9231dc806",
-            "0d537897072773046b80c7c3",
-            "8070a0316a89afd666b6f801",
-            "7d4c7779ab1937a3a25af470",
-            "1330fe4a4c571d2c04aee34f",
-            "41f6adba08439dcb5fa5836c",
-            "2662f673973f9482c275fbd9",
-            "2de36282576789476415386c",
-            "3da929b46cac0b69e8ac72a1"
+            "ea9ee12180b47605bc7a1b7b"
           ]
         },
         {
@@ -93094,22 +93827,26 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 24,
-          "publisher_count": 13,
+          "count": 21,
+          "publisher_count": 11,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "5dc7555a6eb60f0342d9336e",
-            "c182b426e2ccc90f1085a805",
-            "ccfb2293986b5d7e71ad8af4"
+            "80c985cfe3eef641f945694e",
+            "a8ff12f76c4442b5243b115d",
+            "5dc7555a6eb60f0342d9336e"
           ],
           "article_ids": [
+            "80c985cfe3eef641f945694e",
+            "a8ff12f76c4442b5243b115d",
             "5dc7555a6eb60f0342d9336e",
             "c182b426e2ccc90f1085a805",
             "ccfb2293986b5d7e71ad8af4",
+            "f98da814501c2e95a979ec0a",
             "9a14c0ef245bd2f386860b85",
             "960ed4d99782c817e9e26dee",
             "02990a9c891633a971c444c1",
             "3ad17a7f9f49952189c13897",
+            "27bad3e375269a6e81ba1ee4",
             "d03a3c68a833be310b262050",
             "446d6927d79d9aee12bbc652",
             "32f78ea0e6ca8d6bc38f9214",
@@ -93119,14 +93856,7 @@
             "d1e3c1c59bdf4a7fb354089a",
             "3b1a160c27516a05d3549301",
             "2c278067dc5b655c0dafbc66",
-            "b93b4ae581f28e82861100b1",
-            "cbed779fd985670f3fc96370",
-            "62b75cc7e01098d4835de511",
-            "dae39f2cfb6529357f4ee334",
-            "41d3f298030deba62a8c5afc",
-            "09bbde59b564641a0afcf02e",
-            "f7b34c2c4f67f9bf793bbfe5",
-            "3cff4046212951d7357a7621"
+            "b93b4ae581f28e82861100b1"
           ]
         },
         {
@@ -93165,18 +93895,18 @@
           "category": "ai",
           "label": "生成AI：本文からの簡易まとめ",
           "required_ids": [
-            "094544bdc616e14e32cb4316",
-            "60f4e7a52dbdc080026b9e37",
-            "5ffe700f4b38594738b0db34"
+            "ea437e5b6dd50970aaa01a07",
+            "a0c31d98aee3d8f8f8fb02b0",
+            "2f1abae3bd91d8f27d751687"
           ],
-          "observation": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead. ／ We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the… ／ If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request.",
+          "observation": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t… ／ She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team… ／ As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as…",
           "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
           "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
           "review_method": "extractive",
           "evidence_ids": [
-            "094544bdc616e14e32cb4316",
-            "60f4e7a52dbdc080026b9e37",
-            "5ffe700f4b38594738b0db34"
+            "ea437e5b6dd50970aaa01a07",
+            "a0c31d98aee3d8f8f8fb02b0",
+            "2f1abae3bd91d8f27d751687"
           ]
         },
         {
@@ -93194,10 +93924,39 @@
             "34f5f5559f860a076e1ddc9e",
             "badda310cca07906cc76c487"
           ]
+        },
+        {
+          "category": "parenting",
+          "label": "子育て・教育 × テック：本文からの簡易まとめ",
+          "required_ids": [
+            "a81b719555760467b76f48a6"
+          ],
+          "observation": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
+          "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
+          "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
+          "review_method": "extractive",
+          "evidence_ids": [
+            "a81b719555760467b76f48a6"
+          ]
         }
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
+        "2c238f80575797f5624d2e4d",
+        "f72ae0093b1c0163c4ecf988",
+        "2c9b6a27de3ab653fdef89d0",
+        "3f998c430e2aa4a86ab1fca3",
+        "8f562dc4af7156443a04803f",
+        "80c985cfe3eef641f945694e",
+        "404480eb50624866c6e6802e",
+        "dcaeb4aab553bb0ba5452abe",
+        "a81b719555760467b76f48a6",
+        "b870c966ef5d11dee641b622",
+        "a8ff12f76c4442b5243b115d",
+        "9213ef1652f492ee16a5b08e",
+        "78a63cb449062984e8888211",
+        "c529078d98f06f024cd79c28",
+        "cbaeacf199acb87b8db0a517",
         "6e6b02c1f94ebaffce5b4ede",
         "cf8d0984f675ce288c757d30",
         "5dc7555a6eb60f0342d9336e",
@@ -93207,8 +93966,12 @@
         "709ea4f1e18f110c0363998f",
         "c182b426e2ccc90f1085a805",
         "ccfb2293986b5d7e71ad8af4",
-        "b870c966ef5d11dee641b622",
+        "ea437e5b6dd50970aaa01a07",
+        "a0c31d98aee3d8f8f8fb02b0",
+        "2f1abae3bd91d8f27d751687",
+        "f98da814501c2e95a979ec0a",
         "0de1d5099f6bb599e9e73b7c",
+        "e5acfbc2b399010073de9656",
         "094544bdc616e14e32cb4316",
         "60f4e7a52dbdc080026b9e37",
         "33f97e79b52f60ac54f3d971",
@@ -93216,6 +93979,7 @@
         "f59fbe0a1b66363da8c3bc81",
         "569db4e372b323737aac762b",
         "6c05ef48e6cc56956b1ebee1",
+        "66f8667ace7b6995a656e1f7",
         "4ce53732b89261596926d219",
         "f2599c1da3abb6c076fd97d7",
         "5d72757626be03ce365f22fc",
@@ -93236,6 +94000,7 @@
         "960ed4d99782c817e9e26dee",
         "02990a9c891633a971c444c1",
         "3ad17a7f9f49952189c13897",
+        "27bad3e375269a6e81ba1ee4",
         "56cdf89f156bb3c4db676cb3",
         "7c225e9da37b250aa396e6c3",
         "648cd363d0a2588f94e53925",
@@ -93247,6 +94012,7 @@
         "36edb6b643b0c70868318d4b",
         "809707e8bb8ce3b31f566b6a",
         "2f5af0c0e48a19f78a61c71d",
+        "766ee644ba36ea5a0a0634c2",
         "1660a5ef459156d1371d0401",
         "ef33976272b9627d3ec3eaa6",
         "7014e91142af04b84c9cbaf7",
@@ -93358,49 +94124,7 @@
         "6e04f7ca0db289814df38a36",
         "badda310cca07906cc76c487",
         "ea9ee12180b47605bc7a1b7b",
-        "26da8b26ddfad6fc0ceb9777",
-        "98bb8d6d406c34bb3eb2fad9",
-        "d1fcd4a9de5f69a9231dc806",
-        "83d62358778b47e745539d26",
-        "f93c6eae9ac08108f207b914",
-        "746ee1f414df21f4d32d3801",
-        "487b64d9eea368314b6cf0d6",
-        "066751dfee38542d8191cb79",
-        "0b29613eabc2f0f521f4b331",
-        "0d537897072773046b80c7c3",
-        "8070a0316a89afd666b6f801",
-        "efd44710e37d713e16ccbf84",
-        "00d1e2be1c11cd36ccd0ce0c",
-        "f5c4cbffe82e7b303632004b",
-        "68a62eab4c7222c027945c5f",
-        "4782864113a14e5e5bf70a66",
-        "8a3a20f505f19ce75310172f",
-        "b46786e692d1955a6702fc1b",
-        "7d4c7779ab1937a3a25af470",
-        "cbed779fd985670f3fc96370",
-        "1bfe7228f61f40fc9545a865",
-        "1330fe4a4c571d2c04aee34f",
-        "41f6adba08439dcb5fa5836c",
-        "57140435537c3b4b6db251aa",
-        "dc1888116f4c0b77a65f0f5a",
-        "bc6936cc0f2ace5e22176661",
-        "86f124783dd9f5a547af1887",
-        "62b75cc7e01098d4835de511",
-        "dae39f2cfb6529357f4ee334",
-        "41d3f298030deba62a8c5afc",
-        "a910995ef754d62fd3fd0bd6",
-        "09bbde59b564641a0afcf02e",
-        "63cd1bf6ac74f1c79ae0c880",
-        "f7b34c2c4f67f9bf793bbfe5",
-        "2662f673973f9482c275fbd9",
-        "2de36282576789476415386c",
-        "3cff4046212951d7357a7621",
-        "3da929b46cac0b69e8ac72a1",
-        "4ecdf75ce8c2c542e78b6281",
-        "e0b5e11d8728239af286cce3",
-        "bb20ac3878642b6e1dc32657",
-        "7693f5858128e3a5977a5700",
-        "7490e17ca2f554524547846c"
+        "26da8b26ddfad6fc0ceb9777"
       ]
     },
     "weekly": {
@@ -93408,23 +94132,23 @@
       "kind": "weekly",
       "period_start": "2026-12-14",
       "period_end": "2026-12-20",
-      "generated_at": "2026-12-16T18:28:15.614651+09:00",
+      "generated_at": "2026-12-17T10:44:32.926138+09:00",
       "is_complete": false,
-      "article_count": 93,
+      "article_count": 115,
       "category_counts": {
-        "tech": 23,
-        "ai": 41,
-        "parenting": 29
+        "tech": 29,
+        "parenting": 35,
+        "ai": 51
       },
-      "overview": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead. ／ We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the… ／ If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request. Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem…",
+      "overview": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t… ／ She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team… ／ As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as… Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-16T09:28:15.077129+00:00",
+        "attempted_at": "2026-12-17T01:44:32.199257+00:00",
         "model": null,
         "mode": "extractive",
-        "new_reviews": 3,
+        "new_reviews": 4,
         "updated_periods": [
           "overview",
           "weekly",
@@ -93464,7 +94188,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-16T09:28:15.077129+00:00"
+        "last_success_at": "2026-12-17T01:44:32.199257+00:00"
       },
       "genre_briefs": [
         {
@@ -93472,52 +94196,54 @@
           "label": "生成AI",
           "stories": [
             {
-              "article_id": "094544bdc616e14e32cb4316",
+              "article_id": "ea437e5b6dd50970aaa01a07",
               "category": "ai",
-              "headline": "The judgement bubble",
-              "summary": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead.",
+              "headline": "How Deutsche Telekom turns conversation into connection",
+              "summary": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/the-judgement-bubble/",
+              "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
               "tags": [],
               "review_method": "extractive",
-              "generated_at": "2026-12-16T09:28:15.077129+00:00",
-              "published_at": "2026-12-15T18:00:00Z"
+              "generated_at": "2026-12-17T01:44:32.199257+00:00",
+              "published_at": "2026-12-16T00:00:00Z"
             },
             {
-              "article_id": "60f4e7a52dbdc080026b9e37",
+              "article_id": "a0c31d98aee3d8f8f8fb02b0",
               "category": "ai",
-              "headline": "Dynamic Weird Machine Programming",
-              "summary": "We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the…",
+              "headline": "How Brex is testing Daybreak to speed up security reviews",
+              "summary": "She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/dynamic-weird-machine-programming/",
+              "source_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
               "tags": [],
               "review_method": "extractive",
-              "generated_at": "2026-12-16T09:28:15.077129+00:00",
-              "published_at": "2026-12-15T18:00:00Z"
+              "generated_at": "2026-12-17T01:44:32.199257+00:00",
+              "published_at": "2026-12-16T00:00:00Z"
             },
             {
-              "article_id": "5ffe700f4b38594738b0db34",
+              "article_id": "2f1abae3bd91d8f27d751687",
               "category": "ai",
-              "headline": "How Meesho lets AI clear low-risk pull requests",
-              "summary": "If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request.",
+              "headline": "Advancing the Model Hardware Standard with Arm",
+              "summary": "As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/business/customer-stories/meesho-code-review-codex/",
-              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "source_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+              "source_label": "Anthropic 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "OpenAI",
+              "provider": "Anthropic",
               "origin_kind": "official",
-              "tags": [],
+              "tags": [
+                "models"
+              ],
               "review_method": "extractive",
-              "generated_at": "2026-12-16T09:28:15.077129+00:00",
-              "published_at": "2026-12-15T08:00:00Z"
+              "generated_at": "2026-12-17T01:44:32.199257+00:00",
+              "published_at": "2026-12-16T00:00:00Z"
             }
           ]
         },
@@ -93544,6 +94270,31 @@
               "published_at": "2026-12-14T17:00:57Z"
             }
           ]
+        },
+        {
+          "category": "parenting",
+          "label": "子育て・教育 × テック",
+          "stories": [
+            {
+              "article_id": "a81b719555760467b76f48a6",
+              "category": "parenting",
+              "headline": "Providing schools and parents controls for AI products",
+              "summary": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+              "source_label": "Google for Education 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "Google for Education",
+              "origin_kind": "official",
+              "tags": [
+                "parenting",
+                "education"
+              ],
+              "review_method": "extractive",
+              "generated_at": "2026-12-17T01:44:32.199257+00:00",
+              "published_at": "2026-12-16T16:16:00Z"
+            }
+          ]
         }
       ],
       "coverage_note": "ピックアップは発表元・技術解説で内容を確認した記事です。考察は編集上の解釈で、需要の実測ではありません。未確認の記事は保管庫に残します。 本文の自動抜粋を含みます。AI要約・翻訳ではなく、英語の原文は英語のままです。 自動作成の期間まとめは原文・要約の要点を並べたもので、横断的な考察は未作成です。 継続収集の実績がまだ不足しています。",
@@ -93555,19 +94306,25 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 28,
+          "count": 34,
           "publisher_count": 13,
-          "summary": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead. We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the… If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request.",
+          "summary": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t… She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team… As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as…",
           "evidence_ids": [
-            "0de1d5099f6bb599e9e73b7c",
-            "094544bdc616e14e32cb4316",
-            "45336182e6d8d690ab88acda"
+            "404480eb50624866c6e6802e",
+            "78a63cb449062984e8888211",
+            "ea437e5b6dd50970aaa01a07"
           ],
           "article_ids": [
+            "404480eb50624866c6e6802e",
+            "78a63cb449062984e8888211",
+            "ea437e5b6dd50970aaa01a07",
+            "a0c31d98aee3d8f8f8fb02b0",
+            "2f1abae3bd91d8f27d751687",
             "0de1d5099f6bb599e9e73b7c",
             "094544bdc616e14e32cb4316",
             "60f4e7a52dbdc080026b9e37",
             "45336182e6d8d690ab88acda",
+            "66f8667ace7b6995a656e1f7",
             "563e2e832e243e2b0b90e940",
             "0f95773f862ea050143c185f",
             "5ffe700f4b38594738b0db34",
@@ -93601,16 +94358,21 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 22,
-          "publisher_count": 17,
+          "count": 28,
+          "publisher_count": 20,
           "summary": "Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem…",
           "evidence_ids": [
-            "6e6b02c1f94ebaffce5b4ede",
-            "33f97e79b52f60ac54f3d971",
-            "569db4e372b323737aac762b"
+            "2c238f80575797f5624d2e4d",
+            "3f998c430e2aa4a86ab1fca3",
+            "9213ef1652f492ee16a5b08e"
           ],
           "article_ids": [
+            "2c238f80575797f5624d2e4d",
+            "3f998c430e2aa4a86ab1fca3",
+            "9213ef1652f492ee16a5b08e",
+            "cbaeacf199acb87b8db0a517",
             "6e6b02c1f94ebaffce5b4ede",
+            "e5acfbc2b399010073de9656",
             "33f97e79b52f60ac54f3d971",
             "569db4e372b323737aac762b",
             "6c05ef48e6cc56956b1ebee1",
@@ -93620,6 +94382,7 @@
             "e70233deebb11de0c715543c",
             "56cdf89f156bb3c4db676cb3",
             "648cd363d0a2588f94e53925",
+            "766ee644ba36ea5a0a0634c2",
             "ef33976272b9627d3ec3eaa6",
             "2504de5259608afed62ce534",
             "68ee30a743e9d5cad2d32897",
@@ -93641,20 +94404,26 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 26,
-          "publisher_count": 15,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
+          "count": 32,
+          "publisher_count": 19,
+          "summary": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
           "evidence_ids": [
-            "6c5bc1a56cc31fb105f10177",
-            "b870c966ef5d11dee641b622",
-            "f59fbe0a1b66363da8c3bc81"
+            "f72ae0093b1c0163c4ecf988",
+            "8f562dc4af7156443a04803f",
+            "dcaeb4aab553bb0ba5452abe"
           ],
           "article_ids": [
+            "f72ae0093b1c0163c4ecf988",
+            "2c9b6a27de3ab653fdef89d0",
+            "8f562dc4af7156443a04803f",
+            "dcaeb4aab553bb0ba5452abe",
+            "a81b719555760467b76f48a6",
+            "b870c966ef5d11dee641b622",
+            "c529078d98f06f024cd79c28",
             "6c5bc1a56cc31fb105f10177",
             "3a60f914be0f7df82e4479e6",
             "5beda8007d0f2246a5e37352",
             "709ea4f1e18f110c0363998f",
-            "b870c966ef5d11dee641b622",
             "f59fbe0a1b66363da8c3bc81",
             "f2599c1da3abb6c076fd97d7",
             "5d72757626be03ce365f22fc",
@@ -93693,22 +94462,26 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 12,
-          "publisher_count": 8,
+          "count": 16,
+          "publisher_count": 10,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "5dc7555a6eb60f0342d9336e",
-            "c182b426e2ccc90f1085a805",
-            "ccfb2293986b5d7e71ad8af4"
+            "80c985cfe3eef641f945694e",
+            "a8ff12f76c4442b5243b115d",
+            "5dc7555a6eb60f0342d9336e"
           ],
           "article_ids": [
+            "80c985cfe3eef641f945694e",
+            "a8ff12f76c4442b5243b115d",
             "5dc7555a6eb60f0342d9336e",
             "c182b426e2ccc90f1085a805",
             "ccfb2293986b5d7e71ad8af4",
+            "f98da814501c2e95a979ec0a",
             "9a14c0ef245bd2f386860b85",
             "960ed4d99782c817e9e26dee",
             "02990a9c891633a971c444c1",
             "3ad17a7f9f49952189c13897",
+            "27bad3e375269a6e81ba1ee4",
             "d03a3c68a833be310b262050",
             "446d6927d79d9aee12bbc652",
             "32f78ea0e6ca8d6bc38f9214",
@@ -93752,18 +94525,18 @@
           "category": "ai",
           "label": "生成AI：本文からの簡易まとめ",
           "required_ids": [
-            "094544bdc616e14e32cb4316",
-            "60f4e7a52dbdc080026b9e37",
-            "5ffe700f4b38594738b0db34"
+            "ea437e5b6dd50970aaa01a07",
+            "a0c31d98aee3d8f8f8fb02b0",
+            "2f1abae3bd91d8f27d751687"
           ],
-          "observation": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead. ／ We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the… ／ If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request.",
+          "observation": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t… ／ She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team… ／ As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as…",
           "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
           "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
           "review_method": "extractive",
           "evidence_ids": [
-            "094544bdc616e14e32cb4316",
-            "60f4e7a52dbdc080026b9e37",
-            "5ffe700f4b38594738b0db34"
+            "ea437e5b6dd50970aaa01a07",
+            "a0c31d98aee3d8f8f8fb02b0",
+            "2f1abae3bd91d8f27d751687"
           ]
         },
         {
@@ -93779,10 +94552,39 @@
           "evidence_ids": [
             "34f5f5559f860a076e1ddc9e"
           ]
+        },
+        {
+          "category": "parenting",
+          "label": "子育て・教育 × テック：本文からの簡易まとめ",
+          "required_ids": [
+            "a81b719555760467b76f48a6"
+          ],
+          "observation": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
+          "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
+          "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
+          "review_method": "extractive",
+          "evidence_ids": [
+            "a81b719555760467b76f48a6"
+          ]
         }
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
+        "2c238f80575797f5624d2e4d",
+        "f72ae0093b1c0163c4ecf988",
+        "2c9b6a27de3ab653fdef89d0",
+        "3f998c430e2aa4a86ab1fca3",
+        "8f562dc4af7156443a04803f",
+        "80c985cfe3eef641f945694e",
+        "404480eb50624866c6e6802e",
+        "dcaeb4aab553bb0ba5452abe",
+        "a81b719555760467b76f48a6",
+        "b870c966ef5d11dee641b622",
+        "a8ff12f76c4442b5243b115d",
+        "9213ef1652f492ee16a5b08e",
+        "78a63cb449062984e8888211",
+        "c529078d98f06f024cd79c28",
+        "cbaeacf199acb87b8db0a517",
         "6e6b02c1f94ebaffce5b4ede",
         "cf8d0984f675ce288c757d30",
         "5dc7555a6eb60f0342d9336e",
@@ -93792,8 +94594,12 @@
         "709ea4f1e18f110c0363998f",
         "c182b426e2ccc90f1085a805",
         "ccfb2293986b5d7e71ad8af4",
-        "b870c966ef5d11dee641b622",
+        "ea437e5b6dd50970aaa01a07",
+        "a0c31d98aee3d8f8f8fb02b0",
+        "2f1abae3bd91d8f27d751687",
+        "f98da814501c2e95a979ec0a",
         "0de1d5099f6bb599e9e73b7c",
+        "e5acfbc2b399010073de9656",
         "094544bdc616e14e32cb4316",
         "60f4e7a52dbdc080026b9e37",
         "33f97e79b52f60ac54f3d971",
@@ -93801,6 +94607,7 @@
         "f59fbe0a1b66363da8c3bc81",
         "569db4e372b323737aac762b",
         "6c05ef48e6cc56956b1ebee1",
+        "66f8667ace7b6995a656e1f7",
         "4ce53732b89261596926d219",
         "f2599c1da3abb6c076fd97d7",
         "5d72757626be03ce365f22fc",
@@ -93821,6 +94628,7 @@
         "960ed4d99782c817e9e26dee",
         "02990a9c891633a971c444c1",
         "3ad17a7f9f49952189c13897",
+        "27bad3e375269a6e81ba1ee4",
         "56cdf89f156bb3c4db676cb3",
         "7c225e9da37b250aa396e6c3",
         "648cd363d0a2588f94e53925",
@@ -93832,6 +94640,7 @@
         "36edb6b643b0c70868318d4b",
         "809707e8bb8ce3b31f566b6a",
         "2f5af0c0e48a19f78a61c71d",
+        "766ee644ba36ea5a0a0634c2",
         "1660a5ef459156d1371d0401",
         "ef33976272b9627d3ec3eaa6",
         "7014e91142af04b84c9cbaf7",
@@ -93883,23 +94692,23 @@
       "kind": "monthly",
       "period_start": "2026-12-01",
       "period_end": "2026-12-31",
-      "generated_at": "2026-12-16T18:28:15.614651+09:00",
+      "generated_at": "2026-12-17T10:44:32.926138+09:00",
       "is_complete": false,
-      "article_count": 549,
+      "article_count": 576,
       "category_counts": {
-        "tech": 154,
-        "ai": 239,
-        "parenting": 156
+        "tech": 161,
+        "parenting": 163,
+        "ai": 252
       },
-      "overview": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead. ／ We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the… ／ If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request. Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… ／ NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 ／ Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
+      "overview": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t… ／ She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team… ／ As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as… Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… ／ NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 ／ Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-16T09:28:15.077129+00:00",
+        "attempted_at": "2026-12-17T01:44:32.199257+00:00",
         "model": null,
         "mode": "extractive",
-        "new_reviews": 3,
+        "new_reviews": 4,
         "updated_periods": [
           "overview",
           "weekly",
@@ -93939,7 +94748,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-16T09:28:15.077129+00:00"
+        "last_success_at": "2026-12-17T01:44:32.199257+00:00"
       },
       "genre_briefs": [
         {
@@ -93947,52 +94756,54 @@
           "label": "生成AI",
           "stories": [
             {
-              "article_id": "094544bdc616e14e32cb4316",
+              "article_id": "ea437e5b6dd50970aaa01a07",
               "category": "ai",
-              "headline": "The judgement bubble",
-              "summary": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead.",
+              "headline": "How Deutsche Telekom turns conversation into connection",
+              "summary": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/the-judgement-bubble/",
+              "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
               "tags": [],
               "review_method": "extractive",
-              "generated_at": "2026-12-16T09:28:15.077129+00:00",
-              "published_at": "2026-12-15T18:00:00Z"
+              "generated_at": "2026-12-17T01:44:32.199257+00:00",
+              "published_at": "2026-12-16T00:00:00Z"
             },
             {
-              "article_id": "60f4e7a52dbdc080026b9e37",
+              "article_id": "a0c31d98aee3d8f8f8fb02b0",
               "category": "ai",
-              "headline": "Dynamic Weird Machine Programming",
-              "summary": "We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the…",
+              "headline": "How Brex is testing Daybreak to speed up security reviews",
+              "summary": "She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/dynamic-weird-machine-programming/",
+              "source_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
               "tags": [],
               "review_method": "extractive",
-              "generated_at": "2026-12-16T09:28:15.077129+00:00",
-              "published_at": "2026-12-15T18:00:00Z"
+              "generated_at": "2026-12-17T01:44:32.199257+00:00",
+              "published_at": "2026-12-16T00:00:00Z"
             },
             {
-              "article_id": "5ffe700f4b38594738b0db34",
+              "article_id": "2f1abae3bd91d8f27d751687",
               "category": "ai",
-              "headline": "How Meesho lets AI clear low-risk pull requests",
-              "summary": "If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request.",
+              "headline": "Advancing the Model Hardware Standard with Arm",
+              "summary": "As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/business/customer-stories/meesho-code-review-codex/",
-              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "source_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+              "source_label": "Anthropic 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "OpenAI",
+              "provider": "Anthropic",
               "origin_kind": "official",
-              "tags": [],
+              "tags": [
+                "models"
+              ],
               "review_method": "extractive",
-              "generated_at": "2026-12-16T09:28:15.077129+00:00",
-              "published_at": "2026-12-15T08:00:00Z"
+              "generated_at": "2026-12-17T01:44:32.199257+00:00",
+              "published_at": "2026-12-16T00:00:00Z"
             }
           ]
         },
@@ -94055,6 +94866,31 @@
               "published_at": "2026-12-08T16:12:03Z"
             }
           ]
+        },
+        {
+          "category": "parenting",
+          "label": "子育て・教育 × テック",
+          "stories": [
+            {
+              "article_id": "a81b719555760467b76f48a6",
+              "category": "parenting",
+              "headline": "Providing schools and parents controls for AI products",
+              "summary": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+              "source_label": "Google for Education 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "Google for Education",
+              "origin_kind": "official",
+              "tags": [
+                "parenting",
+                "education"
+              ],
+              "review_method": "extractive",
+              "generated_at": "2026-12-17T01:44:32.199257+00:00",
+              "published_at": "2026-12-16T16:16:00Z"
+            }
+          ]
         }
       ],
       "coverage_note": "原文を取得してAIで作成した要約・考察を含みます。人による内容確認は未実施です。事実は元記事で確認でき、考察は仮説であり需要の実測ではありません。 本文の自動抜粋を含みます。AI要約・翻訳ではなく、英語の原文は英語のままです。 自動作成の期間まとめは原文・要約の要点を並べたもので、横断的な考察は未作成です。 継続収集の実績がまだ不足しています。",
@@ -94066,19 +94902,25 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 188,
+          "count": 196,
           "publisher_count": 43,
-          "summary": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead. We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the… If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request.",
+          "summary": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t… She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team… As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as…",
           "evidence_ids": [
-            "0de1d5099f6bb599e9e73b7c",
-            "094544bdc616e14e32cb4316",
-            "45336182e6d8d690ab88acda"
+            "404480eb50624866c6e6802e",
+            "78a63cb449062984e8888211",
+            "ea437e5b6dd50970aaa01a07"
           ],
           "article_ids": [
+            "404480eb50624866c6e6802e",
+            "78a63cb449062984e8888211",
+            "ea437e5b6dd50970aaa01a07",
+            "a0c31d98aee3d8f8f8fb02b0",
+            "2f1abae3bd91d8f27d751687",
             "0de1d5099f6bb599e9e73b7c",
             "094544bdc616e14e32cb4316",
             "60f4e7a52dbdc080026b9e37",
             "45336182e6d8d690ab88acda",
+            "66f8667ace7b6995a656e1f7",
             "563e2e832e243e2b0b90e940",
             "0f95773f862ea050143c185f",
             "5ffe700f4b38594738b0db34",
@@ -94154,10 +94996,11 @@
             "3749276fcb061e8c6d8bde8d",
             "4cf7fa5b2c7cd78e6a650508",
             "90a35ae61fb25288005eccc3",
+            "09aafcec1d16c6e05d14cbe8",
+            "120ad002906546931540f4a4",
             "10723b8de58006022c3fb926",
             "e2badd81593ee5922ae3eb35",
             "a204ab42917589a2ef56c60c",
-            "09aafcec1d16c6e05d14cbe8",
             "76bc731c47b4f9712717be28",
             "db85f13de45d16bb0603fe65",
             "2474911b4454bcad8f8638a1",
@@ -94189,6 +95032,7 @@
             "31ffa38fd337f46d8c0fe9c3",
             "93c91cd16d2a779a3cfbe158",
             "2007ea1119bb14ac6de6fe96",
+            "da37f8c0ce0ff522e6741090",
             "80a821e9479ffa8987e228d6",
             "8cd305ef59f25538359dcb74",
             "9c4d3a3ca1c6593d15f73aeb",
@@ -94272,16 +95116,21 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 150,
-          "publisher_count": 75,
+          "count": 157,
+          "publisher_count": 77,
           "summary": "Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
           "evidence_ids": [
-            "6e6b02c1f94ebaffce5b4ede",
-            "33f97e79b52f60ac54f3d971",
-            "569db4e372b323737aac762b"
+            "2c238f80575797f5624d2e4d",
+            "3f998c430e2aa4a86ab1fca3",
+            "9213ef1652f492ee16a5b08e"
           ],
           "article_ids": [
+            "2c238f80575797f5624d2e4d",
+            "3f998c430e2aa4a86ab1fca3",
+            "9213ef1652f492ee16a5b08e",
+            "cbaeacf199acb87b8db0a517",
             "6e6b02c1f94ebaffce5b4ede",
+            "e5acfbc2b399010073de9656",
             "33f97e79b52f60ac54f3d971",
             "569db4e372b323737aac762b",
             "6c05ef48e6cc56956b1ebee1",
@@ -94291,6 +95140,7 @@
             "e70233deebb11de0c715543c",
             "56cdf89f156bb3c4db676cb3",
             "648cd363d0a2588f94e53925",
+            "766ee644ba36ea5a0a0634c2",
             "ef33976272b9627d3ec3eaa6",
             "2504de5259608afed62ce534",
             "68ee30a743e9d5cad2d32897",
@@ -94347,6 +95197,7 @@
             "70ce8147911b43b07c89b6f0",
             "26450b304b266f1a96814a68",
             "8bbbdfaf37bf045d8bf8132f",
+            "36a21f64227fc15dc6051401",
             "d15a4da88213280117145d09",
             "1c8c01d87943ee42ff03bb05",
             "420159bcb57e57e9ca87ccf7",
@@ -94355,7 +95206,6 @@
             "69cf032de4660b2a34de8042",
             "578c14805191478e8d012f32",
             "fb9efef96f63e108fa360ac7",
-            "36a21f64227fc15dc6051401",
             "6730ebc5e9f3141eae2a1de9",
             "ae80f1822bfcf19c2b692831",
             "9e13bdbc82aa43e3dfeb953f",
@@ -94371,6 +95221,7 @@
             "95552c57dc0240c851b2a493",
             "2d95ec647dc6433a994ec0f2",
             "e6739a7ca30dcd08a4da9bf9",
+            "21843162dc3782080e6f247a",
             "89afd5989b3cf8d2206048f6",
             "d4e7c8459461952de2b6b22c",
             "8919f287399c08651407ad62",
@@ -94399,9 +95250,9 @@
             "9cb78e6e597b269e96669807",
             "9519577a4c20b2c1ac0b4a63",
             "50b7cbd335b0d3190fcba13e",
+            "a5da67563b0eda575b01b09f",
             "e4a48921337e417c493435e4",
             "1fb8206786c2dec813431de3",
-            "a5da67563b0eda575b01b09f",
             "9b6aabeccc58c5a6980dcb78",
             "8672e1b50d253c741d4ce44b",
             "8d09ee79e73fa933f007b083",
@@ -94440,20 +95291,26 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 146,
-          "publisher_count": 64,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
+          "count": 153,
+          "publisher_count": 66,
+          "summary": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
           "evidence_ids": [
-            "6c5bc1a56cc31fb105f10177",
-            "b870c966ef5d11dee641b622",
-            "f59fbe0a1b66363da8c3bc81"
+            "f72ae0093b1c0163c4ecf988",
+            "8f562dc4af7156443a04803f",
+            "dcaeb4aab553bb0ba5452abe"
           ],
           "article_ids": [
+            "f72ae0093b1c0163c4ecf988",
+            "2c9b6a27de3ab653fdef89d0",
+            "8f562dc4af7156443a04803f",
+            "dcaeb4aab553bb0ba5452abe",
+            "a81b719555760467b76f48a6",
+            "b870c966ef5d11dee641b622",
+            "c529078d98f06f024cd79c28",
             "6c5bc1a56cc31fb105f10177",
             "3a60f914be0f7df82e4479e6",
             "5beda8007d0f2246a5e37352",
             "709ea4f1e18f110c0363998f",
-            "b870c966ef5d11dee641b622",
             "f59fbe0a1b66363da8c3bc81",
             "f2599c1da3abb6c076fd97d7",
             "5d72757626be03ce365f22fc",
@@ -94520,20 +95377,20 @@
             "4b87dae15d05bf798e0aec83",
             "eac5c0a1cbfa129c8acd886e",
             "d1cf57a21c088319d70a65df",
+            "468179ab72462f251d2030bf",
+            "02ead5c9f58f13ef80f88866",
             "83739374a37ff1ae48d151e2",
             "f545a00c3a15373db82598ed",
             "e858610aed36418b197e967f",
             "fdf75aa7f2bafba7cbb10eb1",
-            "468179ab72462f251d2030bf",
             "1acfffbf75be1fb187618c82",
             "aedc3035629dac82dabea3df",
             "a1757fc88c20c3f65e5aa745",
-            "02ead5c9f58f13ef80f88866",
             "5024f1ef7fc7f4cb028c4346",
             "b4c3d9c7234c6e0847704643",
+            "668b594fe3dd0d2e176c9e37",
             "71a84d96425d95ca032e6a9c",
             "fcd500e76caff279aa80f65a",
-            "668b594fe3dd0d2e176c9e37",
             "7e896866a4620b1835f2d8fa",
             "8b8b3f8770b9bfa9c0be4e17",
             "b9d6c35dc6d495e43be8d769",
@@ -94546,6 +95403,7 @@
             "57faed5b96cebecf162b6517",
             "b06bd40712a6e582d25b6f9a",
             "08553db58f7491692f3b2627",
+            "23da31813f54acf9ffe7cb50",
             "1157c285f3b438820381ab1e",
             "f857bee267f85bb5d40f4453",
             "a71ac74420e0b43918d19bed",
@@ -94612,22 +95470,26 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 44,
-          "publisher_count": 20,
+          "count": 48,
+          "publisher_count": 21,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "5dc7555a6eb60f0342d9336e",
-            "c182b426e2ccc90f1085a805",
-            "ccfb2293986b5d7e71ad8af4"
+            "80c985cfe3eef641f945694e",
+            "a8ff12f76c4442b5243b115d",
+            "5dc7555a6eb60f0342d9336e"
           ],
           "article_ids": [
+            "80c985cfe3eef641f945694e",
+            "a8ff12f76c4442b5243b115d",
             "5dc7555a6eb60f0342d9336e",
             "c182b426e2ccc90f1085a805",
             "ccfb2293986b5d7e71ad8af4",
+            "f98da814501c2e95a979ec0a",
             "9a14c0ef245bd2f386860b85",
             "960ed4d99782c817e9e26dee",
             "02990a9c891633a971c444c1",
             "3ad17a7f9f49952189c13897",
+            "27bad3e375269a6e81ba1ee4",
             "d03a3c68a833be310b262050",
             "446d6927d79d9aee12bbc652",
             "32f78ea0e6ca8d6bc38f9214",
@@ -94710,18 +95572,18 @@
           "category": "ai",
           "label": "生成AI：本文からの簡易まとめ",
           "required_ids": [
-            "094544bdc616e14e32cb4316",
-            "60f4e7a52dbdc080026b9e37",
-            "5ffe700f4b38594738b0db34"
+            "ea437e5b6dd50970aaa01a07",
+            "a0c31d98aee3d8f8f8fb02b0",
+            "2f1abae3bd91d8f27d751687"
           ],
-          "observation": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead. ／ We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the… ／ If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request.",
+          "observation": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t… ／ She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team… ／ As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as…",
           "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
           "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
           "review_method": "extractive",
           "evidence_ids": [
-            "094544bdc616e14e32cb4316",
-            "60f4e7a52dbdc080026b9e37",
-            "5ffe700f4b38594738b0db34"
+            "ea437e5b6dd50970aaa01a07",
+            "a0c31d98aee3d8f8f8fb02b0",
+            "2f1abae3bd91d8f27d751687"
           ]
         },
         {
@@ -94741,10 +95603,39 @@
             "badda310cca07906cc76c487",
             "d97d44aa5fd17f71326d6225"
           ]
+        },
+        {
+          "category": "parenting",
+          "label": "子育て・教育 × テック：本文からの簡易まとめ",
+          "required_ids": [
+            "a81b719555760467b76f48a6"
+          ],
+          "observation": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
+          "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
+          "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
+          "review_method": "extractive",
+          "evidence_ids": [
+            "a81b719555760467b76f48a6"
+          ]
         }
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
+        "2c238f80575797f5624d2e4d",
+        "f72ae0093b1c0163c4ecf988",
+        "2c9b6a27de3ab653fdef89d0",
+        "3f998c430e2aa4a86ab1fca3",
+        "8f562dc4af7156443a04803f",
+        "80c985cfe3eef641f945694e",
+        "404480eb50624866c6e6802e",
+        "dcaeb4aab553bb0ba5452abe",
+        "a81b719555760467b76f48a6",
+        "b870c966ef5d11dee641b622",
+        "a8ff12f76c4442b5243b115d",
+        "9213ef1652f492ee16a5b08e",
+        "78a63cb449062984e8888211",
+        "c529078d98f06f024cd79c28",
+        "cbaeacf199acb87b8db0a517",
         "6e6b02c1f94ebaffce5b4ede",
         "cf8d0984f675ce288c757d30",
         "5dc7555a6eb60f0342d9336e",
@@ -94754,8 +95645,12 @@
         "709ea4f1e18f110c0363998f",
         "c182b426e2ccc90f1085a805",
         "ccfb2293986b5d7e71ad8af4",
-        "b870c966ef5d11dee641b622",
+        "ea437e5b6dd50970aaa01a07",
+        "a0c31d98aee3d8f8f8fb02b0",
+        "2f1abae3bd91d8f27d751687",
+        "f98da814501c2e95a979ec0a",
         "0de1d5099f6bb599e9e73b7c",
+        "e5acfbc2b399010073de9656",
         "094544bdc616e14e32cb4316",
         "60f4e7a52dbdc080026b9e37",
         "33f97e79b52f60ac54f3d971",
@@ -94763,6 +95658,7 @@
         "f59fbe0a1b66363da8c3bc81",
         "569db4e372b323737aac762b",
         "6c05ef48e6cc56956b1ebee1",
+        "66f8667ace7b6995a656e1f7",
         "4ce53732b89261596926d219",
         "f2599c1da3abb6c076fd97d7",
         "5d72757626be03ce365f22fc",
@@ -94783,6 +95679,7 @@
         "960ed4d99782c817e9e26dee",
         "02990a9c891633a971c444c1",
         "3ad17a7f9f49952189c13897",
+        "27bad3e375269a6e81ba1ee4",
         "56cdf89f156bb3c4db676cb3",
         "7c225e9da37b250aa396e6c3",
         "648cd363d0a2588f94e53925",
@@ -94794,6 +95691,7 @@
         "36edb6b643b0c70868318d4b",
         "809707e8bb8ce3b31f566b6a",
         "2f5af0c0e48a19f78a61c71d",
+        "766ee644ba36ea5a0a0634c2",
         "1660a5ef459156d1371d0401",
         "ef33976272b9627d3ec3eaa6",
         "7014e91142af04b84c9cbaf7",
@@ -94997,11 +95895,16 @@
         "4cf7fa5b2c7cd78e6a650508",
         "fceea227b932c4e63ad3af74",
         "90a35ae61fb25288005eccc3",
+        "468179ab72462f251d2030bf",
+        "27d606fefd1defdee865ec07",
+        "09aafcec1d16c6e05d14cbe8",
+        "02ead5c9f58f13ef80f88866",
+        "36a21f64227fc15dc6051401",
+        "120ad002906546931540f4a4",
         "83739374a37ff1ae48d151e2",
         "f545a00c3a15373db82598ed",
         "e858610aed36418b197e967f",
         "fdf75aa7f2bafba7cbb10eb1",
-        "468179ab72462f251d2030bf",
         "10723b8de58006022c3fb926",
         "d15a4da88213280117145d09",
         "1acfffbf75be1fb187618c82",
@@ -95011,17 +95914,14 @@
         "5d7efd10bf4257ed26b8239f",
         "a1757fc88c20c3f65e5aa745",
         "e2badd81593ee5922ae3eb35",
-        "27d606fefd1defdee865ec07",
         "a204ab42917589a2ef56c60c",
         "0bb2a977d50c6f4c3c6b28d9",
-        "09aafcec1d16c6e05d14cbe8",
         "5f4677fe3df4fe46d39f141d",
         "69cf032de4660b2a34de8042",
         "578c14805191478e8d012f32",
-        "02ead5c9f58f13ef80f88866",
         "2d61a15aecaf2692481803e2",
+        "7d6bdc0c42b227c27c476dd0",
         "fb9efef96f63e108fa360ac7",
-        "36a21f64227fc15dc6051401",
         "76bc731c47b4f9712717be28",
         "db85f13de45d16bb0603fe65",
         "6730ebc5e9f3141eae2a1de9",
@@ -95029,11 +95929,11 @@
         "5024f1ef7fc7f4cb028c4346",
         "b4c3d9c7234c6e0847704643",
         "2474911b4454bcad8f8638a1",
+        "668b594fe3dd0d2e176c9e37",
         "da525ffe4c0bb1e92073849d",
         "71a84d96425d95ca032e6a9c",
         "fcd500e76caff279aa80f65a",
         "9e13bdbc82aa43e3dfeb953f",
-        "668b594fe3dd0d2e176c9e37",
         "7e896866a4620b1835f2d8fa",
         "8b8b3f8770b9bfa9c0be4e17",
         "e75687fe26b69cad566938c7",
@@ -95057,9 +95957,9 @@
         "89b5284468170cec21827e39",
         "a80bec4e79b685b6c92aaeb2",
         "48939fcb84d527875bdb2f9f",
+        "cf7541a5c935862aa36d6779",
         "08553db58f7491692f3b2627",
         "27f597ac31e72168cbe5aff4",
-        "cf7541a5c935862aa36d6779",
         "96810b6cf772c5f54d4de8cc",
         "b177930e025602a61ab4a979",
         "6f891f58f372ab22b509ebd5",
@@ -95071,6 +95971,7 @@
         "f6d3cc236e05d11d2de3d210",
         "303aa7018fe80b8468d18213",
         "162435c15e0238e42e05bb5c",
+        "23da31813f54acf9ffe7cb50",
         "001472a43a5143bf035660a5",
         "95552c57dc0240c851b2a493",
         "1d8ececd6f38452902446fde",
@@ -95081,6 +95982,7 @@
         "d2c9e269099102acec6d050d",
         "e6739a7ca30dcd08a4da9bf9",
         "61e9e6f7452078e8424396d8",
+        "21843162dc3782080e6f247a",
         "19eec6151b03eb812b15235c",
         "bfb8e2379f04da387077a687",
         "c9603247c3218cff46e017c4",
@@ -95107,6 +96009,7 @@
         "93c91cd16d2a779a3cfbe158",
         "5beb708b0ff662df677d2e59",
         "2007ea1119bb14ac6de6fe96",
+        "da37f8c0ce0ff522e6741090",
         "333f925151a87f0d63ac173a",
         "f5e76033b366c90cf33e50f2",
         "a71ac74420e0b43918d19bed",
@@ -95167,13 +96070,13 @@
         "145e5ae4aedc9cfeeb0326b4",
         "9762993ade9169f31c313d22",
         "50b7cbd335b0d3190fcba13e",
+        "a5da67563b0eda575b01b09f",
         "6af0e010357dcce9223bbc83",
         "e4a48921337e417c493435e4",
         "a78bee8ec3cdf6fc45de5512",
         "b4329e72e66ed5a73218ea16",
         "c52dcc0e8d8496319a2e65c2",
         "1fb8206786c2dec813431de3",
-        "a5da67563b0eda575b01b09f",
         "0b12d581901b8b29013bced7",
         "2650f47a03fbf74ef3b7b5cd",
         "2d0b44bf1d1ffb15c7795fdf",
@@ -95297,13 +96200,13 @@
       ]
     }
   },
-  "report_updated_at": "2026-12-16T18:28:15.614651+09:00",
+  "report_updated_at": "2026-12-17T10:44:32.926138+09:00",
   "editorial_generation": {
     "status": "ok",
-    "attempted_at": "2026-12-16T09:28:15.077129+00:00",
+    "attempted_at": "2026-12-17T01:44:32.199257+00:00",
     "model": null,
     "mode": "extractive",
-    "new_reviews": 3,
+    "new_reviews": 4,
     "updated_periods": [
       "overview",
       "weekly",
@@ -95343,7 +96246,7 @@
       ],
       "last_success_at": "2026-11-18T21:00:15.021788+00:00"
     },
-    "last_success_at": "2026-12-16T09:28:15.077129+00:00"
+    "last_success_at": "2026-12-17T01:44:32.199257+00:00"
   },
   "topic_definitions": [
     {
@@ -95420,39 +96323,41 @@
       {
         "provider": "OpenAI",
         "story": {
-          "article_id": "094544bdc616e14e32cb4316",
+          "article_id": "ea437e5b6dd50970aaa01a07",
           "category": "ai",
-          "headline": "The judgement bubble",
-          "summary": "Inside that radius, your judgement wins not because it is better but because it’s already there in your mind, with no communications overhead.",
+          "headline": "How Deutsche Telekom turns conversation into connection",
+          "summary": "Yet those are precisely the moments when a language barrier can be hardest to navigate. “Imagine you urgently need to call your doctor, but don’t…",
           "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-          "source_url": "https://openai.com/index/the-judgement-bubble/",
+          "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw/",
           "source_label": "OpenAI 公式（本文の自動抜粋）",
           "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
           "provider": "OpenAI",
           "origin_kind": "official",
           "tags": [],
           "review_method": "extractive",
-          "generated_at": "2026-12-16T09:28:15.077129+00:00",
-          "published_at": "2026-12-15T18:00:00Z"
+          "generated_at": "2026-12-17T01:44:32.199257+00:00",
+          "published_at": "2026-12-16T00:00:00Z"
         }
       },
       {
         "provider": "Anthropic",
         "story": {
-          "article_id": "a910995ef754d62fd3fd0bd6",
+          "article_id": "2f1abae3bd91d8f27d751687",
           "category": "ai",
-          "headline": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-          "summary": "We plan to publish our next full Risk Report in the coming months. 01 “Catastrophic risk” as used in our RSP refers generally to risks…",
+          "headline": "Advancing the Model Hardware Standard with Arm",
+          "summary": "As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as…",
           "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-          "source_url": "https://www.anthropic.com/news/risk-report-updates",
+          "source_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
           "source_label": "Anthropic 公式（本文の自動抜粋）",
           "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
           "provider": "Anthropic",
           "origin_kind": "official",
-          "tags": [],
+          "tags": [
+            "models"
+          ],
           "review_method": "extractive",
-          "generated_at": "2026-12-13T09:01:45.963624+00:00",
-          "published_at": "2026-12-10T00:00:00Z"
+          "generated_at": "2026-12-17T01:44:32.199257+00:00",
+          "published_at": "2026-12-16T00:00:00Z"
         }
       },
       {
@@ -95853,11 +96758,11 @@
     ]
   },
   "picks": [
-    "5dc7555a6eb60f0342d9336e",
-    "c182b426e2ccc90f1085a805",
-    "6e6b02c1f94ebaffce5b4ede",
-    "cf8d0984f675ce288c757d30",
-    "6c5bc1a56cc31fb105f10177",
-    "3a60f914be0f7df82e4479e6"
+    "80c985cfe3eef641f945694e",
+    "404480eb50624866c6e6802e",
+    "2c238f80575797f5624d2e4d",
+    "3f998c430e2aa4a86ab1fca3",
+    "f72ae0093b1c0163c4ecf988",
+    "2c9b6a27de3ab653fdef89d0"
   ]
 }
