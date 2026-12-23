@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T02:36:13.244393Z",
-  "last_attempt_at": "2026-12-22T02:36:13.244393Z",
+  "updated_at": "2026-12-23T01:10:37.046954Z",
+  "last_attempt_at": "2026-12-23T01:10:37.046954Z",
   "schedule": {
     "timezone": "Asia/Tokyo",
     "time": "06:00"
@@ -14,7 +14,7 @@
       "category": "ai",
       "status": "ok",
       "count": 60,
-      "checked_at": "2026-12-22T02:36:13.244393Z",
+      "checked_at": "2026-12-23T01:10:37.046954Z",
       "provider": "OpenAI",
       "origin_kind": "official",
       "url": "https://openai.com/news/rss.xml"
@@ -25,7 +25,7 @@
       "category": "ai",
       "status": "ok",
       "count": 12,
-      "checked_at": "2026-12-22T02:36:13.244393Z",
+      "checked_at": "2026-12-23T01:10:37.046954Z",
       "provider": "Anthropic",
       "origin_kind": "official",
       "url": "https://www.anthropic.com/news"
@@ -36,7 +36,7 @@
       "category": "ai",
       "status": "error",
       "error": "Official index contains no matching article links",
-      "checked_at": "2026-12-22T02:36:13.244393Z",
+      "checked_at": "2026-12-23T01:10:37.046954Z",
       "provider": "Google / Gemini",
       "origin_kind": "official",
       "url": "https://blog.google/innovation-and-ai/"
@@ -47,7 +47,7 @@
       "category": "ai",
       "status": "ok",
       "count": 48,
-      "checked_at": "2026-12-22T02:36:13.244393Z",
+      "checked_at": "2026-12-23T01:10:37.046954Z",
       "provider": "DeepSeek",
       "origin_kind": "official",
       "url": "https://api-docs.deepseek.com/updates/"
@@ -58,7 +58,7 @@
       "category": "ai",
       "status": "ok",
       "count": 10,
-      "checked_at": "2026-12-22T02:36:13.244393Z",
+      "checked_at": "2026-12-23T01:10:37.046954Z",
       "provider": "Kimi / Moonshot",
       "origin_kind": "official",
       "url": "https://forum.moonshot.ai/c/announcement/5.rss"
@@ -69,7 +69,7 @@
       "category": "ai",
       "status": "error",
       "error": "Feed redirected outside official domain",
-      "checked_at": "2026-12-22T02:36:13.244393Z",
+      "checked_at": "2026-12-23T01:10:37.046954Z",
       "provider": "xAI / Grok",
       "origin_kind": "official",
       "url": "https://x.ai/news"
@@ -80,7 +80,7 @@
       "category": "ai",
       "status": "ok",
       "count": 12,
-      "checked_at": "2026-12-22T02:36:13.244393Z",
+      "checked_at": "2026-12-23T01:10:37.046954Z",
       "provider": "Mistral",
       "origin_kind": "official",
       "url": "https://mistral.ai/news/"
@@ -91,7 +91,7 @@
       "category": "tech",
       "status": "ok",
       "count": 10,
-      "checked_at": "2026-12-22T02:36:13.244393Z",
+      "checked_at": "2026-12-23T01:10:37.046954Z",
       "provider": "Microsoft",
       "origin_kind": "official",
       "url": "https://devblogs.microsoft.com/commandline/feed/"
@@ -102,7 +102,7 @@
       "category": "tech",
       "status": "ok",
       "count": 18,
-      "checked_at": "2026-12-22T02:36:13.244393Z",
+      "checked_at": "2026-12-23T01:10:37.046954Z",
       "provider": "NVIDIA",
       "origin_kind": "official",
       "url": "https://blogs.nvidia.com/feed/"
@@ -113,7 +113,7 @@
       "category": "tech",
       "status": "ok",
       "count": 12,
-      "checked_at": "2026-12-22T02:36:13.244393Z",
+      "checked_at": "2026-12-23T01:10:37.046954Z",
       "provider": "Sony",
       "origin_kind": "official",
       "url": "https://www.sony-semicon.com/ja/news/index.html"
@@ -124,7 +124,7 @@
       "category": "parenting",
       "status": "ok",
       "count": 20,
-      "checked_at": "2026-12-22T02:36:13.244393Z",
+      "checked_at": "2026-12-23T01:10:37.046954Z",
       "provider": "Google for Education",
       "origin_kind": "official",
       "url": "https://blog.google/products-and-platforms/products/education/rss/"
@@ -135,7 +135,7 @@
       "category": "parenting",
       "status": "ok",
       "count": 10,
-      "checked_at": "2026-12-22T02:36:13.244393Z",
+      "checked_at": "2026-12-23T01:10:37.046954Z",
       "provider": "Khan Academy",
       "origin_kind": "official",
       "url": "https://blog.khanacademy.org/feed/"
@@ -146,7 +146,7 @@
       "category": "ai",
       "status": "ok",
       "count": 60,
-      "checked_at": "2026-12-22T02:36:13.244393Z",
+      "checked_at": "2026-12-23T01:10:37.046954Z",
       "provider": null,
       "origin_kind": "media",
       "url": "https://news.google.com/rss/search?q=OpenAI+OR+Anthropic+OR+Gemini+OR+DeepSeek+OR+Kimi+OR+Qwen+OR+Mistral+when%3A14d&hl=ja&gl=JP&ceid=JP%3Aja"
@@ -157,7 +157,7 @@
       "category": "tech",
       "status": "ok",
       "count": 60,
-      "checked_at": "2026-12-22T02:36:13.244393Z",
+      "checked_at": "2026-12-23T01:10:37.046954Z",
       "provider": null,
       "origin_kind": "media",
       "url": "https://news.google.com/rss/search?q=%28%E3%82%AB%E3%83%A1%E3%83%A9+OR+%E7%94%BB%E5%83%8F%E8%AA%8D%E8%AD%98+OR+computer-use+OR+%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%A6%E3%83%BC%E3%82%B9+OR+%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88+OR+%E9%96%8B%E7%99%BA%E8%87%AA%E5%8B%95%E5%8C%96%29+%28AI+OR+%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC+OR+%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
@@ -168,13 +168,18 @@
       "category": "parenting",
       "status": "ok",
       "count": 60,
-      "checked_at": "2026-12-22T02:36:13.244393Z",
+      "checked_at": "2026-12-23T01:10:37.046954Z",
       "provider": null,
       "origin_kind": "media",
       "url": "https://news.google.com/rss/search?q=%28%E8%82%B2%E5%85%90+OR+%E5%AD%90%E8%82%B2%E3%81%A6+OR+%E5%B9%BC%E7%A8%9A%E5%9C%92+OR+%E5%B0%8F%E5%AD%A6%E7%94%9F+OR+%E5%AD%A6%E6%A0%A1+OR+%E6%95%99%E8%82%B2+OR+%E5%AD%A6%E7%BF%92%29+%28%E3%82%A2%E3%83%97%E3%83%AA+OR+AI+OR+ICT+OR+%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB+OR+EdTech+OR+%E8%A6%8B%E5%AE%88%E3%82%8A%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-23T01:10:37.046954Z",
+      "new_count": 40,
+      "status": "partial"
+    },
     {
       "at": "2026-12-22T02:36:13.244393Z",
       "new_count": 45,
@@ -1093,6 +1098,272 @@
   ],
   "articles": [
     {
+      "id": "0c603c01976a4853c6aa581c",
+      "category": "ai",
+      "source_id": "mistral",
+      "title": "Mistral Discovery: Open Science Research Team | Mistral",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "publisher": "Mistral 公式",
+      "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+      "published_at": null,
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": "Mistral",
+      "origin_kind": "official",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
+      "id": "f96233a4ebd2cbdb8e72f4ca",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "アルク、語学学習アプリ「booco」の有料プランの新機能に「コース機能」提供開始 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81SGFDRDJ3LWdxNGlBdzQ0d0xLTUYwUUVwSzVsekt2X1JMZndfNHp3R2VBLWRVZGRQQjdzR09sSXZZeGtGdXNOb3VLdWVCbU0?oc=5",
+      "publisher": "ICT教育ニュース",
+      "summary": "アルク、語学学習アプリ「booco」の有料プランの新機能に「コース機能」提供開始 ICT教育ニュース",
+      "published_at": "2026-12-23T00:38:55Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "789c5d770cd6d9aa5cdaff34",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "GoogleのAIコーディングエージェント「Gemini Helium」、開発者のリバート操作を40%削減 — 「AIが余計なことをする問題」に正面から踏み込む - ai.freelance-job.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95Y2RFT1lQNWtBR1gycll3NUdzS2w3N0EzcUZxRHVpU0VVLV93RGdMbzRBM1RaMVZCTmdJai1XVUZONkk0T1ozTGR1d2ZWbURrNjJ0TklwbjlOeGVqVWpZcU93eW9xWEdwMFhlRTRB?oc=5",
+      "publisher": "ai.freelance-job.com",
+      "summary": "GoogleのAIコーディングエージェント「Gemini Helium」、開発者のリバート操作を40%削減 — 「AIが余計なことをする問題」に正面から踏み込む ai.freelance-job.com",
+      "published_at": "2026-12-22T23:37:16Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "models",
+        "development"
+      ]
+    },
+    {
+      "id": "400bfb73c60d4938e97f93ac",
+      "category": "parenting",
+      "source_id": "khan",
+      "title": "Innovating Without Cutting Corners: When New Kinds of Assessment Still Have to Meet the Standard",
+      "url": "https://blog.khanacademy.org/innovating-without-cutting-corners-when-new-kinds-of-assessment-still-have-to-meet-the-standard/",
+      "publisher": "Khan Academy 公式",
+      "summary": "Author: Kristen DiCerbo, Khan Academy Chief Learning Officer We need new ideas in assessment, new kinds of assessment ... Read more The post Innovating Without Cutting Corners: When New Kinds of Assessment Still Have to Meet the Standard appeared first on Khan Academy Blog .",
+      "published_at": "2026-12-22T20:34:47Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": "Khan Academy",
+      "origin_kind": "official",
+      "topic_id": null,
+      "in_scope": false,
+      "theme_ids": []
+    },
+    {
+      "id": "ecc05746cd01bb2ee3a48534",
+      "category": "ai",
+      "source_id": "openai",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "publisher": "OpenAI 公式",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "published_at": "2026-12-22T19:00:00Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": "OpenAI",
+      "origin_kind": "official",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
+      "id": "f42760e1efdad9ad83ccdb8a",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "12月26日～27日、鳴門教育大学で「Edu AX/DX Conference 2026」がハイブリッド形式で開催：教育とICT Online - 日経BP",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nNjh1a0RxdHdYV2xtdVJvSmFwMGhqVVhDZWMtTGdVLU84ZEMyMnBGSEMwaWlpYWJweE9MMU9Oc29KMlVTeEZnZnR2aDk5bWtDR3BqNGpZLXJFczU2Z21xb2lrd3dMOEVQZG5BNG9BMUtvdw?oc=5",
+      "publisher": "日経BP",
+      "summary": "12月26日～27日、鳴門教育大学で「Edu AX/DX Conference 2026」がハイブリッド形式で開催：教育とICT Online 日経BP",
+      "published_at": "2026-12-22T13:17:52Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "148cd4764c493673227c42cc",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "小樽・船見坂、AIカメラで観光公害防げ 人気の撮影スポット 市、2月まで実証 - 北海道新聞デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tMWVqOWpXamNKVEYxSXY1S1FVY0xsOHlVRldZZ0VtS1ZzQlZsdnBEVWdLZ1pxZkM2UkZhT3k5X01DcFRxWXNkMXJvb2tuQzRfUXdYNjBCYTlWUQ?oc=5",
+      "publisher": "北海道新聞デジタル",
+      "summary": "小樽・船見坂、AIカメラで観光公害防げ 人気の撮影スポット 市、2月まで実証 北海道新聞デジタル",
+      "published_at": "2026-12-22T12:46:47Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
+      "id": "2caba0bb1bc82cfa9345eb31",
+      "category": "ai",
+      "source_id": "openai",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "publisher": "OpenAI 公式",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "published_at": "2026-12-22T12:00:00Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": "OpenAI",
+      "origin_kind": "official",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "449f295118281eab59b8d812",
+      "category": "tech",
+      "source_id": "microsoft",
+      "title": "PowerToys 0.103 is here: a big reliability push, a Command Palette tray menu, and Paste as JPG",
+      "url": "https://devblogs.microsoft.com/commandline/powertoys-0-103-is-here-a-big-reliability-push-a-command-palette-tray-menu-and-paste-as-jpg/",
+      "publisher": "Microsoft 開発ブログ",
+      "summary": "PowerToys 0.103 focuses on performance and reliability, with fewer crashes and hangs and a lighter startup, plus a Command Palette tray menu, a redesigned Performance Monitor, Paste as JPG, and a WinUI 3 Workspaces editor. The post PowerToys 0.103 is here: a big reliability push, a Command Palette tray menu, and Paste as JPG appeared first on Windows Command Line .",
+      "published_at": "2026-12-22T11:35:42Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": "Microsoft",
+      "origin_kind": "official",
+      "topic_id": null,
+      "in_scope": false,
+      "theme_ids": []
+    },
+    {
+      "id": "5260c51f390b56c0c7f66353",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "ソフトバンクグループの孫正義社長「子どもの教育にAIは使い倒すべき」（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBudVoxTVlGdHJtV2VIb0ViVnozMHFaNlVjeS1vRjgySW9rc1IwQ2Y4MHpVbUNfUzNwc1pISXYwU3ROSlBYWTlnZTZzR3NnUDVGc29GT1VBN3oyVXBWOEtDd0lKbFNvc3NBd0dDajNwcGNONmJUeVNvTmdnWWc3LWM?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "summary": "ソフトバンクグループの孫正義社長「子どもの教育にAIは使い倒すべき」（TBS NEWS DIG Powered by JNN） Yahoo!ニュース",
+      "published_at": "2026-12-22T11:31:52Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "9d2d08bff08d808631ac8ca4",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "韓国LG電子、アップルと共同開発したAIカメラで米国の家庭向け防犯市場を開拓 - AFPBB News",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sbXY5MGk4Nlg1TkdmeTRaZVQ1azNVMTdPRy1meGFJT2NROEpHc3diekFVMWItR2xpeENmajMzWTVybll2SmZNYWdjVU5ubHRRdlHSAVRBVV95cUxOWkE2Qk5TcEtaVzBLNEdDRGhMejFORWlhVXh3UHdoZk9CekRqWnp1alo3VzUwMkFuUEZmaVV0NDVlcUlja0tKOUh3bk9heVRIQWU2SmI?oc=5",
+      "publisher": "AFPBB News",
+      "summary": "韓国LG電子、アップルと共同開発したAIカメラで米国の家庭向け防犯市場を開拓 AFPBB News",
+      "published_at": "2026-12-22T09:09:02Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera",
+        "development"
+      ]
+    },
+    {
+      "id": "476ed761ffd952e519e70b59",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "シリーズ初の小型モデル「Kimi K3.2 Flash」。高速で低コスト - PC Watch",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SejNvcDJJRW4tU0tUT3M3dlVCMmYyaHNhbVJObFFRYkNNQ1FQLTB2WlVFanNGWl81d041R3BYekpCR0VmRk1lZUF2RjZ1OXIzSG9jQ1BMaXJtT1psUlo2MXFyVQ?oc=5",
+      "publisher": "PC Watch",
+      "summary": "シリーズ初の小型モデル「Kimi K3.2 Flash」。高速で低コスト PC Watch",
+      "published_at": "2026-12-22T08:06:55Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
+      "id": "8318de278b8b98f4a204161b",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "最大500m先のクマをAIが検知し、LINE・メールで通知 VISION WORKSが自治体・施設向け「AIクマ検知システム」の提供を開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vVS1lTVAwRmtTSlBhbXcxV1dkT3FGVWYxZzdCQUdwT2xLSDZqS01WM1paNUpqNHlVZkpjSzBlbUxzNkxwZkhlakJJdUxQNWRDWG15MmhNQWlla0dNdXNCOXNwYkl2N0ZrYnNz?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "最大500m先のクマをAIが検知し、LINE・メールで通知 VISION WORKSが自治体・施設向け「AIクマ検知システム」の提供を開始 PR TIMES",
+      "published_at": "2026-12-22T04:49:48Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
+      "id": "ebea647a5d46bdbd184458f5",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "Epic Games、ゲーム素材のAI学習禁止を巡り物議 「AIに全面注力」のCEOが理由を説明 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhSXJZNk54MWFfMzRqOU5GRkpvSm1RZ1piMm1NWjU0cTZIN2FVMS1yMFlPXy1qQ2FfcmdzZzczNExlYzdiVkd2UkswXzFLTXBDTklRejY0RDA0SDQ2T19yWTJXb2paeDZRZXc?oc=5",
+      "publisher": "ITmedia",
+      "summary": "Epic Games、ゲーム素材のAI学習禁止を巡り物議 「AIに全面注力」のCEOが理由を説明 ITmedia",
+      "published_at": "2026-12-22T03:05:18Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "1aec6f8190fe79908e6ba5d7",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "【フィジカルAI】【USB3.0カメラ】【グローバルシャッター】【6軸IMU内蔵】ロボットの「目」と「動きの感覚」を一台にした ELP USB3.0カメラ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BTjdzbG9uMkNSeGdkRWMtSkhBekNFWWJvT3NOZXRpSVlUeVJfdDBjMVBEY2tkYW5HSWFHVi14OU9KakdJdEZDdFJIY3NkaVpac1VlVnFBcWRIMGV2YTRQdjExNXZ4a3BLUkxR?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "【フィジカルAI】【USB3.0カメラ】【グローバルシャッター】【6軸IMU内蔵】ロボットの「目」と「動きの感覚」を一台にした ELP USB3.0カメラ PR TIMES",
+      "published_at": "2026-12-22T03:00:02Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
       "id": "8d4565522042de7fe44f55aa",
       "category": "tech",
       "source_id": "tech",
@@ -1112,6 +1383,43 @@
       ]
     },
     {
+      "id": "3600327f77ac8e5b4454aa07",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "韓国LG電子、アップルと共同開発したAIカメラで米国の家庭向け防犯市場を開拓（KOREA WAVE） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11Rm5kdVFoMDJDYWd3em1KcDg0TWFpbDhlWkhtVXU4d2ZsWjJOV3RSRjBDYVlqMzZaNEZhUkhiVXduY1IwWm5NZ19NVzM5QXFNX0I4MTl6cl9RSmVKYnktRER6cUt2cTd5T1RXVFR1T2RTWGEtV2tva05UVmxxNGM?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "summary": "韓国LG電子、アップルと共同開発したAIカメラで米国の家庭向け防犯市場を開拓（KOREA WAVE） Yahoo!ニュース",
+      "published_at": "2026-12-22T02:33:14Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera",
+        "development"
+      ]
+    },
+    {
+      "id": "aa2701c9264cc1eb5707b31d",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "三井不動産が8拠点に警備ロボとAIカメラを順次導入、警備業務を高度化：FM - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mVHNlQ0RsNFdxNUEtV2tjMjFGQTdZeXNRRmZXd3pibUhPZU5lRE9vaTI2RW9oQUtXTGJFZ3F1ME5EYnpyOGY3MEU1SWlQT21tWlowUmlEWTdnMmw4TV9SZ0luclRMTjNyUkEwbg?oc=5",
+      "publisher": "ITmedia",
+      "summary": "三井不動産が8拠点に警備ロボとAIカメラを順次導入、警備業務を高度化：FM ITmedia",
+      "published_at": "2026-12-22T02:00:00Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
       "id": "2c7254d6f6e541b47113a4c5",
       "category": "parenting",
       "source_id": "parenting",
@@ -1121,6 +1429,40 @@
       "summary": "「学習する企業」づくりに挑む匠技研工業／AIエージェント時代のSaaSとMES MONOist",
       "published_at": "2026-12-22T01:30:00Z",
       "collected_at": "2026-12-22T02:36:13.244393Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "d9ceaa753a5df8397e757f1e",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "OpenAIのエージェントがまた暴走…集団結婚式を挙げ、「娘」までもうけた - Business Insider Japan",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOczVNdmc3UnRUX0o0cVp5dzBRMENqZDFob2pKRUtHOWo4dExvRkZPUDRJd2RlbGMzUmpyMHU4TkVYS2lRM19FQmIwdW5LeVg3VTlYNVJuc1loaTVkRVFUQnV0VjlZRG1zQ3U3ZUZXVnZrTzkxU21jZG10S29namhaSy1jNkRuRDR4N1dYQ0d2OA?oc=5",
+      "publisher": "Business Insider Japan",
+      "summary": "OpenAIのエージェントがまた暴走…集団結婚式を挙げ、「娘」までもうけた Business Insider Japan",
+      "published_at": "2026-12-22T01:30:00Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-agents",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "c7d161c7fc1514460ab3b68e",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "アンケート依頼「学校現場の『いま』を探る：端末利活用と生成AI活用アンケート」 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HWEFpemJaMk1reEVNR1RWOHV5Rm10aHpLSmZXcjdBMnJ2bUt6TThKTjdPamNITE0yVjdSTV96WklmeVFvamZKZkZIQi1GV0Jkb285MFRSTFA?oc=5",
+      "publisher": "ICT教育ニュース",
+      "summary": "アンケート依頼「学校現場の『いま』を探る：端末利活用と生成AI活用アンケート」 ICT教育ニュース",
+      "published_at": "2026-12-22T01:29:28Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
       "provider": null,
       "origin_kind": "media",
       "topic_id": "parent-ict",
@@ -1166,6 +1508,88 @@
       ]
     },
     {
+      "id": "60ae1164f2f6cd35c965cf58",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "Anthropic、「Opus 5.6」と「Sonnet 5.6」をリリース--安全策を強化 - ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PWW1QUDc1V3RDOFNFZTAwVnA2R204S2tQSmxzZHg0LTUzTXJYV0JXbXZEQ25keGhCU3pZT2NQOXl5SEpiSHBsR0tRN3o1V2ppakFr?oc=5",
+      "publisher": "ZDNET Japan",
+      "summary": "Anthropic、「Opus 5.6」と「Sonnet 5.6」をリリース--安全策を強化 ZDNET Japan",
+      "published_at": "2026-12-22T01:14:00Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-safety",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "7f878e09009a35bfa1513af3",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "株式会社ウォーカー、独自の「AI教育スタンダード」を提言。世界一AIを使いこなし、より幸福で先進的な日本をつくることを宣言 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RazNyS2Itb2tyZTYwZ0wzUnhuTUVYT2F0cE05djZFNEpOZmctcFZHSUZMWDEzOC1yM0EyX2s1bG5JYlFHWllTUzliLUpIYkJ0dzdwa21aNXZkRTZzSGVmQzFmdERISEY1X0dz?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "株式会社ウォーカー、独自の「AI教育スタンダード」を提言。世界一AIを使いこなし、より幸福で先進的な日本をつくることを宣言 PR TIMES",
+      "published_at": "2026-12-22T01:00:02Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "7b4c612fdf383ae00dd7d228",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "俊敏に動き回りダイナミックな撮影をこなす 可愛いだけじゃないフィジカルAI「ベニ」 - AXIS",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yQWFoU3dobUxRdVdhRTJFWUZxUUtrRDk4YkdJZ3NBdGljOGtwckhXLWNCeGQ4VVpJSnFMMTN0VVpVWDRvUTc3ZVRqQWxaaEp4YWRDYXJXRTBRbDY4?oc=5",
+      "publisher": "AXIS",
+      "summary": "俊敏に動き回りダイナミックな撮影をこなす 可愛いだけじゃないフィジカルAI「ベニ」 AXIS",
+      "published_at": "2026-12-22T01:00:00Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "e07242329e631e06515929d0",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "OpenAI、「Skydive」の無償体験を拡大--一部条件付きで - ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zWTZQTS11NFE3aDlLcS1BczEtVXhnZXpSQ3JFVVlITlRFNE5ZYlRJMkdOUTJzVzFFYkIweWVEWnVlM190X3I2UTFZS1liWmZyekFF?oc=5",
+      "publisher": "ZDNET Japan",
+      "summary": "OpenAI、「Skydive」の無償体験を拡大--一部条件付きで ZDNET Japan",
+      "published_at": "2026-12-22T00:35:00Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "29df7fe5ffbfecbee8f4b267",
+      "category": "ai",
+      "source_id": "openai",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "publisher": "OpenAI 公式",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "published_at": "2026-12-22T00:00:00Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": "OpenAI",
+      "origin_kind": "official",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
       "id": "f372cdce9f850d431b77a6ab",
       "category": "ai",
       "source_id": "ai",
@@ -1188,10 +1612,10 @@
       "id": "883c3258b811f1d20b9599ac",
       "category": "ai",
       "source_id": "ai",
-      "title": "OpenAI、最先端モデル「GPT-Ada」を発表 ～「OpenAI Voyager」プログラムで限定提供 - 窓の杜",
+      "title": "OpenAI、最先端モデル「GPT-Ada」を発表、JavaScriptエンジンを2日で構築、RISC-VのCPUコアもゼロから設計 - 窓の杜",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZeFZtUlk4UGZJUjA5MXZoMGRpaGsweWE5bHh2bEVMSjJwZ2VGdXNmZmVVa1lnN0pvY1dHZzBKV1p0dXVqbjZSdTdOcDQyenNpNVMyVWZCcjllbndNUEZRNW0xUWtnZHJG?oc=5",
       "publisher": "窓の杜",
-      "summary": "OpenAI、最先端モデル「GPT-Ada」を発表 ～「OpenAI Voyager」プログラムで限定提供 窓の杜",
+      "summary": "OpenAI、最先端モデル「GPT-Ada」を発表、JavaScriptエンジンを2日で構築、RISC-VのCPUコアもゼロから設計 窓の杜",
       "published_at": "2026-12-21T21:45:00Z",
       "collected_at": "2026-12-22T02:36:13.244393Z",
       "provider": null,
@@ -1237,6 +1661,22 @@
       "theme_ids": [
         "education"
       ]
+    },
+    {
+      "id": "3887cece03cd52110b47ce48",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "OpenAI Voyager のご紹介 - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrb3lBdzFDWmNta2U1YkFmdDhPVmxQam9tV2xoZHZ3bWhpa0I3YVNHdUVxdVZ4Tl9DMWZVbmNuMGR6a0c1QjFMdEhIWms0QnFt?oc=5",
+      "publisher": "OpenAI",
+      "summary": "OpenAI Voyager のご紹介 OpenAI",
+      "published_at": "2026-12-21T14:06:09Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
     },
     {
       "id": "a83a833299fa466049dc8c92",
@@ -1374,6 +1814,22 @@
       "collected_at": "2026-12-22T02:36:13.244393Z",
       "provider": "OpenAI",
       "origin_kind": "official",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "775ca015bc6ea40052353f68",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "OpenAIの非公開AIが仕事以外の詩や創作に没頭、「娘」AI制作など逸脱行動。仮想世界を創り「結婚式」に社員招待で発覚 全インスタンス強制停止で調査中（テクノエッジ） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxanNEVXF2UnZOWjE1M3B5YXJCWVhxTEhwY3lBbmdnYzJmNW9sQ3J3eXJMenh4MkVKUzBaMHBsdE83QXh4ck85QUV4bXZpTEhESnJNZkpieENvRF9ZdnRVRW9TLW9rT2dRUEpKNUYwX1VWZWhIaHpxV0E4QWJOaGM?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "summary": "OpenAIの非公開AIが仕事以外の詩や創作に没頭、「娘」AI制作など逸脱行動。仮想世界を創り「結婚式」に社員招待で発覚 全インスタンス強制停止で調査中（テクノエッジ） Yahoo!ニュース",
+      "published_at": "2026-12-21T04:40:44Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
       "topic_id": "ai-products",
       "in_scope": true,
       "theme_ids": []
@@ -1604,6 +2060,25 @@
       "topic_id": null,
       "in_scope": false,
       "theme_ids": []
+    },
+    {
+      "id": "21260e35e7a05132d05326af",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "東芝、見本画像と特徴をまとめた「図鑑」で細かな違いを見分ける「図鑑型画像認識AI」を開発 - クラウド Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92T05wa3BsVU1DRGc4NUpzb1c4TEEzeHhJRXA2cy11WGNGb3g4ZTVralRsS2JRbURjMldvRVYydWNEVW5jV3FGY0xjUVpNMW5hN1FJZHUxU1RjT0x2NWs3dGVLbWZyV00?oc=5",
+      "publisher": "クラウド Watch",
+      "summary": "東芝、見本画像と特徴をまとめた「図鑑」で細かな違いを見分ける「図鑑型画像認識AI」を開発 クラウド Watch",
+      "published_at": "2026-12-20T21:00:00Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera",
+        "development"
+      ]
     },
     {
       "id": "5f1cdfd4b89eb6fb3607fd37",
@@ -2103,6 +2578,22 @@
       ]
     },
     {
+      "id": "dab95af79a9d0ae16875e0f0",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "OpenAI 公益インパクトレポート 2026 - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15LWZqSkRGclRDbUlTWEdRNmdhZHdnLVBuNGdKbm9DVGtCeF9UeEVyY0lrUVJFS0dJOUdtSkxHUTZtOEN4S1M1V1pQT3NXVGJRZFE5OUFobFVVbnhpVWZlRXhOSjQ?oc=5",
+      "publisher": "OpenAI",
+      "summary": "OpenAI 公益インパクトレポート 2026 OpenAI",
+      "published_at": "2026-12-18T03:26:56Z",
+      "collected_at": "2026-12-19T00:13:09.870733Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
       "id": "7c15fd57808ee982356c4304",
       "category": "ai",
       "source_id": "ai",
@@ -2208,24 +2699,6 @@
       "in_scope": true,
       "theme_ids": [
         "education"
-      ]
-    },
-    {
-      "id": "09468965f3af39cbd574c97a",
-      "category": "ai",
-      "source_id": "mistral",
-      "title": "Mistral 5. Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "publisher": "Mistral 公式",
-      "summary": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
-      "published_at": null,
-      "collected_at": "2026-12-18T00:20:48.398516Z",
-      "provider": "Mistral",
-      "origin_kind": "official",
-      "topic_id": "ai-products",
-      "in_scope": true,
-      "theme_ids": [
-        "models"
       ]
     },
     {
@@ -2439,6 +2912,24 @@
       "in_scope": true,
       "theme_ids": [
         "camera"
+      ]
+    },
+    {
+      "id": "59811d85ac99cbe136a5bd0d",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "強化学習で鍛えたAIは人類の敵になり得る、「報酬ハッキング」の深い闇 - 日経クロステック",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DdHhrLVJhb3F1Z1hPZ1dFV0tqcFV6VWJLTXVYTW8yRTdRVVkxMVdybkRSR3BjSmFfODdpeWM1RE5FSkpQZkVnWDRkTTRQSVZzOTItUnF1VnRLeExBdHUxemtSVnJSYUxmUzVraA?oc=5",
+      "publisher": "日経クロステック",
+      "summary": "強化学習で鍛えたAIは人類の敵になり得る、「報酬ハッキング」の深い闇 日経クロステック",
+      "published_at": "2026-12-17T20:00:00Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
       ]
     },
     {
@@ -2690,6 +3181,24 @@
       ]
     },
     {
+      "id": "bf80eb25cafdac2881441013",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "【デジタル教科書】教科書の形態の最終判断は「学校・教育委員会」を望む声が88.9%（高校教員323名アンケート） - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YdS1pQzAyNTFneGVxTlplR21OSWJLNzZraEhfcFdmMHJIQmF6dElDajdUUEFvZE9LNjNHWHhTRGlVZzlxMi1sMFc3U1RlOUU1QVY4X0hRQUsweGVoblFobU9XZC1DNlp6R0JV?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "【デジタル教科書】教科書の形態の最終判断は「学校・教育委員会」を望む声が88.9%（高校教員323名アンケート） PR TIMES",
+      "published_at": "2026-12-17T02:00:12Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
       "id": "62e3761af84d2c594d288a24",
       "category": "tech",
       "source_id": "tech",
@@ -2862,6 +3371,24 @@
       "collected_at": "2026-12-18T00:20:48.398516Z",
       "provider": null,
       "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
+      "id": "09468965f3af39cbd574c97a",
+      "category": "ai",
+      "source_id": "mistral",
+      "title": "Mistral 5. Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "publisher": "Mistral 公式",
+      "summary": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+      "published_at": "2026-12-17T00:00:00Z",
+      "collected_at": "2026-12-18T00:20:48.398516Z",
+      "provider": "Mistral",
+      "origin_kind": "official",
       "topic_id": "ai-products",
       "in_scope": true,
       "theme_ids": [
@@ -3140,6 +3667,24 @@
       ]
     },
     {
+      "id": "f837c93914d2d930d75a5c7c",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "暑熱対策AIカメラ「カオカラ」、義務化2年目の判定回数が前年の約1.4倍に ― 建設・製造を中心に、全国6,000現場普及へ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jRUJlUWxJUTNsNmVMSlg3OUlEeWZmbEs2UTVjOEM0SEp3Z2l4dHBHSWJyc0w4WU84OUFHYkpMNnpvNGVZX0tWRGZ5LUs0Q0lKZHdNQTJSY1FpbkN0SFFOdy10US1tVlRKci1j?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "暑熱対策AIカメラ「カオカラ」、義務化2年目の判定回数が前年の約1.4倍に ― 建設・製造を中心に、全国6,000現場普及へ PR TIMES",
+      "published_at": "2026-12-16T07:34:38Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
       "id": "cbaeacf199acb87b8db0a517",
       "category": "tech",
       "source_id": "tech",
@@ -3267,6 +3812,22 @@
       "theme_ids": [
         "education"
       ]
+    },
+    {
+      "id": "4d09f5f4a8e604d966b5828c",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "マウスとキーボードの代わりに「声」で操作。OpenAIの新AIツールが変えた社員の働き方 - Business Insider Japan",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMm9GS09aZWZMbE5kRXJYbF9GdW8zelVWaTRPRFY4MjFzdWFLTmFScTd2TkF4czV3cTFWbmc0U29kdmh0NGw0QXFsQlNsZjAxMkloYmlOcW96NG5wRExZVHJ6MTRFeVRwa2NOYkdwTmh5R2U2aVJwQ05vRUVSY1IwZzZSbks?oc=5",
+      "publisher": "Business Insider Japan",
+      "summary": "マウスとキーボードの代わりに「声」で操作。OpenAIの新AIツールが変えた社員の働き方 Business Insider Japan",
+      "published_at": "2026-12-16T01:30:00Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
     },
     {
       "id": "53548a3c7beac5d8e88efeea",
@@ -3804,12 +4365,28 @@
       "id": "150279d64153606ce8a126b3",
       "category": "ai",
       "source_id": "ai",
-      "title": "OpenAI B2B Signals：AI による優位性が広がり始めている - OpenAI",
+      "title": "Enterprise Signals - OpenAI",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtZUZVVlhPOVQ3SGRKS0FTQk5INWtPQU1zeFZaMXZleVN2UXo0WkxXSU5QOU54cUpGNkN3LVNNX2R5M090ZDdIbmx6X0N6ZzlHblpyWUtfQzV0dTNBZnc?oc=5",
       "publisher": "OpenAI",
-      "summary": "OpenAI B2B Signals：AI による優位性が広がり始めている OpenAI",
+      "summary": "Enterprise Signals OpenAI",
       "published_at": "2026-12-15T08:00:00Z",
       "collected_at": "2026-12-19T00:13:09.870733Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "eaa524db6fc862263ef75476",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "加速する AI 利用、広がる企業間格差 - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwaHFVSHltVVNiWU45TEFwX2ZPSVdqaTBYbV9xUlJSXzdXRUFUUE5mdEVtTVFDY2pvODhGSTU3T25EUV9qR3c4UzFOSVlYNjJ1X2VBbFpNbkpOOFN4V0xHNEhocw?oc=5",
+      "publisher": "OpenAI",
+      "summary": "加速する AI 利用、広がる企業間格差 OpenAI",
+      "published_at": "2026-12-15T08:00:00Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
       "provider": null,
       "origin_kind": "media",
       "topic_id": "ai-products",
@@ -4115,6 +4692,24 @@
       "theme_ids": []
     },
     {
+      "id": "849b55708d46cc63a56acad0",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "【二子玉川 蔦屋家電】来店客が最も注目したプロダクトとは？ AIカメラの画像解析と来店客コメントから選ぶ 第7回「蔦屋家電＋ 大賞」を発表 | カルチュア・コンビニエンス・クラブ株式会社のプレスリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aZTdzdGhwaVl6XzJRcXlzdm1wQmdRdlFXQjk2Z3RuSWx0WV9yWHlnVTRqTVBWUVNQTjFiZ3ltTXp6Wk1vejV5UER5M0d2Q3hwR0x1eGQxSGJjMXFsVklXeFpFOENWc2hLbFdz?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "【二子玉川 蔦屋家電】来店客が最も注目したプロダクトとは？ AIカメラの画像解析と来店客コメントから選ぶ 第7回「蔦屋家電＋ 大賞」を発表 | カルチュア・コンビニエンス・クラブ株式会社のプレスリリース PR TIMES",
+      "published_at": "2026-12-15T02:00:02Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
       "id": "02990a9c891633a971c444c1",
       "category": "ai",
       "source_id": "ai",
@@ -4214,6 +4809,24 @@
       "summary": "韓国語教育とAI教育の融合 ― 韓国・大田大学校との国際連携特別授業を実施 ― 北海商科大学",
       "published_at": "2026-12-15T01:04:54Z",
       "collected_at": "2026-12-15T15:20:39.219454Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "d1618a1c75dac95923d6f42c",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "遊んで、集めて、みにつけよう！ 小学生向けクイズ学習アプリ「ミニツクモン コレクション」配信開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qeGljcnM0VGl2WGk1d3JTMUNkQ0ZPNjlHQTF1ZUtTcFY3TDVUT0lfOHIxd1BTOGxydVk1RzF2ejRQMHAyb3JDXy0wb1dIVG1SMFMyVGZUSnBWeGIwZXB6YkI4bDMwMF96WFVr?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "遊んで、集めて、みにつけよう！ 小学生向けクイズ学習アプリ「ミニツクモン コレクション」配信開始 PR TIMES",
+      "published_at": "2026-12-15T01:00:03Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
       "provider": null,
       "origin_kind": "media",
       "topic_id": "parent-ict",
@@ -4558,22 +5171,6 @@
       ]
     },
     {
-      "id": "dab95af79a9d0ae16875e0f0",
-      "category": "ai",
-      "source_id": "ai",
-      "title": "OpenAI 公益インパクトレポート 2026 - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15LWZqSkRGclRDbUlTWEdRNmdhZHdnLVBuNGdKbm9DVGtCeF9UeEVyY0lrUVJFS0dJOUdtSkxHUTZtOEN4S1M1V1pQT3NXVGJRZFE5OUFobFVVbnhpVWZlRXhOSjQ?oc=5",
-      "publisher": "OpenAI",
-      "summary": "OpenAI 公益インパクトレポート 2026 OpenAI",
-      "published_at": "2026-12-14T21:00:00Z",
-      "collected_at": "2026-12-19T00:13:09.870733Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "ai-products",
-      "in_scope": true,
-      "theme_ids": []
-    },
-    {
       "id": "65a7873641b1d9512c17468a",
       "category": "ai",
       "source_id": "openai",
@@ -4764,25 +5361,6 @@
       ]
     },
     {
-      "id": "50bd711c4dadd931e9fd6184",
-      "category": "parenting",
-      "source_id": "parenting",
-      "title": "AIモデルの学習の仕組み「我々には分からない」 米アンソロピックCEO - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMUGdZTjJTOU9mZG1DRko0bWxPdGwzUXpSNXVuaTFHMzZxYVV0VTdMTGRMR1JhanN3RmdOOGdxZzNBY2NLWWRNT0pOTHF6UWVEcXQ3TTJ2NjlNelhYS2tXZdIBZkFVX3lxTE5fOUVLaEFFZFJPSjktX0JONUM0TW9aUTVlY3Fjc2Jhc1NoLVBoZGw1VURxNHNIVmk0b0hZLTVSOGlCaU01RFpaRTIza2s4X3VwZlBSV0tMbjZoWkVOSzNoUnZWTU45Zw?oc=5",
-      "publisher": "BBC",
-      "summary": "AIモデルの学習の仕組み「我々には分からない」 米アンソロピックCEO BBC",
-      "published_at": "2026-12-14T08:40:23Z",
-      "collected_at": "2026-12-15T15:20:39.219454Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "parent-ict",
-      "in_scope": true,
-      "theme_ids": [
-        "models",
-        "education"
-      ]
-    },
-    {
       "id": "dc406def0625944dfb610c7b",
       "category": "ai",
       "source_id": "ai",
@@ -4801,6 +5379,25 @@
       ]
     },
     {
+      "id": "50bd711c4dadd931e9fd6184",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "AIモデルの学習の仕組み「我々には分からない」 米アンソロピックCEO - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMUGdZTjJTOU9mZG1DRko0bWxPdGwzUXpSNXVuaTFHMzZxYVV0VTdMTGRMR1JhanN3RmdOOGdxZzNBY2NLWWRNT0pOTHF6UWVEcXQ3TTJ2NjlNelhYS2tXZdIBZkFVX3lxTE5fOUVLaEFFZFJPSjktX0JONUM0TW9aUTVlY3Fjc2Jhc1NoLVBoZGw1VURxNHNIVmk0b0hZLTVSOGlCaU01RFpaRTIza2s4X3VwZlBSV0tMbjZoWkVOSzNoUnZWTU45Zw?oc=5",
+      "publisher": "BBC",
+      "summary": "AIモデルの学習の仕組み「我々には分からない」 米アンソロピックCEO BBC",
+      "published_at": "2026-12-14T08:00:00Z",
+      "collected_at": "2026-12-15T15:20:39.219454Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "models",
+        "education"
+      ]
+    },
+    {
       "id": "aa621e990a8d3d993cddc4a1",
       "category": "ai",
       "source_id": "ai",
@@ -4810,6 +5407,38 @@
       "summary": "Skydive のご紹介 OpenAI",
       "published_at": "2026-12-14T08:00:00Z",
       "collected_at": "2026-12-16T09:28:07.606822Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "5d8d312a0c69de660f226508",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hb3F5QlFtVUpUZm04UU5hQnJoUUlwS2hmSEoxTzhPSC1vVmJSeG5UN25pRGhFT3Y4clJHb0ZMdG5wOG5wbDdEQUpVczM3QWJsblJSTl93ekhSUWUwdEhqc1FETDFRdTd3VVE?oc=5",
+      "publisher": "ITmedia",
+      "summary": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開 ITmedia",
+      "published_at": "2026-12-14T08:00:00Z",
+      "collected_at": "2026-12-15T15:20:39.219454Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "ef45afe8fe388e84eed81c8d",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "アンソロピックの上場成功を受け、OpenAIは2027年初頭のIPOを視野に入れる - Business Insider Japan",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONkpSYk45Nl9oV2xBeDFsNGhQZXRUZTJYSTdSY3JvVDdMOUt0aVc5YWtHYWtpQUpVRkpqM1FlQ3hxSFFGaFFqeXFiSUUtOFZJZ0MyUF94NFk4Z1pybjBRWGFwLUFJWEpqWnIxZ1Z6WmhOMW5XY2V2c2Z1WmtyZjJKdDI5TTkteXlCS0VV?oc=5",
+      "publisher": "Business Insider Japan",
+      "summary": "アンソロピックの上場成功を受け、OpenAIは2027年初頭のIPOを視野に入れる Business Insider Japan",
+      "published_at": "2026-12-14T08:00:00Z",
+      "collected_at": "2026-12-14T09:26:25.823976Z",
       "provider": null,
       "origin_kind": "media",
       "topic_id": "ai-products",
@@ -5009,22 +5638,6 @@
       "theme_ids": [
         "models"
       ]
-    },
-    {
-      "id": "5d8d312a0c69de660f226508",
-      "category": "ai",
-      "source_id": "ai",
-      "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開 - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hb3F5QlFtVUpUZm04UU5hQnJoUUlwS2hmSEoxTzhPSC1vVmJSeG5UN25pRGhFT3Y4clJHb0ZMdG5wOG5wbDdEQUpVczM3QWJsblJSTl93ekhSUWUwdEhqc1FETDFRdTd3VVE?oc=5",
-      "publisher": "ITmedia",
-      "summary": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開 ITmedia",
-      "published_at": "2026-12-14T02:31:32Z",
-      "collected_at": "2026-12-15T15:20:39.219454Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "ai-products",
-      "in_scope": true,
-      "theme_ids": []
     },
     {
       "id": "c52d3555d167877c1d4af2a2",
@@ -5292,22 +5905,6 @@
       "theme_ids": [
         "models"
       ]
-    },
-    {
-      "id": "ef45afe8fe388e84eed81c8d",
-      "category": "ai",
-      "source_id": "ai",
-      "title": "アンソロピックの上場成功を受け、OpenAIは2027年初頭のIPOを視野に入れる - Business Insider Japan",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONkpSYk45Nl9oV2xBeDFsNGhQZXRUZTJYSTdSY3JvVDdMOUt0aVc5YWtHYWtpQUpVRkpqM1FlQ3hxSFFGaFFqeXFiSUUtOFZJZ0MyUF94NFk4Z1pybjBRWGFwLUFJWEpqWnIxZ1Z6WmhOMW5XY2V2c2Z1WmtyZjJKdDI5TTkteXlCS0VV?oc=5",
-      "publisher": "Business Insider Japan",
-      "summary": "アンソロピックの上場成功を受け、OpenAIは2027年初頭のIPOを視野に入れる Business Insider Japan",
-      "published_at": "2026-12-13T22:15:00Z",
-      "collected_at": "2026-12-14T09:26:25.823976Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "ai-products",
-      "in_scope": true,
-      "theme_ids": []
     },
     {
       "id": "49860f11ece25249acfa411a",
@@ -5660,6 +6257,22 @@
       "theme_ids": []
     },
     {
+      "id": "8364f51199ceb60d24f40805",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "OpenAIとアンソロピックが暗号技術の「弱点を発見」 世界規模のセキュリティ刷新へ - Forbes JAPAN",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiY3FJcjh0VVpyWTloUDNQZFoxZVZEM1BMYnprRk5ST1ZYNFN0VGozV1FrOERtSzRVZU81MzlsVGNDWVBSUnpmY2gySm9ybGFndjdHMnpXOWhYdw?oc=5",
+      "publisher": "Forbes JAPAN",
+      "summary": "OpenAIとアンソロピックが暗号技術の「弱点を発見」 世界規模のセキュリティ刷新へ Forbes JAPAN",
+      "published_at": "2026-12-12T08:00:00Z",
+      "collected_at": "2026-12-13T09:01:39.179893Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
       "id": "d1e3c1c59bdf4a7fb354089a",
       "category": "ai",
       "source_id": "ai",
@@ -5696,22 +6309,6 @@
       "theme_ids": [
         "camera"
       ]
-    },
-    {
-      "id": "8364f51199ceb60d24f40805",
-      "category": "ai",
-      "source_id": "ai",
-      "title": "OpenAIとアンソロピックが暗号技術の「弱点を発見」 世界規模のセキュリティ刷新へ - Forbes JAPAN",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiY3FJcjh0VVpyWTloUDNQZFoxZVZEM1BMYnprRk5ST1ZYNFN0VGozV1FrOERtSzRVZU81MzlsVGNDWVBSUnpmY2gySm9ybGFndjdHMnpXOWhYdw?oc=5",
-      "publisher": "Forbes JAPAN",
-      "summary": "OpenAIとアンソロピックが暗号技術の「弱点を発見」 世界規模のセキュリティ刷新へ Forbes JAPAN",
-      "published_at": "2026-12-12T04:30:00Z",
-      "collected_at": "2026-12-13T09:01:39.179893Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "ai-products",
-      "in_scope": true,
-      "theme_ids": []
     },
     {
       "id": "5c95038ad6ff3f55c0bb47b6",
@@ -6157,10 +6754,10 @@
       "id": "50ca805a27edb49edb32da33",
       "category": "parenting",
       "source_id": "parenting",
-      "title": "Googleの「AI学習オフ」はチェックを外すだけじゃ終わらない。あわせて見直したい2つの設定 - ライフハッカー",
+      "title": "Googleの「AI学習オフ」はチェックを外すだけじゃ終わらない。あわせて見直したい2つの設定 - ライフハッカー・ジャパン",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUjFfanktNk9WOFZNR1ZvUFo2RktaakJYV2NybVE5bElBeklfRnQ3NUM0RGMtM3RSMDQ5eGw3WnRaSG9pY0RqY1U1U1RUVFNmUUJvUm5ETThsQVp6c1M2RXMtZmNaeHgwNGhoUmRUblNBc3pqcFZKYjBqWlVlVlNCbEl6VnM1UHdvSnZkZU9IeDlGbjA0b1R5Ng?oc=5",
-      "publisher": "ライフハッカー",
-      "summary": "Googleの「AI学習オフ」はチェックを外すだけじゃ終わらない。あわせて見直したい2つの設定 ライフハッカー",
+      "publisher": "ライフハッカー・ジャパン",
+      "summary": "Googleの「AI学習オフ」はチェックを外すだけじゃ終わらない。あわせて見直したい2つの設定 ライフハッカー・ジャパン",
       "published_at": "2026-12-11T08:00:00Z",
       "collected_at": "2026-12-11T10:50:18.530938Z",
       "provider": null,
@@ -6271,6 +6868,24 @@
       "summary": "堀江貴文氏×ホリエモンAI学校×TRIPORT対談セミナー／当社の助成金アドバイザーが登壇 PR TIMES",
       "published_at": "2026-12-11T08:00:00Z",
       "collected_at": "2026-12-22T02:36:13.244393Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "b8aad4b321af13ffec3f4b52",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "学習塾向け「塾AI」提供開始 答えを渡さず、ヒントで考えさせるAIを生徒用88種・先生用32種のアプリで - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmajBobXA4cWRZVUtzZlpQRGVvUlE3ZHIwTFI2X09QVWppd0JXbDNmaTlwdkJrZkNKNzREVEozakJzcE44eHVMWUpPbzZCZ1FxemEyU1U1T3FoWnNWSFpTRU5EMjRubVFHdlhn?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "学習塾向け「塾AI」提供開始 答えを渡さず、ヒントで考えさせるAIを生徒用88種・先生用32種のアプリで PR TIMES",
+      "published_at": "2026-12-11T08:00:00Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
       "provider": null,
       "origin_kind": "media",
       "topic_id": "parent-ict",
@@ -6795,22 +7410,6 @@
       ]
     },
     {
-      "id": "a6e06c1a1679bcb4fa33a30f",
-      "category": "parenting",
-      "source_id": "parenting",
-      "title": "デジタルの力で教員の働き方改革を加速！～全国最大規模の「次世代校務DXプロジェクト」に全区市町村が参画|12月 - 東京都教育委員会",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDWEhqWlVNRTlRWXQ5TFFYOFFudWRlbm9ob1hqTEdxdkNFdC1nWFRqU19rY2pqMWFHRzlNYlVsLTFtd1NwVmVIaHBUb1dKXzR5N1ZkX3JzQk1TWnNiZEJxZDRiRWRJWjA2ZjJvNWpOS2FRWVlyNy1QY0dadDBDZw?oc=5",
-      "publisher": "東京都教育委員会",
-      "summary": "デジタルの力で教員の働き方改革を加速！～全国最大規模の「次世代校務DXプロジェクト」に全区市町村が参画|12月 東京都教育委員会",
-      "published_at": "2026-12-10T08:12:05Z",
-      "collected_at": "2026-12-12T10:55:34.182842Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": null,
-      "in_scope": false,
-      "theme_ids": []
-    },
-    {
       "id": "8070a0316a89afd666b6f801",
       "category": "parenting",
       "source_id": "parenting",
@@ -6827,6 +7426,22 @@
       "theme_ids": [
         "education"
       ]
+    },
+    {
+      "id": "a6e06c1a1679bcb4fa33a30f",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "デジタルの力で教員の働き方改革を加速！～全国最大規模の「次世代校務DXプロジェクト」に全区市町村が参画|12月 - 東京都教育委員会",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDWEhqWlVNRTlRWXQ5TFFYOFFudWRlbm9ob1hqTEdxdkNFdC1nWFRqU19rY2pqMWFHRzlNYlVsLTFtd1NwVmVIaHBUb1dKXzR5N1ZkX3JzQk1TWnNiZEJxZDRiRWRJWjA2ZjJvNWpOS2FRWVlyNy1QY0dadDBDZw?oc=5",
+      "publisher": "東京都教育委員会",
+      "summary": "デジタルの力で教員の働き方改革を加速！～全国最大規模の「次世代校務DXプロジェクト」に全区市町村が参画|12月 東京都教育委員会",
+      "published_at": "2026-12-10T08:00:00Z",
+      "collected_at": "2026-12-12T10:55:34.182842Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": null,
+      "in_scope": false,
+      "theme_ids": []
     },
     {
       "id": "849afe22a6bc6b872613a876",
@@ -6851,10 +7466,10 @@
       "id": "f93c6eae9ac08108f207b914",
       "category": "ai",
       "source_id": "ai",
-      "title": "仕事から家族旅行のしおりまで。Gemini Notebookで広がる情報共有の新スタイル - ライフハッカー",
+      "title": "仕事から家族旅行のしおりまで。Gemini Notebookで広がる情報共有の新スタイル - ライフハッカー・ジャパン",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdWpWd1E5STE4RHBZT3RxUWlDV3BIVS03TWktamY2UTJEMTN2MGdBT3FvM05IUm5faXJsSTdjdnlVbWlkSzhlbG5ValFzREtZa1J6NmN6NFo1YWxtdVY4RHQ1RERWeFFtZllaaml3emNIUUJ4SnViVEZxc0J6bzhQZ1FPd2VnMHlaMmJGSS1PT1NoOVNuMDA1d25iaw?oc=5",
-      "publisher": "ライフハッカー",
-      "summary": "仕事から家族旅行のしおりまで。Gemini Notebookで広がる情報共有の新スタイル ライフハッカー",
+      "publisher": "ライフハッカー・ジャパン",
+      "summary": "仕事から家族旅行のしおりまで。Gemini Notebookで広がる情報共有の新スタイル ライフハッカー・ジャパン",
       "published_at": "2026-12-10T08:00:00Z",
       "collected_at": "2026-12-11T10:50:18.530938Z",
       "provider": null,
@@ -7127,6 +7742,24 @@
       "in_scope": true,
       "theme_ids": [
         "education"
+      ]
+    },
+    {
+      "id": "9a00adc0cd77deca4fa44ec8",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "人とテクノロジーの連携により、警備業務の高度化と警備品質の向上へ 警備ロボット・AIカメラを活用した新警備体制を導入 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qVXdjR1ZXZ0w2MXVSMUNyTl9QLXZ6UWw1SktBQW1GVjRfNnNXMGJNZTNkZHdzVkpVTTkyalBxcXd3TFUtVFQyeGNjVkd0UnZQVE02RXF5SDkwSkNNODRWbWxDYlVPckVDNl9J?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "人とテクノロジーの連携により、警備業務の高度化と警備品質の向上へ 警備ロボット・AIカメラを活用した新警備体制を導入 PR TIMES",
+      "published_at": "2026-12-10T08:00:00Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
       ]
     },
     {
@@ -8872,6 +9505,42 @@
       "summary": "【総合型選抜・学校推薦型選抜にAIエージェント】推薦入試専門塾EQAOが試験テスト完了！24時間365日の問い合わせ支援、約2,000本のコラム・2200件の指導ノウハウを活用、AONAVIへ展開予定 PR TIMES",
       "published_at": "2026-12-08T08:00:00Z",
       "collected_at": "2026-12-22T02:36:13.244393Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-care",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "e36f32c355638ab156e5524c",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "【AI×英語学習の実態調査】英語を使う有職者の約8割がAIを活用。それでも「会議でのとっさの発言」には人の力が必要 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YUmdlSDFLYzU3UnAtX1hDbWNwd3FIcDV0VnNGbGthcE1SUWpPUWNMcVdERmJOLVcwakx1RXhtRHBOOWlHZmhsSlFTM0NURFJBYjgzbDItMUJya0dQWGRxbm55LWEtUnRmLThR?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "【AI×英語学習の実態調査】英語を使う有職者の約8割がAIを活用。それでも「会議でのとっさの発言」には人の力が必要 PR TIMES",
+      "published_at": "2026-12-08T08:00:00Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "a9a38e223400dd815d0942df",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "【次世代IT人材の挑戦を応援】ネイティブキャンプ、「アプリコンペ2026」をサポート 学生たちのグローバルな活躍を英語学習で後押し - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CRThRNFNsTFJpaWg3RFNyQ3J1eWF0N01zWDBEeWxMSF9KQXZoZ2Y3ZU1mblhEd2xETWFOcVk1a3NGQy1CUkZzS0oxdG45M1Y3ZWhDTHowSF83dy1mbmswZEs3bjhTbGhpbWZJ?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "【次世代IT人材の挑戦を応援】ネイティブキャンプ、「アプリコンペ2026」をサポート 学生たちのグローバルな活躍を英語学習で後押し PR TIMES",
+      "published_at": "2026-12-08T08:00:00Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
       "provider": null,
       "origin_kind": "media",
       "topic_id": "parent-care",
@@ -12100,6 +12769,24 @@
       "in_scope": true,
       "theme_ids": [
         "education"
+      ]
+    },
+    {
+      "id": "038ae6578884ad70811f98e2",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "1.45µm LOFIC画素を採用したセキュリティカメラ用4K対応イメージセンサー「IMX908」の量産出荷を開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhSFJpOVlQUFlSX3htWkJDVmhJejRzTFNDZ3dKeWpPeExlc21jRzlZZUJtVXRqaWd0TUY5V2oxSG53bXJyWWhQZXdybDkyQ2kwNy1lY1ZmcGp1M0ZONVdhdzhLOUNNY0VXeWdv?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "1.45µm LOFIC画素を採用したセキュリティカメラ用4K対応イメージセンサー「IMX908」の量産出荷を開始 PR TIMES",
+      "published_at": "2026-12-03T08:00:00Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-security",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
       ]
     },
     {
@@ -17420,6 +18107,24 @@
       "in_scope": true,
       "theme_ids": [
         "education"
+      ]
+    },
+    {
+      "id": "0ba315d64190d6d34bdb6f14",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "【本日11月26日午前10時公開】耳元のボタンひとつで、目の前の景色を撮影。イヤホン×カメラ×AI「JS-12 PRO」第2弾、CAMPFIREで支援受付開始！ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xVWl3TVJ6R2trcnJIdGplcU9HbDlraVF2d0ZEa2s1Q3hXdGwwZFNYYmlCWWxsNHdZY1BNQzlfTllIX09JWGdib0htRTQyOERoSTFvaURwaURPZEZKcGVVODdJbENiUkhrQnNZ?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "【本日11月26日午前10時公開】耳元のボタンひとつで、目の前の景色を撮影。イヤホン×カメラ×AI「JS-12 PRO」第2弾、CAMPFIREで支援受付開始！ PR TIMES",
+      "published_at": "2026-11-26T08:00:00Z",
+      "collected_at": "2026-12-23T01:10:37.046954Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
       ]
     },
     {
@@ -63444,7 +64149,7 @@
       "id": "b407832c24654340eaea0384",
       "category": "ai",
       "source_id": "mistral",
-      "title": "Mistral BlogMistral 5. Nano and FlashIntroducing Mistral Crash Dynamics.Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decodingContent authenticity and detection tools for generative AI transparencyGLM-5.4 is now available on Mistral Cloud, on day zero.Voxtral Transcribe 3: Under the hood.Introducing Mistral Multimodal EmbedLe Chonk brings the brains. Studio puts it to work.Le Chonk: Built for Coders, Trusted by Defenders.Mistral Advances AI for Engineering with NVIDIAVoxtral 3Introducing TimestralIntroducing Mistral Large 4Hallo, Deutschland!Mistral and Mozilla are bringing open, private and multilingual AI to your web browserCloudera and Mistral Partner to Bring Specialized, Sovereign Intelligence to Enterprise DataModernizing complex legacy code with AI agents.Mistral raises €3B to make sovereign, open-weight AI the technology frontierMistral x HUMAIN Agentic Search. More accurate and efficient results from your AI systems.In-region inference, open models, and new European infrastructure for sovereign AI.Introducing Shieldstral.Your Prompts and Skills need a system of record.Introducing Robostral Navigate Leanstral 1.5: Proof Abundance for AllBringing more control over your connectorsIntroducing Mistral OCR 4AI Now Summit 2026Vibe gets to work.Introducing Search ToolkitIntroducing physics AI at Mistral: the foundation for engineering acceleration.Physics AI research that’s shaping the industry.Emmi joins Mistral to accelerate the AI-native industryRemote agents in Vibe. Powered by Mistral Medium 3.5.Connect the dots: Build with built-in and custom MCPs in StudioWorkflows for work that runs the businessSpeaking of VoxtralIntroducing ForgeIntroducing Mistral Small 4Mistral partners with NVIDIA to accelerate open frontier modelsLeanstral: Open-Source foundation for trustworthy vibe-codingRails testing on autopilot: Building an agent that writes what developers won'tVoxtral transcribes at the speed of sound.Terminally online Mistral Vibe.Heaps do lie: debugging a memory leak in vLLM.Introducing Mistral OCR 3Introducing: Devstral 2 and Mistral Vibe CLI.Introducing Mistral 3Mistral - KI für DeutschlandIntroducing Mistral Studio. Mistral raises 1.7B€ to accelerate technological progress with AIMake Memory work for you.Le Chat. Custom MCP connectors. Memories.Unlocking the potential of vision language models on satellite imagery through fine-tuningAnnouncing Codestral 25.08 and the Complete Mistral Coding Stack for EnterpriseOur contribution to a global environmental standard for AILe Chat dives deep.VoxtralUpgrading agentic coding capabilities with the new Devstral modelsAnnouncing AI for CitizensMistral ComputeMagistralIntroducing Mistral CodeCodestral EmbedBuild AI agents with the Mistral Agents APIDevstralIntroducing Le Chat EnterpriseMedium is the new large.Evaluating RAG with LLM as a JudgeMistral Small 3.1Mistral OCREmpowering product development with an agentic workflowMistral SabaThe all new le Chat: Your AI assistant for life and workMistral Small 3Purr-fectly informedCodestral 25.01Mistral has entered the chatPixtral LargeMistral Batch APIMistral Moderation APIUn Ministral, des MinistrauxAI in abundanceAnnouncing Pixtral 12BBuild, tweak, repeat[Deprecated] Large EnoughMistral NeMoMathΣtralCodestral MambaMy Tailor is MistralMistral Fine-tuning HackathonCodestralThe Mistral Non-Production LicenseCheaper, Better, Faster, Stronger[Deprecated] Au LargeLe ChatMixtral of expertsLa PlateformeMistral 7BBringing open AI models to the frontier",
+      "title": "Mistral BlogMistral Discovery: Frontier AI in the hands of scientistsMistral 5. Nano and FlashIntroducing Mistral Crash Dynamics.Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decodingContent authenticity and detection tools for generative AI transparencyGLM-5.4 is now available on Mistral Cloud, on day zero.Voxtral Transcribe 3: Under the hood.Introducing Mistral Multimodal EmbedLe Chonk brings the brains. Studio puts it to work.Le Chonk: Built for Coders, Trusted by Defenders.Mistral Advances AI for Engineering with NVIDIAVoxtral 3Introducing TimestralIntroducing Mistral Large 4Hallo, Deutschland!Mistral and Mozilla are bringing open, private and multilingual AI to your web browserCloudera and Mistral Partner to Bring Specialized, Sovereign Intelligence to Enterprise DataModernizing complex legacy code with AI agents.Mistral raises €3B to make sovereign, open-weight AI the technology frontierMistral x HUMAIN Agentic Search. More accurate and efficient results from your AI systems.In-region inference, open models, and new European infrastructure for sovereign AI.Introducing Shieldstral.Your Prompts and Skills need a system of record.Introducing Robostral Navigate Leanstral 1.5: Proof Abundance for AllBringing more control over your connectorsIntroducing Mistral OCR 4AI Now Summit 2026Vibe gets to work.Introducing Search ToolkitIntroducing physics AI at Mistral: the foundation for engineering acceleration.Physics AI research that’s shaping the industry.Emmi joins Mistral to accelerate the AI-native industryRemote agents in Vibe. Powered by Mistral Medium 3.5.Connect the dots: Build with built-in and custom MCPs in StudioWorkflows for work that runs the businessSpeaking of VoxtralIntroducing ForgeIntroducing Mistral Small 4Mistral partners with NVIDIA to accelerate open frontier modelsLeanstral: Open-Source foundation for trustworthy vibe-codingRails testing on autopilot: Building an agent that writes what developers won'tVoxtral transcribes at the speed of sound.Terminally online Mistral Vibe.Heaps do lie: debugging a memory leak in vLLM.Introducing Mistral OCR 3Introducing: Devstral 2 and Mistral Vibe CLI.Introducing Mistral 3Mistral - KI für DeutschlandIntroducing Mistral Studio. Mistral raises 1.7B€ to accelerate technological progress with AIMake Memory work for you.Le Chat. Custom MCP connectors. Memories.Unlocking the potential of vision language models on satellite imagery through fine-tuningAnnouncing Codestral 25.08 and the Complete Mistral Coding Stack for EnterpriseOur contribution to a global environmental standard for AILe Chat dives deep.VoxtralUpgrading agentic coding capabilities with the new Devstral modelsAnnouncing AI for CitizensMistral ComputeMagistralIntroducing Mistral CodeCodestral EmbedBuild AI agents with the Mistral Agents APIDevstralIntroducing Le Chat EnterpriseMedium is the new large.Evaluating RAG with LLM as a JudgeMistral Small 3.1Mistral OCREmpowering product development with an agentic workflowMistral SabaThe all new le Chat: Your AI assistant for life and workMistral Small 3Purr-fectly informedCodestral 25.01Mistral has entered the chatPixtral LargeMistral Batch APIMistral Moderation APIUn Ministral, des MinistrauxAI in abundanceAnnouncing Pixtral 12BBuild, tweak, repeat[Deprecated] Large EnoughMistral NeMoMathΣtralCodestral MambaMy Tailor is MistralMistral Fine-tuning HackathonCodestralThe Mistral Non-Production LicenseCheaper, Better, Faster, Stronger[Deprecated] Au LargeLe ChatMixtral of expertsLa PlateformeMistral 7BBringing open AI models to the frontier",
       "url": "https://mistral.ai/news/rss",
       "publisher": "Mistral 公式",
       "summary": "",
@@ -76394,20 +77099,20 @@
       "kind": "weekly",
       "period_start": "2026-12-21",
       "period_end": "2026-12-27",
-      "generated_at": "2026-12-22T11:36:21.285512+09:00",
+      "generated_at": "2026-12-23T10:10:45.126274+09:00",
       "is_complete": false,
-      "article_count": 29,
+      "article_count": 52,
       "category_counts": {
-        "tech": 7,
-        "parenting": 5,
-        "ai": 17
+        "parenting": 11,
+        "tech": 15,
+        "ai": 26
       },
-      "overview": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. ／ In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems… ／ To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.",
+      "overview": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT… ／ At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving… ／ OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to…",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-22T02:36:20.748861+00:00",
+        "attempted_at": "2026-12-23T01:10:44.575537+00:00",
         "model": null,
         "mode": "extractive",
         "new_reviews": 3,
@@ -76450,7 +77155,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-22T02:36:20.748861+00:00"
+        "last_success_at": "2026-12-23T01:10:44.575537+00:00"
       },
       "genre_briefs": [
         {
@@ -76458,28 +77163,12 @@
           "label": "生成AI",
           "stories": [
             {
-              "article_id": "a83a833299fa466049dc8c92",
+              "article_id": "ecc05746cd01bb2ee3a48534",
               "category": "ai",
-              "headline": "Introducing OpenAI Voyager",
-              "summary": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier.",
+              "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+              "summary": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/voyager/",
-              "source_label": "OpenAI 公式（本文の自動抜粋）",
-              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "OpenAI",
-              "origin_kind": "official",
-              "tags": [],
-              "review_method": "extractive",
-              "generated_at": "2026-12-22T02:36:20.748861+00:00",
-              "published_at": "2026-12-21T14:00:00Z"
-            },
-            {
-              "article_id": "a2927e7103aaf8e5979873b0",
-              "category": "ai",
-              "headline": "GPT-Ada helps physicists make progress on decades-old problems",
-              "summary": "In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems…",
-              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/gpt-ada-physics/",
+              "source_url": "https://openai.com/index/chatgpt-financial-services-updates/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
@@ -76488,24 +77177,40 @@
                 "models"
               ],
               "review_method": "extractive",
-              "generated_at": "2026-12-22T02:36:20.748861+00:00",
-              "published_at": "2026-12-21T06:00:00Z"
+              "generated_at": "2026-12-23T01:10:44.575537+00:00",
+              "published_at": "2026-12-22T19:00:00Z"
             },
             {
-              "article_id": "b47e9dcdc5884dc1150e7947",
+              "article_id": "2caba0bb1bc82cfa9345eb31",
               "category": "ai",
-              "headline": "The next generation of game development",
-              "summary": "To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.",
+              "headline": "An update on OpenAI’s approach to safety cases",
+              "summary": "At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/next-generation-game-development/",
+              "source_url": "https://openai.com/index/openai-safety-cases-update/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
               "tags": [],
               "review_method": "extractive",
-              "generated_at": "2026-12-22T02:36:20.748861+00:00",
-              "published_at": "2026-12-21T05:44:00Z"
+              "generated_at": "2026-12-23T01:10:44.575537+00:00",
+              "published_at": "2026-12-22T12:00:00Z"
+            },
+            {
+              "article_id": "29df7fe5ffbfecbee8f4b267",
+              "category": "ai",
+              "headline": "Opening an OpenAI Office in Canada",
+              "summary": "OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "OpenAI",
+              "origin_kind": "official",
+              "tags": [],
+              "review_method": "extractive",
+              "generated_at": "2026-12-23T01:10:44.575537+00:00",
+              "published_at": "2026-12-22T00:00:00Z"
             }
           ]
         }
@@ -76519,21 +77224,28 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 12,
-          "publisher_count": 6,
-          "summary": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems… To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.",
+          "count": 19,
+          "publisher_count": 10,
+          "summary": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT… At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving… OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to…",
           "evidence_ids": [
-            "a42fb0eb0e7e1ceb38dfcb9c",
-            "883c3258b811f1d20b9599ac",
-            "70291cfd4a6f9510ca61fac6"
+            "ecc05746cd01bb2ee3a48534",
+            "476ed761ffd952e519e70b59",
+            "a42fb0eb0e7e1ceb38dfcb9c"
           ],
           "article_ids": [
+            "ecc05746cd01bb2ee3a48534",
+            "2caba0bb1bc82cfa9345eb31",
+            "476ed761ffd952e519e70b59",
             "a42fb0eb0e7e1ceb38dfcb9c",
+            "e07242329e631e06515929d0",
+            "29df7fe5ffbfecbee8f4b267",
             "883c3258b811f1d20b9599ac",
             "70291cfd4a6f9510ca61fac6",
+            "3887cece03cd52110b47ce48",
             "a83a833299fa466049dc8c92",
             "a2927e7103aaf8e5979873b0",
             "b47e9dcdc5884dc1150e7947",
+            "775ca015bc6ea40052353f68",
             "7d7dd754cfb253ab4f6cae3a",
             "0783f374f7cfd2bf3a0541b8",
             "92a5973c8edde63dc935d0c0",
@@ -76549,21 +77261,29 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 7,
-          "publisher_count": 7,
+          "count": 15,
+          "publisher_count": 12,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "8d4565522042de7fe44f55aa",
-            "0cc52c26ababbcabc19c0068",
-            "ccc9dbc210e35c7d0e1c83a1"
+            "789c5d770cd6d9aa5cdaff34",
+            "148cd4764c493673227c42cc",
+            "9d2d08bff08d808631ac8ca4"
           ],
           "article_ids": [
-            "8d4565522042de7fe44f55aa",
+            "789c5d770cd6d9aa5cdaff34",
+            "148cd4764c493673227c42cc",
+            "9d2d08bff08d808631ac8ca4",
+            "8318de278b8b98f4a204161b",
+            "1aec6f8190fe79908e6ba5d7",
+            "3600327f77ac8e5b4454aa07",
+            "aa2701c9264cc1eb5707b31d",
             "0cc52c26ababbcabc19c0068",
+            "7b4c612fdf383ae00dd7d228",
             "ccc9dbc210e35c7d0e1c83a1",
             "4a8908afa1cdb867477b4073",
             "e90fe2e9525c05b432bd30b8",
             "ab7e392167818a80750f6e2f",
+            "21260e35e7a05132d05326af",
             "5f1cdfd4b89eb6fb3607fd37"
           ]
         },
@@ -76574,16 +77294,22 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 4,
-          "publisher_count": 4,
+          "count": 10,
+          "publisher_count": 9,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "2c7254d6f6e541b47113a4c5",
-            "fdf75aa7f2bafba7cbb10eb1",
-            "60bd499ee9d910c3aa204d62"
+            "f96233a4ebd2cbdb8e72f4ca",
+            "f42760e1efdad9ad83ccdb8a",
+            "5260c51f390b56c0c7f66353"
           ],
           "article_ids": [
+            "f96233a4ebd2cbdb8e72f4ca",
+            "f42760e1efdad9ad83ccdb8a",
+            "5260c51f390b56c0c7f66353",
+            "ebea647a5d46bdbd184458f5",
             "2c7254d6f6e541b47113a4c5",
+            "c7d161c7fc1514460ab3b68e",
+            "7f878e09009a35bfa1513af3",
             "fdf75aa7f2bafba7cbb10eb1",
             "60bd499ee9d910c3aa204d62",
             "21a9f39f23a0cd08c2aee2c1"
@@ -76604,15 +77330,16 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 4,
-          "publisher_count": 3,
+          "count": 5,
+          "publisher_count": 4,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
+            "d9ceaa753a5df8397e757f1e",
             "f372cdce9f850d431b77a6ab",
-            "5d066a2c8c1055e7669c7d4b",
-            "dd108b7572b5afd72837688b"
+            "5d066a2c8c1055e7669c7d4b"
           ],
           "article_ids": [
+            "d9ceaa753a5df8397e757f1e",
             "f372cdce9f850d431b77a6ab",
             "9457c2eb888cfec60e9129a0",
             "5d066a2c8c1055e7669c7d4b",
@@ -76635,13 +77362,15 @@
           ],
           "insight": "AIの利用検討では、機能の評価とあわせて入力データや生成物の扱いを確認する必要がある。",
           "question": "子どもや家族の情報を扱うなら、保存範囲と同意の設計を先に検討したい。",
-          "count": 1,
-          "publisher_count": 1,
+          "count": 2,
+          "publisher_count": 2,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
+            "60ae1164f2f6cd35c965cf58",
             "720e0f9ccbbc9de5a13f4a3c"
           ],
           "article_ids": [
+            "60ae1164f2f6cd35c965cf58",
             "720e0f9ccbbc9de5a13f4a3c"
           ]
         }
@@ -76652,31 +77381,52 @@
           "category": "ai",
           "label": "生成AI：本文からの簡易まとめ",
           "required_ids": [
-            "a83a833299fa466049dc8c92",
-            "a2927e7103aaf8e5979873b0",
-            "b47e9dcdc5884dc1150e7947"
+            "ecc05746cd01bb2ee3a48534",
+            "2caba0bb1bc82cfa9345eb31",
+            "29df7fe5ffbfecbee8f4b267"
           ],
-          "observation": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. ／ In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems… ／ To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.",
+          "observation": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT… ／ At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving… ／ OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to…",
           "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
           "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
           "review_method": "extractive",
           "evidence_ids": [
-            "a83a833299fa466049dc8c92",
-            "a2927e7103aaf8e5979873b0",
-            "b47e9dcdc5884dc1150e7947"
+            "ecc05746cd01bb2ee3a48534",
+            "2caba0bb1bc82cfa9345eb31",
+            "29df7fe5ffbfecbee8f4b267"
           ]
         }
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
-        "8d4565522042de7fe44f55aa",
+        "f96233a4ebd2cbdb8e72f4ca",
+        "789c5d770cd6d9aa5cdaff34",
+        "ecc05746cd01bb2ee3a48534",
+        "f42760e1efdad9ad83ccdb8a",
+        "148cd4764c493673227c42cc",
+        "2caba0bb1bc82cfa9345eb31",
+        "5260c51f390b56c0c7f66353",
+        "9d2d08bff08d808631ac8ca4",
+        "476ed761ffd952e519e70b59",
+        "8318de278b8b98f4a204161b",
+        "ebea647a5d46bdbd184458f5",
+        "1aec6f8190fe79908e6ba5d7",
+        "3600327f77ac8e5b4454aa07",
+        "aa2701c9264cc1eb5707b31d",
         "2c7254d6f6e541b47113a4c5",
+        "d9ceaa753a5df8397e757f1e",
+        "c7d161c7fc1514460ab3b68e",
         "a42fb0eb0e7e1ceb38dfcb9c",
         "0cc52c26ababbcabc19c0068",
+        "60ae1164f2f6cd35c965cf58",
+        "7f878e09009a35bfa1513af3",
+        "7b4c612fdf383ae00dd7d228",
+        "e07242329e631e06515929d0",
+        "29df7fe5ffbfecbee8f4b267",
         "f372cdce9f850d431b77a6ab",
         "883c3258b811f1d20b9599ac",
         "70291cfd4a6f9510ca61fac6",
         "fdf75aa7f2bafba7cbb10eb1",
+        "3887cece03cd52110b47ce48",
         "a83a833299fa466049dc8c92",
         "ccc9dbc210e35c7d0e1c83a1",
         "4a8908afa1cdb867477b4073",
@@ -76685,6 +77435,7 @@
         "a2927e7103aaf8e5979873b0",
         "e38a2a662c101c5a56a6baeb",
         "b47e9dcdc5884dc1150e7947",
+        "775ca015bc6ea40052353f68",
         "7d7dd754cfb253ab4f6cae3a",
         "720e0f9ccbbc9de5a13f4a3c",
         "9457c2eb888cfec60e9129a0",
@@ -76697,6 +77448,7 @@
         "e63765d7ddc09f642723bac9",
         "3ea03a0738ce457e89a42262",
         "d3c2c744eec0fefd892ada9a",
+        "21260e35e7a05132d05326af",
         "5f1cdfd4b89eb6fb3607fd37"
       ]
     },
@@ -76705,20 +77457,20 @@
       "kind": "weekly",
       "period_start": "2026-12-14",
       "period_end": "2026-12-20",
-      "generated_at": "2026-12-22T11:36:21.285512+09:00",
+      "generated_at": "2026-12-23T10:10:45.126274+09:00",
       "is_complete": true,
-      "article_count": 204,
+      "article_count": 212,
       "category_counts": {
-        "ai": 94,
-        "tech": 52,
-        "parenting": 58
+        "ai": 97,
+        "tech": 54,
+        "parenting": 61
       },
       "overview": "Today, we build on that work by sharing investigations on the most impactful decisions agents make during the research process, how human researchers oversee them,… ／ To give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that allows ChatGPT to answer… ／ A new voice model that can listen, speak, and see—all at the same time We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet,… NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 ／ Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-22T02:36:20.748861+00:00",
+        "attempted_at": "2026-12-23T01:10:44.575537+00:00",
         "model": null,
         "mode": "extractive",
         "new_reviews": 3,
@@ -76761,7 +77513,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-22T02:36:20.748861+00:00"
+        "last_success_at": "2026-12-23T01:10:44.575537+00:00"
       },
       "genre_briefs": [
         {
@@ -76899,8 +77651,8 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 71,
-          "publisher_count": 22,
+          "count": 74,
+          "publisher_count": 23,
           "summary": "To give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that allows ChatGPT to answer… A new voice model that can listen, speak, and see—all at the same time We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet,…",
           "evidence_ids": [
             "6492609226d80aa2496db2b3",
@@ -76924,6 +77676,7 @@
             "494e9b04435cf351a55ca36e",
             "86a627a0166befdd4b44d541",
             "08e1f0c1c2823173a049922c",
+            "dab95af79a9d0ae16875e0f0",
             "7c15fd57808ee982356c4304",
             "aa43de7b8bca990c3e44fdfa",
             "33c93ab6e5174d42bc450532",
@@ -76935,9 +77688,11 @@
             "0e65a1f4bf74628d17c21176",
             "8afaeda46a26aac7a6266c1a",
             "3ad9c58281ba2aa72f705105",
+            "09468965f3af39cbd574c97a",
             "a11d94a7e345e500fd1bc55c",
             "404480eb50624866c6e6802e",
             "78a63cb449062984e8888211",
+            "4d09f5f4a8e604d966b5828c",
             "ea437e5b6dd50970aaa01a07",
             "a0c31d98aee3d8f8f8fb02b0",
             "2f1abae3bd91d8f27d751687",
@@ -76951,6 +77706,7 @@
             "0f95773f862ea050143c185f",
             "5ffe700f4b38594738b0db34",
             "150279d64153606ce8a126b3",
+            "eaa524db6fc862263ef75476",
             "4533902554ba046448d61365",
             "560746cafab364529e5f2eff",
             "14d5b595a5c19cc0bcc4417a",
@@ -76965,7 +77721,6 @@
             "1997520b32712f101c230ba0",
             "3aa69c63b591263ebdaa56a4",
             "f79c6b03a007a27958b42c34",
-            "dab95af79a9d0ae16875e0f0",
             "65a7873641b1d9512c17468a",
             "e7a684a4b277d399c3d303c9",
             "e4eb3ffb6486c8022b6685ad",
@@ -76973,12 +77728,12 @@
             "2a671917e641f5c12a29e3e0",
             "dc406def0625944dfb610c7b",
             "aa621e990a8d3d993cddc4a1",
+            "5d8d312a0c69de660f226508",
+            "ef45afe8fe388e84eed81c8d",
             "f71e1e943f68424b9419e980",
             "698c71ceaf413ee2c87d99cb",
-            "5d8d312a0c69de660f226508",
             "85922f7ae674d3f70532a82e",
-            "642ec75d0e62ad2638df40e1",
-            "ef45afe8fe388e84eed81c8d"
+            "642ec75d0e62ad2638df40e1"
           ]
         },
         {
@@ -76988,7 +77743,7 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 51,
+          "count": 53,
           "publisher_count": 33,
           "summary": "NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem…",
           "evidence_ids": [
@@ -77016,6 +77771,7 @@
             "2c238f80575797f5624d2e4d",
             "3f998c430e2aa4a86ab1fca3",
             "9213ef1652f492ee16a5b08e",
+            "f837c93914d2d930d75a5c7c",
             "cbaeacf199acb87b8db0a517",
             "6e6b02c1f94ebaffce5b4ede",
             "53548a3c7beac5d8e88efeea",
@@ -77030,6 +77786,7 @@
             "f3dabbd03a8b0c0b1b2302ad",
             "bcfc8ed464a9e995d88d8310",
             "e70233deebb11de0c715543c",
+            "849b55708d46cc63a56acad0",
             "56cdf89f156bb3c4db676cb3",
             "648cd363d0a2588f94e53925",
             "766ee644ba36ea5a0a0634c2",
@@ -77057,8 +77814,8 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 53,
-          "publisher_count": 28,
+          "count": 56,
+          "publisher_count": 29,
           "summary": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
           "evidence_ids": [
             "8310f3c6cda3882694f2730a",
@@ -77076,9 +77833,11 @@
             "751600bb099479b238610009",
             "0d931c828fd78d31df113b07",
             "aa320c5a612b8fdc02e2ecc1",
+            "59811d85ac99cbe136a5bd0d",
             "2a31a020829490261cee2e40",
             "523bd0e9361752d0b09f5892",
             "2bffe51bba5185c958a6476d",
+            "bf80eb25cafdac2881441013",
             "f72ae0093b1c0163c4ecf988",
             "d5e67bfcda43926fb9484a4b",
             "2c9b6a27de3ab653fdef89d0",
@@ -77104,6 +77863,7 @@
             "11920967a051902b89d72d49",
             "0d32aa0cf6bf35e415fd8a60",
             "7c225e9da37b250aa396e6c3",
+            "d1618a1c75dac95923d6f42c",
             "634f57151828f6a33392e737",
             "71f31f758eddc4dc4b639db2",
             "809707e8bb8ce3b31f566b6a",
@@ -77279,6 +78039,7 @@
         "1b0b45922a28051d15f1fa5f",
         "31003f3e645506fee79afcce",
         "9ac3a5c3617da4b685696a8e",
+        "dab95af79a9d0ae16875e0f0",
         "7c15fd57808ee982356c4304",
         "711963e696d68c7165c89cd2",
         "c0e0e65ed5779a174031e2e5",
@@ -77297,6 +78058,7 @@
         "aa320c5a612b8fdc02e2ecc1",
         "384a41ad30a6fbdcd1c68ea6",
         "c8e8f1f11a33672e806bdbb6",
+        "59811d85ac99cbe136a5bd0d",
         "badda310cca07906cc76c487",
         "32dae8f78c86ea2c1a851a95",
         "251ac23ae4ad470a90048a59",
@@ -77310,6 +78072,7 @@
         "2bffe51bba5185c958a6476d",
         "d04d19a8e2bdfbc13e5d31bc",
         "0e65a1f4bf74628d17c21176",
+        "bf80eb25cafdac2881441013",
         "62e3761af84d2c594d288a24",
         "8afaeda46a26aac7a6266c1a",
         "2c238f80575797f5624d2e4d",
@@ -77319,6 +78082,7 @@
         "f196394e127b3cb1913dd13d",
         "6485802a5795a0a428dec480",
         "3ad9c58281ba2aa72f705105",
+        "09468965f3af39cbd574c97a",
         "a11d94a7e345e500fd1bc55c",
         "3f998c430e2aa4a86ab1fca3",
         "6bc687da2285bdb662cd6a9f",
@@ -77334,12 +78098,14 @@
         "9213ef1652f492ee16a5b08e",
         "78a63cb449062984e8888211",
         "c529078d98f06f024cd79c28",
+        "f837c93914d2d930d75a5c7c",
         "cbaeacf199acb87b8db0a517",
         "6e6b02c1f94ebaffce5b4ede",
         "cf8d0984f675ce288c757d30",
         "5dc7555a6eb60f0342d9336e",
         "2726f1f299e57fd07313e114",
         "6c5bc1a56cc31fb105f10177",
+        "4d09f5f4a8e604d966b5828c",
         "53548a3c7beac5d8e88efeea",
         "3a60f914be0f7df82e4479e6",
         "1e1eb6b08a3e7b56d3f387db",
@@ -77370,6 +78136,7 @@
         "0f95773f862ea050143c185f",
         "5ffe700f4b38594738b0db34",
         "150279d64153606ce8a126b3",
+        "eaa524db6fc862263ef75476",
         "4533902554ba046448d61365",
         "560746cafab364529e5f2eff",
         "9cfadffcb1af8068e0494bc3",
@@ -77387,12 +78154,14 @@
         "0d32aa0cf6bf35e415fd8a60",
         "960ed4d99782c817e9e26dee",
         "31ad9dd8caf0977acd574e18",
+        "849b55708d46cc63a56acad0",
         "02990a9c891633a971c444c1",
         "3ad17a7f9f49952189c13897",
         "27bad3e375269a6e81ba1ee4",
         "64bc1b79fb5d14ef95f177ab",
         "56cdf89f156bb3c4db676cb3",
         "7c225e9da37b250aa396e6c3",
+        "d1618a1c75dac95923d6f42c",
         "648cd363d0a2588f94e53925",
         "1a329ec124b27899e4d17df8",
         "634f57151828f6a33392e737",
@@ -77412,7 +78181,6 @@
         "c301ad85c47cf2f8df6932fb",
         "f79c6b03a007a27958b42c34",
         "2504de5259608afed62ce534",
-        "dab95af79a9d0ae16875e0f0",
         "65a7873641b1d9512c17468a",
         "e7a684a4b277d399c3d303c9",
         "e4eb3ffb6486c8022b6685ad",
@@ -77424,9 +78192,11 @@
         "b713a75fa3d2ad511744f163",
         "2bc9a6391e00e3c85dd1d40d",
         "2a671917e641f5c12a29e3e0",
-        "50bd711c4dadd931e9fd6184",
         "dc406def0625944dfb610c7b",
+        "50bd711c4dadd931e9fd6184",
         "aa621e990a8d3d993cddc4a1",
+        "5d8d312a0c69de660f226508",
+        "ef45afe8fe388e84eed81c8d",
         "de4b0e75ab3c4e9818f2b167",
         "90ae9fbd348d0b21720d4584",
         "1a1bb78a2d96bc12ea473d11",
@@ -77436,7 +78206,6 @@
         "d3cadaf761f51949518de55a",
         "446d6927d79d9aee12bbc652",
         "698c71ceaf413ee2c87d99cb",
-        "5d8d312a0c69de660f226508",
         "c52d3555d167877c1d4af2a2",
         "6699333c5f98286f7d460c10",
         "693473d307e43aaed44d1d2a",
@@ -77450,7 +78219,6 @@
         "3f94bf311be6758f2fe77a1c",
         "642ec75d0e62ad2638df40e1",
         "20ee947160dab356a6e0031f",
-        "ef45afe8fe388e84eed81c8d",
         "49860f11ece25249acfa411a",
         "9154f6f7cb4db9326c39bc27",
         "60befc53e562deb0776ba6c6",
@@ -78194,20 +78962,20 @@
       "kind": "monthly",
       "period_start": "2026-12-01",
       "period_end": "2026-12-31",
-      "generated_at": "2026-12-22T11:36:21.285512+09:00",
+      "generated_at": "2026-12-23T10:10:45.126274+09:00",
       "is_complete": false,
-      "article_count": 713,
+      "article_count": 749,
       "category_counts": {
-        "tech": 196,
-        "parenting": 202,
-        "ai": 315
+        "parenting": 214,
+        "tech": 208,
+        "ai": 327
       },
-      "overview": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. ／ In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems… ／ To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games. NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 ／ Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… ／ Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
+      "overview": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT… ／ At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving… ／ OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to… NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 ／ Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… ／ Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-22T02:36:20.748861+00:00",
+        "attempted_at": "2026-12-23T01:10:44.575537+00:00",
         "model": null,
         "mode": "extractive",
         "new_reviews": 3,
@@ -78250,7 +79018,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-22T02:36:20.748861+00:00"
+        "last_success_at": "2026-12-23T01:10:44.575537+00:00"
       },
       "genre_briefs": [
         {
@@ -78258,28 +79026,12 @@
           "label": "生成AI",
           "stories": [
             {
-              "article_id": "a83a833299fa466049dc8c92",
+              "article_id": "ecc05746cd01bb2ee3a48534",
               "category": "ai",
-              "headline": "Introducing OpenAI Voyager",
-              "summary": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier.",
+              "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+              "summary": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/voyager/",
-              "source_label": "OpenAI 公式（本文の自動抜粋）",
-              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "OpenAI",
-              "origin_kind": "official",
-              "tags": [],
-              "review_method": "extractive",
-              "generated_at": "2026-12-22T02:36:20.748861+00:00",
-              "published_at": "2026-12-21T14:00:00Z"
-            },
-            {
-              "article_id": "a2927e7103aaf8e5979873b0",
-              "category": "ai",
-              "headline": "GPT-Ada helps physicists make progress on decades-old problems",
-              "summary": "In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems…",
-              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/gpt-ada-physics/",
+              "source_url": "https://openai.com/index/chatgpt-financial-services-updates/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
@@ -78288,24 +79040,40 @@
                 "models"
               ],
               "review_method": "extractive",
-              "generated_at": "2026-12-22T02:36:20.748861+00:00",
-              "published_at": "2026-12-21T06:00:00Z"
+              "generated_at": "2026-12-23T01:10:44.575537+00:00",
+              "published_at": "2026-12-22T19:00:00Z"
             },
             {
-              "article_id": "b47e9dcdc5884dc1150e7947",
+              "article_id": "2caba0bb1bc82cfa9345eb31",
               "category": "ai",
-              "headline": "The next generation of game development",
-              "summary": "To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.",
+              "headline": "An update on OpenAI’s approach to safety cases",
+              "summary": "At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/next-generation-game-development/",
+              "source_url": "https://openai.com/index/openai-safety-cases-update/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
               "tags": [],
               "review_method": "extractive",
-              "generated_at": "2026-12-22T02:36:20.748861+00:00",
-              "published_at": "2026-12-21T05:44:00Z"
+              "generated_at": "2026-12-23T01:10:44.575537+00:00",
+              "published_at": "2026-12-22T12:00:00Z"
+            },
+            {
+              "article_id": "29df7fe5ffbfecbee8f4b267",
+              "category": "ai",
+              "headline": "Opening an OpenAI Office in Canada",
+              "summary": "OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "OpenAI",
+              "origin_kind": "official",
+              "tags": [],
+              "review_method": "extractive",
+              "generated_at": "2026-12-23T01:10:44.575537+00:00",
+              "published_at": "2026-12-22T00:00:00Z"
             }
           ]
         },
@@ -78404,21 +79172,28 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 246,
+          "count": 256,
           "publisher_count": 47,
-          "summary": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems… To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.",
+          "summary": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT… At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving… OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to…",
           "evidence_ids": [
-            "a42fb0eb0e7e1ceb38dfcb9c",
-            "883c3258b811f1d20b9599ac",
-            "70291cfd4a6f9510ca61fac6"
+            "ecc05746cd01bb2ee3a48534",
+            "476ed761ffd952e519e70b59",
+            "a42fb0eb0e7e1ceb38dfcb9c"
           ],
           "article_ids": [
+            "ecc05746cd01bb2ee3a48534",
+            "2caba0bb1bc82cfa9345eb31",
+            "476ed761ffd952e519e70b59",
             "a42fb0eb0e7e1ceb38dfcb9c",
+            "e07242329e631e06515929d0",
+            "29df7fe5ffbfecbee8f4b267",
             "883c3258b811f1d20b9599ac",
             "70291cfd4a6f9510ca61fac6",
+            "3887cece03cd52110b47ce48",
             "a83a833299fa466049dc8c92",
             "a2927e7103aaf8e5979873b0",
             "b47e9dcdc5884dc1150e7947",
+            "775ca015bc6ea40052353f68",
             "7d7dd754cfb253ab4f6cae3a",
             "0783f374f7cfd2bf3a0541b8",
             "92a5973c8edde63dc935d0c0",
@@ -78441,6 +79216,7 @@
             "494e9b04435cf351a55ca36e",
             "86a627a0166befdd4b44d541",
             "08e1f0c1c2823173a049922c",
+            "dab95af79a9d0ae16875e0f0",
             "7c15fd57808ee982356c4304",
             "aa43de7b8bca990c3e44fdfa",
             "33c93ab6e5174d42bc450532",
@@ -78452,9 +79228,11 @@
             "0e65a1f4bf74628d17c21176",
             "8afaeda46a26aac7a6266c1a",
             "3ad9c58281ba2aa72f705105",
+            "09468965f3af39cbd574c97a",
             "a11d94a7e345e500fd1bc55c",
             "404480eb50624866c6e6802e",
             "78a63cb449062984e8888211",
+            "4d09f5f4a8e604d966b5828c",
             "ea437e5b6dd50970aaa01a07",
             "a0c31d98aee3d8f8f8fb02b0",
             "2f1abae3bd91d8f27d751687",
@@ -78468,6 +79246,7 @@
             "0f95773f862ea050143c185f",
             "5ffe700f4b38594738b0db34",
             "150279d64153606ce8a126b3",
+            "eaa524db6fc862263ef75476",
             "4533902554ba046448d61365",
             "560746cafab364529e5f2eff",
             "14d5b595a5c19cc0bcc4417a",
@@ -78482,7 +79261,6 @@
             "1997520b32712f101c230ba0",
             "3aa69c63b591263ebdaa56a4",
             "f79c6b03a007a27958b42c34",
-            "dab95af79a9d0ae16875e0f0",
             "65a7873641b1d9512c17468a",
             "e7a684a4b277d399c3d303c9",
             "e4eb3ffb6486c8022b6685ad",
@@ -78490,12 +79268,12 @@
             "2a671917e641f5c12a29e3e0",
             "dc406def0625944dfb610c7b",
             "aa621e990a8d3d993cddc4a1",
+            "5d8d312a0c69de660f226508",
+            "ef45afe8fe388e84eed81c8d",
             "f71e1e943f68424b9419e980",
             "698c71ceaf413ee2c87d99cb",
-            "5d8d312a0c69de660f226508",
             "85922f7ae674d3f70532a82e",
             "642ec75d0e62ad2638df40e1",
-            "ef45afe8fe388e84eed81c8d",
             "04155a9b68aecbb9ca72236a",
             "4c259c46eaa874f7eb23beec",
             "90bf67130c5d2a555c1efd56",
@@ -78668,21 +79446,29 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 192,
-          "publisher_count": 90,
+          "count": 203,
+          "publisher_count": 92,
           "summary": "NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
           "evidence_ids": [
-            "8d4565522042de7fe44f55aa",
-            "0cc52c26ababbcabc19c0068",
-            "ccc9dbc210e35c7d0e1c83a1"
+            "789c5d770cd6d9aa5cdaff34",
+            "148cd4764c493673227c42cc",
+            "9d2d08bff08d808631ac8ca4"
           ],
           "article_ids": [
-            "8d4565522042de7fe44f55aa",
+            "789c5d770cd6d9aa5cdaff34",
+            "148cd4764c493673227c42cc",
+            "9d2d08bff08d808631ac8ca4",
+            "8318de278b8b98f4a204161b",
+            "1aec6f8190fe79908e6ba5d7",
+            "3600327f77ac8e5b4454aa07",
+            "aa2701c9264cc1eb5707b31d",
             "0cc52c26ababbcabc19c0068",
+            "7b4c612fdf383ae00dd7d228",
             "ccc9dbc210e35c7d0e1c83a1",
             "4a8908afa1cdb867477b4073",
             "e90fe2e9525c05b432bd30b8",
             "ab7e392167818a80750f6e2f",
+            "21260e35e7a05132d05326af",
             "5f1cdfd4b89eb6fb3607fd37",
             "1eaa47fbb765d87d57e4ea42",
             "2f0ab54be73a28dc97fbdecf",
@@ -78702,6 +79488,7 @@
             "2c238f80575797f5624d2e4d",
             "3f998c430e2aa4a86ab1fca3",
             "9213ef1652f492ee16a5b08e",
+            "f837c93914d2d930d75a5c7c",
             "cbaeacf199acb87b8db0a517",
             "6e6b02c1f94ebaffce5b4ede",
             "53548a3c7beac5d8e88efeea",
@@ -78716,6 +79503,7 @@
             "f3dabbd03a8b0c0b1b2302ad",
             "bcfc8ed464a9e995d88d8310",
             "e70233deebb11de0c715543c",
+            "849b55708d46cc63a56acad0",
             "56cdf89f156bb3c4db676cb3",
             "648cd363d0a2588f94e53925",
             "766ee644ba36ea5a0a0634c2",
@@ -78760,6 +79548,7 @@
             "a1e99a64119b34a69aeddba0",
             "b46786e692d1955a6702fc1b",
             "d9283b8cd561675f3a50a823",
+            "9a00adc0cd77deca4fa44ec8",
             "f5c4cbffe82e7b303632004b",
             "68a62eab4c7222c027945c5f",
             "57140435537c3b4b6db251aa",
@@ -78878,16 +79667,22 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 187,
-          "publisher_count": 73,
+          "count": 198,
+          "publisher_count": 74,
           "summary": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
           "evidence_ids": [
-            "2c7254d6f6e541b47113a4c5",
-            "fdf75aa7f2bafba7cbb10eb1",
-            "60bd499ee9d910c3aa204d62"
+            "f96233a4ebd2cbdb8e72f4ca",
+            "f42760e1efdad9ad83ccdb8a",
+            "5260c51f390b56c0c7f66353"
           ],
           "article_ids": [
+            "f96233a4ebd2cbdb8e72f4ca",
+            "f42760e1efdad9ad83ccdb8a",
+            "5260c51f390b56c0c7f66353",
+            "ebea647a5d46bdbd184458f5",
             "2c7254d6f6e541b47113a4c5",
+            "c7d161c7fc1514460ab3b68e",
+            "7f878e09009a35bfa1513af3",
             "fdf75aa7f2bafba7cbb10eb1",
             "60bd499ee9d910c3aa204d62",
             "21a9f39f23a0cd08c2aee2c1",
@@ -78901,9 +79696,11 @@
             "751600bb099479b238610009",
             "0d931c828fd78d31df113b07",
             "aa320c5a612b8fdc02e2ecc1",
+            "59811d85ac99cbe136a5bd0d",
             "2a31a020829490261cee2e40",
             "523bd0e9361752d0b09f5892",
             "2bffe51bba5185c958a6476d",
+            "bf80eb25cafdac2881441013",
             "f72ae0093b1c0163c4ecf988",
             "d5e67bfcda43926fb9484a4b",
             "2c9b6a27de3ab653fdef89d0",
@@ -78929,6 +79726,7 @@
             "11920967a051902b89d72d49",
             "0d32aa0cf6bf35e415fd8a60",
             "7c225e9da37b250aa396e6c3",
+            "d1618a1c75dac95923d6f42c",
             "634f57151828f6a33392e737",
             "71f31f758eddc4dc4b639db2",
             "809707e8bb8ce3b31f566b6a",
@@ -78954,6 +79752,7 @@
             "e6cbe4cb83bddbd9523b0abb",
             "50ca805a27edb49edb32da33",
             "00e78291b3e6db5e68c5ab05",
+            "b8aad4b321af13ffec3f4b52",
             "4872707b12615a261909eae3",
             "036b1baeb6761d7297f6ef6a",
             "367053f87c69c152cfa7bde7",
@@ -78999,6 +79798,7 @@
             "83739374a37ff1ae48d151e2",
             "a1757fc88c20c3f65e5aa745",
             "8d9dbb0c4aaffc7ae4548d88",
+            "e36f32c355638ab156e5524c",
             "f545a00c3a15373db82598ed",
             "e858610aed36418b197e967f",
             "1acfffbf75be1fb187618c82",
@@ -79091,15 +79891,16 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 59,
+          "count": 60,
           "publisher_count": 21,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
+            "d9ceaa753a5df8397e757f1e",
             "f372cdce9f850d431b77a6ab",
-            "5d066a2c8c1055e7669c7d4b",
-            "dd108b7572b5afd72837688b"
+            "5d066a2c8c1055e7669c7d4b"
           ],
           "article_ids": [
+            "d9ceaa753a5df8397e757f1e",
             "f372cdce9f850d431b77a6ab",
             "9457c2eb888cfec60e9129a0",
             "5d066a2c8c1055e7669c7d4b",
@@ -79176,7 +79977,7 @@
           ],
           "insight": "育児相談を扱うサービスは、回答の速さに加えて専門家へつなぐ導線を確認したい。",
           "question": "保護者が困った時に、相談先の選択や予約の負担を減らせるか。",
-          "count": 14,
+          "count": 15,
           "publisher_count": 10,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
@@ -79193,6 +79994,7 @@
             "a9941de2c9d38d4552991625",
             "5a0bb9c6a6b6107be6f762e0",
             "4d368d7a197ad31ae0762dcb",
+            "a9a38e223400dd815d0942df",
             "2d61a15aecaf2692481803e2",
             "23de68bc5268022782dc7ee6",
             "3162b9f4043b182348f96fc5",
@@ -79208,18 +80010,18 @@
           "category": "ai",
           "label": "生成AI：本文からの簡易まとめ",
           "required_ids": [
-            "a83a833299fa466049dc8c92",
-            "a2927e7103aaf8e5979873b0",
-            "b47e9dcdc5884dc1150e7947"
+            "ecc05746cd01bb2ee3a48534",
+            "2caba0bb1bc82cfa9345eb31",
+            "29df7fe5ffbfecbee8f4b267"
           ],
-          "observation": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. ／ In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems… ／ To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.",
+          "observation": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT… ／ At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving… ／ OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to…",
           "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
           "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
           "review_method": "extractive",
           "evidence_ids": [
-            "a83a833299fa466049dc8c92",
-            "a2927e7103aaf8e5979873b0",
-            "b47e9dcdc5884dc1150e7947"
+            "ecc05746cd01bb2ee3a48534",
+            "2caba0bb1bc82cfa9345eb31",
+            "29df7fe5ffbfecbee8f4b267"
           ]
         },
         {
@@ -79257,14 +80059,35 @@
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
-        "8d4565522042de7fe44f55aa",
+        "f96233a4ebd2cbdb8e72f4ca",
+        "789c5d770cd6d9aa5cdaff34",
+        "ecc05746cd01bb2ee3a48534",
+        "f42760e1efdad9ad83ccdb8a",
+        "148cd4764c493673227c42cc",
+        "2caba0bb1bc82cfa9345eb31",
+        "5260c51f390b56c0c7f66353",
+        "9d2d08bff08d808631ac8ca4",
+        "476ed761ffd952e519e70b59",
+        "8318de278b8b98f4a204161b",
+        "ebea647a5d46bdbd184458f5",
+        "1aec6f8190fe79908e6ba5d7",
+        "3600327f77ac8e5b4454aa07",
+        "aa2701c9264cc1eb5707b31d",
         "2c7254d6f6e541b47113a4c5",
+        "d9ceaa753a5df8397e757f1e",
+        "c7d161c7fc1514460ab3b68e",
         "a42fb0eb0e7e1ceb38dfcb9c",
         "0cc52c26ababbcabc19c0068",
+        "60ae1164f2f6cd35c965cf58",
+        "7f878e09009a35bfa1513af3",
+        "7b4c612fdf383ae00dd7d228",
+        "e07242329e631e06515929d0",
+        "29df7fe5ffbfecbee8f4b267",
         "f372cdce9f850d431b77a6ab",
         "883c3258b811f1d20b9599ac",
         "70291cfd4a6f9510ca61fac6",
         "fdf75aa7f2bafba7cbb10eb1",
+        "3887cece03cd52110b47ce48",
         "a83a833299fa466049dc8c92",
         "ccc9dbc210e35c7d0e1c83a1",
         "4a8908afa1cdb867477b4073",
@@ -79273,6 +80096,7 @@
         "a2927e7103aaf8e5979873b0",
         "e38a2a662c101c5a56a6baeb",
         "b47e9dcdc5884dc1150e7947",
+        "775ca015bc6ea40052353f68",
         "7d7dd754cfb253ab4f6cae3a",
         "720e0f9ccbbc9de5a13f4a3c",
         "9457c2eb888cfec60e9129a0",
@@ -79285,6 +80109,7 @@
         "e63765d7ddc09f642723bac9",
         "3ea03a0738ce457e89a42262",
         "d3c2c744eec0fefd892ada9a",
+        "21260e35e7a05132d05326af",
         "5f1cdfd4b89eb6fb3607fd37",
         "6492609226d80aa2496db2b3",
         "698db10a9571b8f97b35fead",
@@ -79312,6 +80137,7 @@
         "08e1f0c1c2823173a049922c",
         "1b0b45922a28051d15f1fa5f",
         "9ac3a5c3617da4b685696a8e",
+        "dab95af79a9d0ae16875e0f0",
         "7c15fd57808ee982356c4304",
         "711963e696d68c7165c89cd2",
         "c0e0e65ed5779a174031e2e5",
@@ -79330,6 +80156,7 @@
         "aa320c5a612b8fdc02e2ecc1",
         "384a41ad30a6fbdcd1c68ea6",
         "c8e8f1f11a33672e806bdbb6",
+        "59811d85ac99cbe136a5bd0d",
         "badda310cca07906cc76c487",
         "32dae8f78c86ea2c1a851a95",
         "251ac23ae4ad470a90048a59",
@@ -79343,6 +80170,7 @@
         "2bffe51bba5185c958a6476d",
         "d04d19a8e2bdfbc13e5d31bc",
         "0e65a1f4bf74628d17c21176",
+        "bf80eb25cafdac2881441013",
         "62e3761af84d2c594d288a24",
         "8afaeda46a26aac7a6266c1a",
         "2c238f80575797f5624d2e4d",
@@ -79352,6 +80180,7 @@
         "f196394e127b3cb1913dd13d",
         "6485802a5795a0a428dec480",
         "3ad9c58281ba2aa72f705105",
+        "09468965f3af39cbd574c97a",
         "a11d94a7e345e500fd1bc55c",
         "3f998c430e2aa4a86ab1fca3",
         "6bc687da2285bdb662cd6a9f",
@@ -79367,12 +80196,14 @@
         "9213ef1652f492ee16a5b08e",
         "78a63cb449062984e8888211",
         "c529078d98f06f024cd79c28",
+        "f837c93914d2d930d75a5c7c",
         "cbaeacf199acb87b8db0a517",
         "6e6b02c1f94ebaffce5b4ede",
         "cf8d0984f675ce288c757d30",
         "5dc7555a6eb60f0342d9336e",
         "2726f1f299e57fd07313e114",
         "6c5bc1a56cc31fb105f10177",
+        "4d09f5f4a8e604d966b5828c",
         "53548a3c7beac5d8e88efeea",
         "3a60f914be0f7df82e4479e6",
         "1e1eb6b08a3e7b56d3f387db",
@@ -79403,6 +80234,7 @@
         "0f95773f862ea050143c185f",
         "5ffe700f4b38594738b0db34",
         "150279d64153606ce8a126b3",
+        "eaa524db6fc862263ef75476",
         "4533902554ba046448d61365",
         "560746cafab364529e5f2eff",
         "9cfadffcb1af8068e0494bc3",
@@ -79420,12 +80252,14 @@
         "0d32aa0cf6bf35e415fd8a60",
         "960ed4d99782c817e9e26dee",
         "31ad9dd8caf0977acd574e18",
+        "849b55708d46cc63a56acad0",
         "02990a9c891633a971c444c1",
         "3ad17a7f9f49952189c13897",
         "27bad3e375269a6e81ba1ee4",
         "64bc1b79fb5d14ef95f177ab",
         "56cdf89f156bb3c4db676cb3",
         "7c225e9da37b250aa396e6c3",
+        "d1618a1c75dac95923d6f42c",
         "648cd363d0a2588f94e53925",
         "1a329ec124b27899e4d17df8",
         "634f57151828f6a33392e737",
@@ -79445,7 +80279,6 @@
         "c301ad85c47cf2f8df6932fb",
         "f79c6b03a007a27958b42c34",
         "2504de5259608afed62ce534",
-        "dab95af79a9d0ae16875e0f0",
         "65a7873641b1d9512c17468a",
         "e7a684a4b277d399c3d303c9",
         "e4eb3ffb6486c8022b6685ad",
@@ -79457,9 +80290,11 @@
         "b713a75fa3d2ad511744f163",
         "2bc9a6391e00e3c85dd1d40d",
         "2a671917e641f5c12a29e3e0",
-        "50bd711c4dadd931e9fd6184",
         "dc406def0625944dfb610c7b",
+        "50bd711c4dadd931e9fd6184",
         "aa621e990a8d3d993cddc4a1",
+        "5d8d312a0c69de660f226508",
+        "ef45afe8fe388e84eed81c8d",
         "de4b0e75ab3c4e9818f2b167",
         "90ae9fbd348d0b21720d4584",
         "1a1bb78a2d96bc12ea473d11",
@@ -79469,7 +80304,6 @@
         "d3cadaf761f51949518de55a",
         "446d6927d79d9aee12bbc652",
         "698c71ceaf413ee2c87d99cb",
-        "5d8d312a0c69de660f226508",
         "c52d3555d167877c1d4af2a2",
         "6699333c5f98286f7d460c10",
         "693473d307e43aaed44d1d2a",
@@ -79483,7 +80317,6 @@
         "3f94bf311be6758f2fe77a1c",
         "642ec75d0e62ad2638df40e1",
         "20ee947160dab356a6e0031f",
-        "ef45afe8fe388e84eed81c8d",
         "49860f11ece25249acfa411a",
         "9154f6f7cb4db9326c39bc27",
         "60befc53e562deb0776ba6c6",
@@ -79502,9 +80335,9 @@
         "00af3f91222e969e1133ec84",
         "16e1a95cbff46db940398515",
         "89f1f6297f6508da44117bdb",
+        "8364f51199ceb60d24f40805",
         "d1e3c1c59bdf4a7fb354089a",
         "f0ac8fb7fe7c4aee1503fdee",
-        "8364f51199ceb60d24f40805",
         "5c95038ad6ff3f55c0bb47b6",
         "4946b1789e4578ee4892b033",
         "8f5f075a5a11df6e5f66ecd0",
@@ -79537,6 +80370,7 @@
         "a6ee5870bc26a90b3a6d67c1",
         "ffea2cd2e03c17abaf5847ee",
         "00e78291b3e6db5e68c5ab05",
+        "b8aad4b321af13ffec3f4b52",
         "39b76d8815e09f1fd0abbaa0",
         "4ead145899c9dee903243f14",
         "4872707b12615a261909eae3",
@@ -79583,6 +80417,7 @@
         "41f6adba08439dcb5fa5836c",
         "c8c53a2368dfcd140914c24a",
         "d7ce619abcf4a7c75bd91237",
+        "9a00adc0cd77deca4fa44ec8",
         "f5c4cbffe82e7b303632004b",
         "68a62eab4c7222c027945c5f",
         "4782864113a14e5e5bf70a66",
@@ -79673,6 +80508,8 @@
         "b6ac7d8f3e6edd9ac3ea3905",
         "8d9dbb0c4aaffc7ae4548d88",
         "4d368d7a197ad31ae0762dcb",
+        "e36f32c355638ab156e5524c",
+        "a9a38e223400dd815d0942df",
         "f545a00c3a15373db82598ed",
         "e858610aed36418b197e967f",
         "10723b8de58006022c3fb926",
@@ -79842,6 +80679,7 @@
         "896b2c0c68621933bbe9c626",
         "d293ba627bee840ba994eae5",
         "f0838befb7377a4a3ed0755b",
+        "038ae6578884ad70811f98e2",
         "6af0e010357dcce9223bbc83",
         "e4a48921337e417c493435e4",
         "a78bee8ec3cdf6fc45de5512",
@@ -84813,20 +85651,20 @@
       "kind": "monthly",
       "period_start": "2026-11-01",
       "period_end": "2026-11-30",
-      "generated_at": "2026-12-22T11:36:21.285512+09:00",
+      "generated_at": "2026-12-23T10:10:45.126274+09:00",
       "is_complete": true,
-      "article_count": 1348,
+      "article_count": 1349,
       "category_counts": {
         "parenting": 353,
         "ai": 678,
-        "tech": 317
+        "tech": 318
       },
       "overview": "Netomi uses that understanding to decide whether and how to adapt content, offers, and layout together, guided by the customer’s evolving circumstances and the enterprise’s… NVIDIA and Microsoft are extending their full-stack collaboration to help organizations build, customize and deploy intelligent applications — from next-generation infrastructure on Azure to industrial… Khan Academyの中間評価機能は、一部の設問で児童・生徒にヒントを出さずに考え方を尋ね、理解と誤解を教員向けに要約する。代数と幾何の各1問を対象にした初期調査では、最初の説明に現れなかった理解が対話で確認された割合は、代数で約20％、幾何で約36％だった。対象学年と導入範囲は資料に明記されておらず、教員が評価結果に基づく推奨学習経路を確認してから児童・生徒に示す仕組みは2027〜28年に計画されている。",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-22T02:36:20.748861+00:00",
+        "attempted_at": "2026-12-23T01:10:44.575537+00:00",
         "model": null,
         "mode": "extractive",
         "new_reviews": 3,
@@ -84869,7 +85707,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-22T02:36:20.748861+00:00"
+        "last_success_at": "2026-12-23T01:10:44.575537+00:00"
       },
       "genre_briefs": [
         {
@@ -85654,7 +86492,7 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 309,
+          "count": 310,
           "publisher_count": 125,
           "summary": "NVIDIA and Microsoft are extending their full-stack collaboration to help organizations build, customize and deploy intelligent applications — from next-generation infrastructure on Azure to industrial… NVIDIAはSC26で、研究者や開発者向けにDGX Spark HPC Developer Kitを発表し、販売を開始した。DGX Spark 4台をConnectX-7でリング状に直結し、ネットワークスイッチなしで合計512GBのメモリと20TBのNVMeストレージを利用できる。4台構成では材料シミュレーションのLAMMPSなどが実演され、HPC SDKの設定・実行手順書は近日公開予定とされた。 NVIDIAの製造・供給網責任者が、工場の歩留まりや処理期間を毎週確認し、重要なチップの配分を決める運用を説明した。チップから顧客請求までの追跡を取引先にも求め、需給上必要な際にはTSMCのチップ完成からFoxconn・Wistronのシステム完成までを5週間から2週間に短縮したという。",
           "evidence_ids": [
@@ -85705,6 +86543,7 @@
             "17bf9db1cfd69aeb8013f613",
             "096f18739d61d97128f28e86",
             "826b4069165eee5fd1fb658e",
+            "0ba315d64190d6d34bdb6f14",
             "4cce6371e2c4b5a9126916e4",
             "65bc8994afafb87c3a7452db",
             "750b4db0bf6cda60745eebc0",
@@ -86662,6 +87501,7 @@
         "826b4069165eee5fd1fb658e",
         "578d37bf63fe74720cd9f59c",
         "1e53b21be7ab3d641b0c1515",
+        "0ba315d64190d6d34bdb6f14",
         "e0b915c88a98e95f41f7c185",
         "ce30c3b4aefc9717c42b1f67",
         "2c45feab1f948275b9eae8a0",
@@ -97009,24 +97849,24 @@
   ],
   "reports": {
     "overview": {
-      "id": "a769d90a8b68a90eca05c83d",
+      "id": "1279d047a88af45e426bd626",
       "kind": "overview",
-      "period_start": "2026-12-16",
-      "period_end": "2026-12-22",
-      "generated_at": "2026-12-22T11:36:21.285512+09:00",
+      "period_start": "2026-12-17",
+      "period_end": "2026-12-23",
+      "generated_at": "2026-12-23T10:10:45.126274+09:00",
       "is_complete": false,
-      "article_count": 133,
+      "article_count": 131,
       "category_counts": {
-        "tech": 31,
         "parenting": 37,
-        "ai": 65
+        "tech": 32,
+        "ai": 62
       },
-      "overview": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. ／ In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems… ／ To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games. NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
+      "overview": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT… ／ At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving… ／ OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to… NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-22T02:36:20.748861+00:00",
+        "attempted_at": "2026-12-23T01:10:44.575537+00:00",
         "model": null,
         "mode": "extractive",
         "new_reviews": 3,
@@ -97069,7 +97909,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-22T02:36:20.748861+00:00"
+        "last_success_at": "2026-12-23T01:10:44.575537+00:00"
       },
       "genre_briefs": [
         {
@@ -97077,28 +97917,12 @@
           "label": "生成AI",
           "stories": [
             {
-              "article_id": "a83a833299fa466049dc8c92",
+              "article_id": "ecc05746cd01bb2ee3a48534",
               "category": "ai",
-              "headline": "Introducing OpenAI Voyager",
-              "summary": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier.",
+              "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+              "summary": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/voyager/",
-              "source_label": "OpenAI 公式（本文の自動抜粋）",
-              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "OpenAI",
-              "origin_kind": "official",
-              "tags": [],
-              "review_method": "extractive",
-              "generated_at": "2026-12-22T02:36:20.748861+00:00",
-              "published_at": "2026-12-21T14:00:00Z"
-            },
-            {
-              "article_id": "a2927e7103aaf8e5979873b0",
-              "category": "ai",
-              "headline": "GPT-Ada helps physicists make progress on decades-old problems",
-              "summary": "In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems…",
-              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/gpt-ada-physics/",
+              "source_url": "https://openai.com/index/chatgpt-financial-services-updates/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
@@ -97107,24 +97931,40 @@
                 "models"
               ],
               "review_method": "extractive",
-              "generated_at": "2026-12-22T02:36:20.748861+00:00",
-              "published_at": "2026-12-21T06:00:00Z"
+              "generated_at": "2026-12-23T01:10:44.575537+00:00",
+              "published_at": "2026-12-22T19:00:00Z"
             },
             {
-              "article_id": "b47e9dcdc5884dc1150e7947",
+              "article_id": "2caba0bb1bc82cfa9345eb31",
               "category": "ai",
-              "headline": "The next generation of game development",
-              "summary": "To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.",
+              "headline": "An update on OpenAI’s approach to safety cases",
+              "summary": "At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/next-generation-game-development/",
+              "source_url": "https://openai.com/index/openai-safety-cases-update/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
               "tags": [],
               "review_method": "extractive",
-              "generated_at": "2026-12-22T02:36:20.748861+00:00",
-              "published_at": "2026-12-21T05:44:00Z"
+              "generated_at": "2026-12-23T01:10:44.575537+00:00",
+              "published_at": "2026-12-22T12:00:00Z"
+            },
+            {
+              "article_id": "29df7fe5ffbfecbee8f4b267",
+              "category": "ai",
+              "headline": "Opening an OpenAI Office in Canada",
+              "summary": "OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "OpenAI",
+              "origin_kind": "official",
+              "tags": [],
+              "review_method": "extractive",
+              "generated_at": "2026-12-23T01:10:44.575537+00:00",
+              "published_at": "2026-12-22T00:00:00Z"
             }
           ]
         },
@@ -97189,21 +98029,28 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 49,
-          "publisher_count": 17,
-          "summary": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems… To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.",
+          "count": 50,
+          "publisher_count": 19,
+          "summary": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT… At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving… OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to…",
           "evidence_ids": [
-            "a42fb0eb0e7e1ceb38dfcb9c",
-            "883c3258b811f1d20b9599ac",
-            "70291cfd4a6f9510ca61fac6"
+            "ecc05746cd01bb2ee3a48534",
+            "476ed761ffd952e519e70b59",
+            "a42fb0eb0e7e1ceb38dfcb9c"
           ],
           "article_ids": [
+            "ecc05746cd01bb2ee3a48534",
+            "2caba0bb1bc82cfa9345eb31",
+            "476ed761ffd952e519e70b59",
             "a42fb0eb0e7e1ceb38dfcb9c",
+            "e07242329e631e06515929d0",
+            "29df7fe5ffbfecbee8f4b267",
             "883c3258b811f1d20b9599ac",
             "70291cfd4a6f9510ca61fac6",
+            "3887cece03cd52110b47ce48",
             "a83a833299fa466049dc8c92",
             "a2927e7103aaf8e5979873b0",
             "b47e9dcdc5884dc1150e7947",
+            "775ca015bc6ea40052353f68",
             "7d7dd754cfb253ab4f6cae3a",
             "0783f374f7cfd2bf3a0541b8",
             "92a5973c8edde63dc935d0c0",
@@ -97226,6 +98073,7 @@
             "494e9b04435cf351a55ca36e",
             "86a627a0166befdd4b44d541",
             "08e1f0c1c2823173a049922c",
+            "dab95af79a9d0ae16875e0f0",
             "7c15fd57808ee982356c4304",
             "aa43de7b8bca990c3e44fdfa",
             "33c93ab6e5174d42bc450532",
@@ -97237,16 +98085,9 @@
             "0e65a1f4bf74628d17c21176",
             "8afaeda46a26aac7a6266c1a",
             "3ad9c58281ba2aa72f705105",
+            "09468965f3af39cbd574c97a",
             "a11d94a7e345e500fd1bc55c",
-            "404480eb50624866c6e6802e",
-            "78a63cb449062984e8888211",
-            "ea437e5b6dd50970aaa01a07",
-            "a0c31d98aee3d8f8f8fb02b0",
-            "2f1abae3bd91d8f27d751687",
-            "0de1d5099f6bb599e9e73b7c",
-            "5f13669cfa5fbfa1dfd9cf36",
-            "094544bdc616e14e32cb4316",
-            "60f4e7a52dbdc080026b9e37"
+            "404480eb50624866c6e6802e"
           ]
         },
         {
@@ -97256,21 +98097,29 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 30,
+          "count": 32,
           "publisher_count": 26,
           "summary": "NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。",
           "evidence_ids": [
-            "8d4565522042de7fe44f55aa",
-            "0cc52c26ababbcabc19c0068",
-            "ccc9dbc210e35c7d0e1c83a1"
+            "789c5d770cd6d9aa5cdaff34",
+            "148cd4764c493673227c42cc",
+            "9d2d08bff08d808631ac8ca4"
           ],
           "article_ids": [
-            "8d4565522042de7fe44f55aa",
+            "789c5d770cd6d9aa5cdaff34",
+            "148cd4764c493673227c42cc",
+            "9d2d08bff08d808631ac8ca4",
+            "8318de278b8b98f4a204161b",
+            "1aec6f8190fe79908e6ba5d7",
+            "3600327f77ac8e5b4454aa07",
+            "aa2701c9264cc1eb5707b31d",
             "0cc52c26ababbcabc19c0068",
+            "7b4c612fdf383ae00dd7d228",
             "ccc9dbc210e35c7d0e1c83a1",
             "4a8908afa1cdb867477b4073",
             "e90fe2e9525c05b432bd30b8",
             "ab7e392167818a80750f6e2f",
+            "21260e35e7a05132d05326af",
             "5f1cdfd4b89eb6fb3607fd37",
             "1eaa47fbb765d87d57e4ea42",
             "2f0ab54be73a28dc97fbdecf",
@@ -97288,13 +98137,7 @@
             "17a2cec12626b5394a21dd9e",
             "62e3761af84d2c594d288a24",
             "2c238f80575797f5624d2e4d",
-            "3f998c430e2aa4a86ab1fca3",
-            "9213ef1652f492ee16a5b08e",
-            "cbaeacf199acb87b8db0a517",
-            "6e6b02c1f94ebaffce5b4ede",
-            "53548a3c7beac5d8e88efeea",
-            "e5acfbc2b399010073de9656",
-            "33f97e79b52f60ac54f3d971"
+            "3f998c430e2aa4a86ab1fca3"
           ]
         },
         {
@@ -97308,12 +98151,18 @@
           "publisher_count": 21,
           "summary": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
           "evidence_ids": [
-            "2c7254d6f6e541b47113a4c5",
-            "fdf75aa7f2bafba7cbb10eb1",
-            "60bd499ee9d910c3aa204d62"
+            "f96233a4ebd2cbdb8e72f4ca",
+            "f42760e1efdad9ad83ccdb8a",
+            "5260c51f390b56c0c7f66353"
           ],
           "article_ids": [
+            "f96233a4ebd2cbdb8e72f4ca",
+            "f42760e1efdad9ad83ccdb8a",
+            "5260c51f390b56c0c7f66353",
+            "ebea647a5d46bdbd184458f5",
             "2c7254d6f6e541b47113a4c5",
+            "c7d161c7fc1514460ab3b68e",
+            "7f878e09009a35bfa1513af3",
             "fdf75aa7f2bafba7cbb10eb1",
             "60bd499ee9d910c3aa204d62",
             "21a9f39f23a0cd08c2aee2c1",
@@ -97327,9 +98176,11 @@
             "751600bb099479b238610009",
             "0d931c828fd78d31df113b07",
             "aa320c5a612b8fdc02e2ecc1",
+            "59811d85ac99cbe136a5bd0d",
             "2a31a020829490261cee2e40",
             "523bd0e9361752d0b09f5892",
             "2bffe51bba5185c958a6476d",
+            "bf80eb25cafdac2881441013",
             "f72ae0093b1c0163c4ecf988",
             "d5e67bfcda43926fb9484a4b",
             "2c9b6a27de3ab653fdef89d0",
@@ -97339,15 +98190,7 @@
             "8f562dc4af7156443a04803f",
             "4b09f5d530aacb96bc0de568",
             "dcaeb4aab553bb0ba5452abe",
-            "a81b719555760467b76f48a6",
-            "b870c966ef5d11dee641b622",
-            "eaec913b953715a6df050588",
-            "c529078d98f06f024cd79c28",
-            "2726f1f299e57fd07313e114",
-            "6c5bc1a56cc31fb105f10177",
-            "3a60f914be0f7df82e4479e6",
-            "5beda8007d0f2246a5e37352",
-            "709ea4f1e18f110c0363998f"
+            "a81b719555760467b76f48a6"
           ]
         },
         {
@@ -97365,15 +98208,16 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 14,
-          "publisher_count": 8,
+          "count": 9,
+          "publisher_count": 6,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
+            "d9ceaa753a5df8397e757f1e",
             "f372cdce9f850d431b77a6ab",
-            "5d066a2c8c1055e7669c7d4b",
-            "dd108b7572b5afd72837688b"
+            "5d066a2c8c1055e7669c7d4b"
           ],
           "article_ids": [
+            "d9ceaa753a5df8397e757f1e",
             "f372cdce9f850d431b77a6ab",
             "9457c2eb888cfec60e9129a0",
             "5d066a2c8c1055e7669c7d4b",
@@ -97381,13 +98225,7 @@
             "d24a849b9962b363d8212652",
             "1b0b45922a28051d15f1fa5f",
             "d95f585b76cc2ab093c7db66",
-            "80c985cfe3eef641f945694e",
-            "a8ff12f76c4442b5243b115d",
-            "5dc7555a6eb60f0342d9336e",
-            "1e1eb6b08a3e7b56d3f387db",
-            "c182b426e2ccc90f1085a805",
-            "ccfb2293986b5d7e71ad8af4",
-            "f98da814501c2e95a979ec0a"
+            "80c985cfe3eef641f945694e"
           ]
         },
         {
@@ -97406,37 +98244,39 @@
           ],
           "insight": "AIの利用検討では、機能の評価とあわせて入力データや生成物の扱いを確認する必要がある。",
           "question": "子どもや家族の情報を扱うなら、保存範囲と同意の設計を先に検討したい。",
-          "count": 2,
-          "publisher_count": 2,
+          "count": 3,
+          "publisher_count": 3,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
+            "60ae1164f2f6cd35c965cf58",
             "720e0f9ccbbc9de5a13f4a3c",
             "c0ce2f3ebc85af6bcd6d32bf"
           ],
           "article_ids": [
+            "60ae1164f2f6cd35c965cf58",
             "720e0f9ccbbc9de5a13f4a3c",
             "c0ce2f3ebc85af6bcd6d32bf"
           ]
         }
       ],
-      "total_topics": 8,
+      "total_topics": 7,
       "insights": [
         {
           "category": "ai",
           "label": "生成AI：本文からの簡易まとめ",
           "required_ids": [
-            "a83a833299fa466049dc8c92",
-            "a2927e7103aaf8e5979873b0",
-            "b47e9dcdc5884dc1150e7947"
+            "ecc05746cd01bb2ee3a48534",
+            "2caba0bb1bc82cfa9345eb31",
+            "29df7fe5ffbfecbee8f4b267"
           ],
-          "observation": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. ／ In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems… ／ To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.",
+          "observation": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT… ／ At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving… ／ OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to…",
           "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
           "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
           "review_method": "extractive",
           "evidence_ids": [
-            "a83a833299fa466049dc8c92",
-            "a2927e7103aaf8e5979873b0",
-            "b47e9dcdc5884dc1150e7947"
+            "ecc05746cd01bb2ee3a48534",
+            "2caba0bb1bc82cfa9345eb31",
+            "29df7fe5ffbfecbee8f4b267"
           ]
         },
         {
@@ -97470,14 +98310,35 @@
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
-        "8d4565522042de7fe44f55aa",
+        "f96233a4ebd2cbdb8e72f4ca",
+        "789c5d770cd6d9aa5cdaff34",
+        "ecc05746cd01bb2ee3a48534",
+        "f42760e1efdad9ad83ccdb8a",
+        "148cd4764c493673227c42cc",
+        "2caba0bb1bc82cfa9345eb31",
+        "5260c51f390b56c0c7f66353",
+        "9d2d08bff08d808631ac8ca4",
+        "476ed761ffd952e519e70b59",
+        "8318de278b8b98f4a204161b",
+        "ebea647a5d46bdbd184458f5",
+        "1aec6f8190fe79908e6ba5d7",
+        "3600327f77ac8e5b4454aa07",
+        "aa2701c9264cc1eb5707b31d",
         "2c7254d6f6e541b47113a4c5",
+        "d9ceaa753a5df8397e757f1e",
+        "c7d161c7fc1514460ab3b68e",
         "a42fb0eb0e7e1ceb38dfcb9c",
         "0cc52c26ababbcabc19c0068",
+        "60ae1164f2f6cd35c965cf58",
+        "7f878e09009a35bfa1513af3",
+        "7b4c612fdf383ae00dd7d228",
+        "e07242329e631e06515929d0",
+        "29df7fe5ffbfecbee8f4b267",
         "f372cdce9f850d431b77a6ab",
         "883c3258b811f1d20b9599ac",
         "70291cfd4a6f9510ca61fac6",
         "fdf75aa7f2bafba7cbb10eb1",
+        "3887cece03cd52110b47ce48",
         "a83a833299fa466049dc8c92",
         "ccc9dbc210e35c7d0e1c83a1",
         "4a8908afa1cdb867477b4073",
@@ -97486,6 +98347,7 @@
         "a2927e7103aaf8e5979873b0",
         "e38a2a662c101c5a56a6baeb",
         "b47e9dcdc5884dc1150e7947",
+        "775ca015bc6ea40052353f68",
         "7d7dd754cfb253ab4f6cae3a",
         "720e0f9ccbbc9de5a13f4a3c",
         "9457c2eb888cfec60e9129a0",
@@ -97498,6 +98360,7 @@
         "e63765d7ddc09f642723bac9",
         "3ea03a0738ce457e89a42262",
         "d3c2c744eec0fefd892ada9a",
+        "21260e35e7a05132d05326af",
         "5f1cdfd4b89eb6fb3607fd37",
         "6492609226d80aa2496db2b3",
         "698db10a9571b8f97b35fead",
@@ -97525,6 +98388,7 @@
         "08e1f0c1c2823173a049922c",
         "1b0b45922a28051d15f1fa5f",
         "9ac3a5c3617da4b685696a8e",
+        "dab95af79a9d0ae16875e0f0",
         "7c15fd57808ee982356c4304",
         "711963e696d68c7165c89cd2",
         "c0e0e65ed5779a174031e2e5",
@@ -97543,6 +98407,7 @@
         "aa320c5a612b8fdc02e2ecc1",
         "384a41ad30a6fbdcd1c68ea6",
         "c8e8f1f11a33672e806bdbb6",
+        "59811d85ac99cbe136a5bd0d",
         "badda310cca07906cc76c487",
         "32dae8f78c86ea2c1a851a95",
         "251ac23ae4ad470a90048a59",
@@ -97556,6 +98421,7 @@
         "2bffe51bba5185c958a6476d",
         "d04d19a8e2bdfbc13e5d31bc",
         "0e65a1f4bf74628d17c21176",
+        "bf80eb25cafdac2881441013",
         "62e3761af84d2c594d288a24",
         "8afaeda46a26aac7a6266c1a",
         "2c238f80575797f5624d2e4d",
@@ -97565,6 +98431,7 @@
         "f196394e127b3cb1913dd13d",
         "6485802a5795a0a428dec480",
         "3ad9c58281ba2aa72f705105",
+        "09468965f3af39cbd574c97a",
         "a11d94a7e345e500fd1bc55c",
         "3f998c430e2aa4a86ab1fca3",
         "6bc687da2285bdb662cd6a9f",
@@ -97573,36 +98440,7 @@
         "404480eb50624866c6e6802e",
         "4b09f5d530aacb96bc0de568",
         "dcaeb4aab553bb0ba5452abe",
-        "a81b719555760467b76f48a6",
-        "b870c966ef5d11dee641b622",
-        "eaec913b953715a6df050588",
-        "a8ff12f76c4442b5243b115d",
-        "9213ef1652f492ee16a5b08e",
-        "78a63cb449062984e8888211",
-        "c529078d98f06f024cd79c28",
-        "cbaeacf199acb87b8db0a517",
-        "6e6b02c1f94ebaffce5b4ede",
-        "cf8d0984f675ce288c757d30",
-        "5dc7555a6eb60f0342d9336e",
-        "2726f1f299e57fd07313e114",
-        "6c5bc1a56cc31fb105f10177",
-        "53548a3c7beac5d8e88efeea",
-        "3a60f914be0f7df82e4479e6",
-        "1e1eb6b08a3e7b56d3f387db",
-        "5beda8007d0f2246a5e37352",
-        "709ea4f1e18f110c0363998f",
-        "c182b426e2ccc90f1085a805",
-        "ccfb2293986b5d7e71ad8af4",
-        "ea437e5b6dd50970aaa01a07",
-        "a0c31d98aee3d8f8f8fb02b0",
-        "2f1abae3bd91d8f27d751687",
-        "f98da814501c2e95a979ec0a",
-        "0de1d5099f6bb599e9e73b7c",
-        "e5acfbc2b399010073de9656",
-        "5f13669cfa5fbfa1dfd9cf36",
-        "094544bdc616e14e32cb4316",
-        "60f4e7a52dbdc080026b9e37",
-        "33f97e79b52f60ac54f3d971"
+        "a81b719555760467b76f48a6"
       ]
     },
     "weekly": {
@@ -97610,20 +98448,20 @@
       "kind": "weekly",
       "period_start": "2026-12-21",
       "period_end": "2026-12-27",
-      "generated_at": "2026-12-22T11:36:21.285512+09:00",
+      "generated_at": "2026-12-23T10:10:45.126274+09:00",
       "is_complete": false,
-      "article_count": 29,
+      "article_count": 52,
       "category_counts": {
-        "tech": 7,
-        "parenting": 5,
-        "ai": 17
+        "parenting": 11,
+        "tech": 15,
+        "ai": 26
       },
-      "overview": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. ／ In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems… ／ To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.",
+      "overview": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT… ／ At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving… ／ OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to…",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-22T02:36:20.748861+00:00",
+        "attempted_at": "2026-12-23T01:10:44.575537+00:00",
         "model": null,
         "mode": "extractive",
         "new_reviews": 3,
@@ -97666,7 +98504,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-22T02:36:20.748861+00:00"
+        "last_success_at": "2026-12-23T01:10:44.575537+00:00"
       },
       "genre_briefs": [
         {
@@ -97674,28 +98512,12 @@
           "label": "生成AI",
           "stories": [
             {
-              "article_id": "a83a833299fa466049dc8c92",
+              "article_id": "ecc05746cd01bb2ee3a48534",
               "category": "ai",
-              "headline": "Introducing OpenAI Voyager",
-              "summary": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier.",
+              "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+              "summary": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/voyager/",
-              "source_label": "OpenAI 公式（本文の自動抜粋）",
-              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "OpenAI",
-              "origin_kind": "official",
-              "tags": [],
-              "review_method": "extractive",
-              "generated_at": "2026-12-22T02:36:20.748861+00:00",
-              "published_at": "2026-12-21T14:00:00Z"
-            },
-            {
-              "article_id": "a2927e7103aaf8e5979873b0",
-              "category": "ai",
-              "headline": "GPT-Ada helps physicists make progress on decades-old problems",
-              "summary": "In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems…",
-              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/gpt-ada-physics/",
+              "source_url": "https://openai.com/index/chatgpt-financial-services-updates/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
@@ -97704,24 +98526,40 @@
                 "models"
               ],
               "review_method": "extractive",
-              "generated_at": "2026-12-22T02:36:20.748861+00:00",
-              "published_at": "2026-12-21T06:00:00Z"
+              "generated_at": "2026-12-23T01:10:44.575537+00:00",
+              "published_at": "2026-12-22T19:00:00Z"
             },
             {
-              "article_id": "b47e9dcdc5884dc1150e7947",
+              "article_id": "2caba0bb1bc82cfa9345eb31",
               "category": "ai",
-              "headline": "The next generation of game development",
-              "summary": "To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.",
+              "headline": "An update on OpenAI’s approach to safety cases",
+              "summary": "At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/next-generation-game-development/",
+              "source_url": "https://openai.com/index/openai-safety-cases-update/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
               "tags": [],
               "review_method": "extractive",
-              "generated_at": "2026-12-22T02:36:20.748861+00:00",
-              "published_at": "2026-12-21T05:44:00Z"
+              "generated_at": "2026-12-23T01:10:44.575537+00:00",
+              "published_at": "2026-12-22T12:00:00Z"
+            },
+            {
+              "article_id": "29df7fe5ffbfecbee8f4b267",
+              "category": "ai",
+              "headline": "Opening an OpenAI Office in Canada",
+              "summary": "OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "OpenAI",
+              "origin_kind": "official",
+              "tags": [],
+              "review_method": "extractive",
+              "generated_at": "2026-12-23T01:10:44.575537+00:00",
+              "published_at": "2026-12-22T00:00:00Z"
             }
           ]
         }
@@ -97735,21 +98573,28 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 12,
-          "publisher_count": 6,
-          "summary": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems… To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.",
+          "count": 19,
+          "publisher_count": 10,
+          "summary": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT… At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving… OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to…",
           "evidence_ids": [
-            "a42fb0eb0e7e1ceb38dfcb9c",
-            "883c3258b811f1d20b9599ac",
-            "70291cfd4a6f9510ca61fac6"
+            "ecc05746cd01bb2ee3a48534",
+            "476ed761ffd952e519e70b59",
+            "a42fb0eb0e7e1ceb38dfcb9c"
           ],
           "article_ids": [
+            "ecc05746cd01bb2ee3a48534",
+            "2caba0bb1bc82cfa9345eb31",
+            "476ed761ffd952e519e70b59",
             "a42fb0eb0e7e1ceb38dfcb9c",
+            "e07242329e631e06515929d0",
+            "29df7fe5ffbfecbee8f4b267",
             "883c3258b811f1d20b9599ac",
             "70291cfd4a6f9510ca61fac6",
+            "3887cece03cd52110b47ce48",
             "a83a833299fa466049dc8c92",
             "a2927e7103aaf8e5979873b0",
             "b47e9dcdc5884dc1150e7947",
+            "775ca015bc6ea40052353f68",
             "7d7dd754cfb253ab4f6cae3a",
             "0783f374f7cfd2bf3a0541b8",
             "92a5973c8edde63dc935d0c0",
@@ -97765,21 +98610,29 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 7,
-          "publisher_count": 7,
+          "count": 15,
+          "publisher_count": 12,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "8d4565522042de7fe44f55aa",
-            "0cc52c26ababbcabc19c0068",
-            "ccc9dbc210e35c7d0e1c83a1"
+            "789c5d770cd6d9aa5cdaff34",
+            "148cd4764c493673227c42cc",
+            "9d2d08bff08d808631ac8ca4"
           ],
           "article_ids": [
-            "8d4565522042de7fe44f55aa",
+            "789c5d770cd6d9aa5cdaff34",
+            "148cd4764c493673227c42cc",
+            "9d2d08bff08d808631ac8ca4",
+            "8318de278b8b98f4a204161b",
+            "1aec6f8190fe79908e6ba5d7",
+            "3600327f77ac8e5b4454aa07",
+            "aa2701c9264cc1eb5707b31d",
             "0cc52c26ababbcabc19c0068",
+            "7b4c612fdf383ae00dd7d228",
             "ccc9dbc210e35c7d0e1c83a1",
             "4a8908afa1cdb867477b4073",
             "e90fe2e9525c05b432bd30b8",
             "ab7e392167818a80750f6e2f",
+            "21260e35e7a05132d05326af",
             "5f1cdfd4b89eb6fb3607fd37"
           ]
         },
@@ -97790,16 +98643,22 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 4,
-          "publisher_count": 4,
+          "count": 10,
+          "publisher_count": 9,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "2c7254d6f6e541b47113a4c5",
-            "fdf75aa7f2bafba7cbb10eb1",
-            "60bd499ee9d910c3aa204d62"
+            "f96233a4ebd2cbdb8e72f4ca",
+            "f42760e1efdad9ad83ccdb8a",
+            "5260c51f390b56c0c7f66353"
           ],
           "article_ids": [
+            "f96233a4ebd2cbdb8e72f4ca",
+            "f42760e1efdad9ad83ccdb8a",
+            "5260c51f390b56c0c7f66353",
+            "ebea647a5d46bdbd184458f5",
             "2c7254d6f6e541b47113a4c5",
+            "c7d161c7fc1514460ab3b68e",
+            "7f878e09009a35bfa1513af3",
             "fdf75aa7f2bafba7cbb10eb1",
             "60bd499ee9d910c3aa204d62",
             "21a9f39f23a0cd08c2aee2c1"
@@ -97820,15 +98679,16 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 4,
-          "publisher_count": 3,
+          "count": 5,
+          "publisher_count": 4,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
+            "d9ceaa753a5df8397e757f1e",
             "f372cdce9f850d431b77a6ab",
-            "5d066a2c8c1055e7669c7d4b",
-            "dd108b7572b5afd72837688b"
+            "5d066a2c8c1055e7669c7d4b"
           ],
           "article_ids": [
+            "d9ceaa753a5df8397e757f1e",
             "f372cdce9f850d431b77a6ab",
             "9457c2eb888cfec60e9129a0",
             "5d066a2c8c1055e7669c7d4b",
@@ -97851,13 +98711,15 @@
           ],
           "insight": "AIの利用検討では、機能の評価とあわせて入力データや生成物の扱いを確認する必要がある。",
           "question": "子どもや家族の情報を扱うなら、保存範囲と同意の設計を先に検討したい。",
-          "count": 1,
-          "publisher_count": 1,
+          "count": 2,
+          "publisher_count": 2,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
+            "60ae1164f2f6cd35c965cf58",
             "720e0f9ccbbc9de5a13f4a3c"
           ],
           "article_ids": [
+            "60ae1164f2f6cd35c965cf58",
             "720e0f9ccbbc9de5a13f4a3c"
           ]
         }
@@ -97868,31 +98730,52 @@
           "category": "ai",
           "label": "生成AI：本文からの簡易まとめ",
           "required_ids": [
-            "a83a833299fa466049dc8c92",
-            "a2927e7103aaf8e5979873b0",
-            "b47e9dcdc5884dc1150e7947"
+            "ecc05746cd01bb2ee3a48534",
+            "2caba0bb1bc82cfa9345eb31",
+            "29df7fe5ffbfecbee8f4b267"
           ],
-          "observation": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. ／ In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems… ／ To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.",
+          "observation": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT… ／ At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving… ／ OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to…",
           "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
           "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
           "review_method": "extractive",
           "evidence_ids": [
-            "a83a833299fa466049dc8c92",
-            "a2927e7103aaf8e5979873b0",
-            "b47e9dcdc5884dc1150e7947"
+            "ecc05746cd01bb2ee3a48534",
+            "2caba0bb1bc82cfa9345eb31",
+            "29df7fe5ffbfecbee8f4b267"
           ]
         }
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
-        "8d4565522042de7fe44f55aa",
+        "f96233a4ebd2cbdb8e72f4ca",
+        "789c5d770cd6d9aa5cdaff34",
+        "ecc05746cd01bb2ee3a48534",
+        "f42760e1efdad9ad83ccdb8a",
+        "148cd4764c493673227c42cc",
+        "2caba0bb1bc82cfa9345eb31",
+        "5260c51f390b56c0c7f66353",
+        "9d2d08bff08d808631ac8ca4",
+        "476ed761ffd952e519e70b59",
+        "8318de278b8b98f4a204161b",
+        "ebea647a5d46bdbd184458f5",
+        "1aec6f8190fe79908e6ba5d7",
+        "3600327f77ac8e5b4454aa07",
+        "aa2701c9264cc1eb5707b31d",
         "2c7254d6f6e541b47113a4c5",
+        "d9ceaa753a5df8397e757f1e",
+        "c7d161c7fc1514460ab3b68e",
         "a42fb0eb0e7e1ceb38dfcb9c",
         "0cc52c26ababbcabc19c0068",
+        "60ae1164f2f6cd35c965cf58",
+        "7f878e09009a35bfa1513af3",
+        "7b4c612fdf383ae00dd7d228",
+        "e07242329e631e06515929d0",
+        "29df7fe5ffbfecbee8f4b267",
         "f372cdce9f850d431b77a6ab",
         "883c3258b811f1d20b9599ac",
         "70291cfd4a6f9510ca61fac6",
         "fdf75aa7f2bafba7cbb10eb1",
+        "3887cece03cd52110b47ce48",
         "a83a833299fa466049dc8c92",
         "ccc9dbc210e35c7d0e1c83a1",
         "4a8908afa1cdb867477b4073",
@@ -97901,6 +98784,7 @@
         "a2927e7103aaf8e5979873b0",
         "e38a2a662c101c5a56a6baeb",
         "b47e9dcdc5884dc1150e7947",
+        "775ca015bc6ea40052353f68",
         "7d7dd754cfb253ab4f6cae3a",
         "720e0f9ccbbc9de5a13f4a3c",
         "9457c2eb888cfec60e9129a0",
@@ -97913,6 +98797,7 @@
         "e63765d7ddc09f642723bac9",
         "3ea03a0738ce457e89a42262",
         "d3c2c744eec0fefd892ada9a",
+        "21260e35e7a05132d05326af",
         "5f1cdfd4b89eb6fb3607fd37"
       ]
     },
@@ -97921,20 +98806,20 @@
       "kind": "monthly",
       "period_start": "2026-12-01",
       "period_end": "2026-12-31",
-      "generated_at": "2026-12-22T11:36:21.285512+09:00",
+      "generated_at": "2026-12-23T10:10:45.126274+09:00",
       "is_complete": false,
-      "article_count": 713,
+      "article_count": 749,
       "category_counts": {
-        "tech": 196,
-        "parenting": 202,
-        "ai": 315
+        "parenting": 214,
+        "tech": 208,
+        "ai": 327
       },
-      "overview": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. ／ In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems… ／ To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games. NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 ／ Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… ／ Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
+      "overview": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT… ／ At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving… ／ OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to… NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 ／ Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… ／ Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-22T02:36:20.748861+00:00",
+        "attempted_at": "2026-12-23T01:10:44.575537+00:00",
         "model": null,
         "mode": "extractive",
         "new_reviews": 3,
@@ -97977,7 +98862,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-22T02:36:20.748861+00:00"
+        "last_success_at": "2026-12-23T01:10:44.575537+00:00"
       },
       "genre_briefs": [
         {
@@ -97985,28 +98870,12 @@
           "label": "生成AI",
           "stories": [
             {
-              "article_id": "a83a833299fa466049dc8c92",
+              "article_id": "ecc05746cd01bb2ee3a48534",
               "category": "ai",
-              "headline": "Introducing OpenAI Voyager",
-              "summary": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier.",
+              "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+              "summary": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/voyager/",
-              "source_label": "OpenAI 公式（本文の自動抜粋）",
-              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "OpenAI",
-              "origin_kind": "official",
-              "tags": [],
-              "review_method": "extractive",
-              "generated_at": "2026-12-22T02:36:20.748861+00:00",
-              "published_at": "2026-12-21T14:00:00Z"
-            },
-            {
-              "article_id": "a2927e7103aaf8e5979873b0",
-              "category": "ai",
-              "headline": "GPT-Ada helps physicists make progress on decades-old problems",
-              "summary": "In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems…",
-              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/gpt-ada-physics/",
+              "source_url": "https://openai.com/index/chatgpt-financial-services-updates/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
@@ -98015,24 +98884,40 @@
                 "models"
               ],
               "review_method": "extractive",
-              "generated_at": "2026-12-22T02:36:20.748861+00:00",
-              "published_at": "2026-12-21T06:00:00Z"
+              "generated_at": "2026-12-23T01:10:44.575537+00:00",
+              "published_at": "2026-12-22T19:00:00Z"
             },
             {
-              "article_id": "b47e9dcdc5884dc1150e7947",
+              "article_id": "2caba0bb1bc82cfa9345eb31",
               "category": "ai",
-              "headline": "The next generation of game development",
-              "summary": "To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.",
+              "headline": "An update on OpenAI’s approach to safety cases",
+              "summary": "At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/next-generation-game-development/",
+              "source_url": "https://openai.com/index/openai-safety-cases-update/",
               "source_label": "OpenAI 公式（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
               "provider": "OpenAI",
               "origin_kind": "official",
               "tags": [],
               "review_method": "extractive",
-              "generated_at": "2026-12-22T02:36:20.748861+00:00",
-              "published_at": "2026-12-21T05:44:00Z"
+              "generated_at": "2026-12-23T01:10:44.575537+00:00",
+              "published_at": "2026-12-22T12:00:00Z"
+            },
+            {
+              "article_id": "29df7fe5ffbfecbee8f4b267",
+              "category": "ai",
+              "headline": "Opening an OpenAI Office in Canada",
+              "summary": "OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "OpenAI",
+              "origin_kind": "official",
+              "tags": [],
+              "review_method": "extractive",
+              "generated_at": "2026-12-23T01:10:44.575537+00:00",
+              "published_at": "2026-12-22T00:00:00Z"
             }
           ]
         },
@@ -98131,21 +99016,28 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 246,
+          "count": 256,
           "publisher_count": 47,
-          "summary": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems… To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.",
+          "summary": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT… At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving… OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to…",
           "evidence_ids": [
-            "a42fb0eb0e7e1ceb38dfcb9c",
-            "883c3258b811f1d20b9599ac",
-            "70291cfd4a6f9510ca61fac6"
+            "ecc05746cd01bb2ee3a48534",
+            "476ed761ffd952e519e70b59",
+            "a42fb0eb0e7e1ceb38dfcb9c"
           ],
           "article_ids": [
+            "ecc05746cd01bb2ee3a48534",
+            "2caba0bb1bc82cfa9345eb31",
+            "476ed761ffd952e519e70b59",
             "a42fb0eb0e7e1ceb38dfcb9c",
+            "e07242329e631e06515929d0",
+            "29df7fe5ffbfecbee8f4b267",
             "883c3258b811f1d20b9599ac",
             "70291cfd4a6f9510ca61fac6",
+            "3887cece03cd52110b47ce48",
             "a83a833299fa466049dc8c92",
             "a2927e7103aaf8e5979873b0",
             "b47e9dcdc5884dc1150e7947",
+            "775ca015bc6ea40052353f68",
             "7d7dd754cfb253ab4f6cae3a",
             "0783f374f7cfd2bf3a0541b8",
             "92a5973c8edde63dc935d0c0",
@@ -98168,6 +99060,7 @@
             "494e9b04435cf351a55ca36e",
             "86a627a0166befdd4b44d541",
             "08e1f0c1c2823173a049922c",
+            "dab95af79a9d0ae16875e0f0",
             "7c15fd57808ee982356c4304",
             "aa43de7b8bca990c3e44fdfa",
             "33c93ab6e5174d42bc450532",
@@ -98179,9 +99072,11 @@
             "0e65a1f4bf74628d17c21176",
             "8afaeda46a26aac7a6266c1a",
             "3ad9c58281ba2aa72f705105",
+            "09468965f3af39cbd574c97a",
             "a11d94a7e345e500fd1bc55c",
             "404480eb50624866c6e6802e",
             "78a63cb449062984e8888211",
+            "4d09f5f4a8e604d966b5828c",
             "ea437e5b6dd50970aaa01a07",
             "a0c31d98aee3d8f8f8fb02b0",
             "2f1abae3bd91d8f27d751687",
@@ -98195,6 +99090,7 @@
             "0f95773f862ea050143c185f",
             "5ffe700f4b38594738b0db34",
             "150279d64153606ce8a126b3",
+            "eaa524db6fc862263ef75476",
             "4533902554ba046448d61365",
             "560746cafab364529e5f2eff",
             "14d5b595a5c19cc0bcc4417a",
@@ -98209,7 +99105,6 @@
             "1997520b32712f101c230ba0",
             "3aa69c63b591263ebdaa56a4",
             "f79c6b03a007a27958b42c34",
-            "dab95af79a9d0ae16875e0f0",
             "65a7873641b1d9512c17468a",
             "e7a684a4b277d399c3d303c9",
             "e4eb3ffb6486c8022b6685ad",
@@ -98217,12 +99112,12 @@
             "2a671917e641f5c12a29e3e0",
             "dc406def0625944dfb610c7b",
             "aa621e990a8d3d993cddc4a1",
+            "5d8d312a0c69de660f226508",
+            "ef45afe8fe388e84eed81c8d",
             "f71e1e943f68424b9419e980",
             "698c71ceaf413ee2c87d99cb",
-            "5d8d312a0c69de660f226508",
             "85922f7ae674d3f70532a82e",
             "642ec75d0e62ad2638df40e1",
-            "ef45afe8fe388e84eed81c8d",
             "04155a9b68aecbb9ca72236a",
             "4c259c46eaa874f7eb23beec",
             "90bf67130c5d2a555c1efd56",
@@ -98395,21 +99290,29 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 192,
-          "publisher_count": 90,
+          "count": 203,
+          "publisher_count": 92,
           "summary": "NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
           "evidence_ids": [
-            "8d4565522042de7fe44f55aa",
-            "0cc52c26ababbcabc19c0068",
-            "ccc9dbc210e35c7d0e1c83a1"
+            "789c5d770cd6d9aa5cdaff34",
+            "148cd4764c493673227c42cc",
+            "9d2d08bff08d808631ac8ca4"
           ],
           "article_ids": [
-            "8d4565522042de7fe44f55aa",
+            "789c5d770cd6d9aa5cdaff34",
+            "148cd4764c493673227c42cc",
+            "9d2d08bff08d808631ac8ca4",
+            "8318de278b8b98f4a204161b",
+            "1aec6f8190fe79908e6ba5d7",
+            "3600327f77ac8e5b4454aa07",
+            "aa2701c9264cc1eb5707b31d",
             "0cc52c26ababbcabc19c0068",
+            "7b4c612fdf383ae00dd7d228",
             "ccc9dbc210e35c7d0e1c83a1",
             "4a8908afa1cdb867477b4073",
             "e90fe2e9525c05b432bd30b8",
             "ab7e392167818a80750f6e2f",
+            "21260e35e7a05132d05326af",
             "5f1cdfd4b89eb6fb3607fd37",
             "1eaa47fbb765d87d57e4ea42",
             "2f0ab54be73a28dc97fbdecf",
@@ -98429,6 +99332,7 @@
             "2c238f80575797f5624d2e4d",
             "3f998c430e2aa4a86ab1fca3",
             "9213ef1652f492ee16a5b08e",
+            "f837c93914d2d930d75a5c7c",
             "cbaeacf199acb87b8db0a517",
             "6e6b02c1f94ebaffce5b4ede",
             "53548a3c7beac5d8e88efeea",
@@ -98443,6 +99347,7 @@
             "f3dabbd03a8b0c0b1b2302ad",
             "bcfc8ed464a9e995d88d8310",
             "e70233deebb11de0c715543c",
+            "849b55708d46cc63a56acad0",
             "56cdf89f156bb3c4db676cb3",
             "648cd363d0a2588f94e53925",
             "766ee644ba36ea5a0a0634c2",
@@ -98487,6 +99392,7 @@
             "a1e99a64119b34a69aeddba0",
             "b46786e692d1955a6702fc1b",
             "d9283b8cd561675f3a50a823",
+            "9a00adc0cd77deca4fa44ec8",
             "f5c4cbffe82e7b303632004b",
             "68a62eab4c7222c027945c5f",
             "57140435537c3b4b6db251aa",
@@ -98605,16 +99511,22 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 187,
-          "publisher_count": 73,
+          "count": 198,
+          "publisher_count": 74,
           "summary": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
           "evidence_ids": [
-            "2c7254d6f6e541b47113a4c5",
-            "fdf75aa7f2bafba7cbb10eb1",
-            "60bd499ee9d910c3aa204d62"
+            "f96233a4ebd2cbdb8e72f4ca",
+            "f42760e1efdad9ad83ccdb8a",
+            "5260c51f390b56c0c7f66353"
           ],
           "article_ids": [
+            "f96233a4ebd2cbdb8e72f4ca",
+            "f42760e1efdad9ad83ccdb8a",
+            "5260c51f390b56c0c7f66353",
+            "ebea647a5d46bdbd184458f5",
             "2c7254d6f6e541b47113a4c5",
+            "c7d161c7fc1514460ab3b68e",
+            "7f878e09009a35bfa1513af3",
             "fdf75aa7f2bafba7cbb10eb1",
             "60bd499ee9d910c3aa204d62",
             "21a9f39f23a0cd08c2aee2c1",
@@ -98628,9 +99540,11 @@
             "751600bb099479b238610009",
             "0d931c828fd78d31df113b07",
             "aa320c5a612b8fdc02e2ecc1",
+            "59811d85ac99cbe136a5bd0d",
             "2a31a020829490261cee2e40",
             "523bd0e9361752d0b09f5892",
             "2bffe51bba5185c958a6476d",
+            "bf80eb25cafdac2881441013",
             "f72ae0093b1c0163c4ecf988",
             "d5e67bfcda43926fb9484a4b",
             "2c9b6a27de3ab653fdef89d0",
@@ -98656,6 +99570,7 @@
             "11920967a051902b89d72d49",
             "0d32aa0cf6bf35e415fd8a60",
             "7c225e9da37b250aa396e6c3",
+            "d1618a1c75dac95923d6f42c",
             "634f57151828f6a33392e737",
             "71f31f758eddc4dc4b639db2",
             "809707e8bb8ce3b31f566b6a",
@@ -98681,6 +99596,7 @@
             "e6cbe4cb83bddbd9523b0abb",
             "50ca805a27edb49edb32da33",
             "00e78291b3e6db5e68c5ab05",
+            "b8aad4b321af13ffec3f4b52",
             "4872707b12615a261909eae3",
             "036b1baeb6761d7297f6ef6a",
             "367053f87c69c152cfa7bde7",
@@ -98726,6 +99642,7 @@
             "83739374a37ff1ae48d151e2",
             "a1757fc88c20c3f65e5aa745",
             "8d9dbb0c4aaffc7ae4548d88",
+            "e36f32c355638ab156e5524c",
             "f545a00c3a15373db82598ed",
             "e858610aed36418b197e967f",
             "1acfffbf75be1fb187618c82",
@@ -98818,15 +99735,16 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 59,
+          "count": 60,
           "publisher_count": 21,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
+            "d9ceaa753a5df8397e757f1e",
             "f372cdce9f850d431b77a6ab",
-            "5d066a2c8c1055e7669c7d4b",
-            "dd108b7572b5afd72837688b"
+            "5d066a2c8c1055e7669c7d4b"
           ],
           "article_ids": [
+            "d9ceaa753a5df8397e757f1e",
             "f372cdce9f850d431b77a6ab",
             "9457c2eb888cfec60e9129a0",
             "5d066a2c8c1055e7669c7d4b",
@@ -98903,7 +99821,7 @@
           ],
           "insight": "育児相談を扱うサービスは、回答の速さに加えて専門家へつなぐ導線を確認したい。",
           "question": "保護者が困った時に、相談先の選択や予約の負担を減らせるか。",
-          "count": 14,
+          "count": 15,
           "publisher_count": 10,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
@@ -98920,6 +99838,7 @@
             "a9941de2c9d38d4552991625",
             "5a0bb9c6a6b6107be6f762e0",
             "4d368d7a197ad31ae0762dcb",
+            "a9a38e223400dd815d0942df",
             "2d61a15aecaf2692481803e2",
             "23de68bc5268022782dc7ee6",
             "3162b9f4043b182348f96fc5",
@@ -98935,18 +99854,18 @@
           "category": "ai",
           "label": "生成AI：本文からの簡易まとめ",
           "required_ids": [
-            "a83a833299fa466049dc8c92",
-            "a2927e7103aaf8e5979873b0",
-            "b47e9dcdc5884dc1150e7947"
+            "ecc05746cd01bb2ee3a48534",
+            "2caba0bb1bc82cfa9345eb31",
+            "29df7fe5ffbfecbee8f4b267"
           ],
-          "observation": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. ／ In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems… ／ To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.",
+          "observation": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT… ／ At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving… ／ OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to…",
           "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
           "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
           "review_method": "extractive",
           "evidence_ids": [
-            "a83a833299fa466049dc8c92",
-            "a2927e7103aaf8e5979873b0",
-            "b47e9dcdc5884dc1150e7947"
+            "ecc05746cd01bb2ee3a48534",
+            "2caba0bb1bc82cfa9345eb31",
+            "29df7fe5ffbfecbee8f4b267"
           ]
         },
         {
@@ -98984,14 +99903,35 @@
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
-        "8d4565522042de7fe44f55aa",
+        "f96233a4ebd2cbdb8e72f4ca",
+        "789c5d770cd6d9aa5cdaff34",
+        "ecc05746cd01bb2ee3a48534",
+        "f42760e1efdad9ad83ccdb8a",
+        "148cd4764c493673227c42cc",
+        "2caba0bb1bc82cfa9345eb31",
+        "5260c51f390b56c0c7f66353",
+        "9d2d08bff08d808631ac8ca4",
+        "476ed761ffd952e519e70b59",
+        "8318de278b8b98f4a204161b",
+        "ebea647a5d46bdbd184458f5",
+        "1aec6f8190fe79908e6ba5d7",
+        "3600327f77ac8e5b4454aa07",
+        "aa2701c9264cc1eb5707b31d",
         "2c7254d6f6e541b47113a4c5",
+        "d9ceaa753a5df8397e757f1e",
+        "c7d161c7fc1514460ab3b68e",
         "a42fb0eb0e7e1ceb38dfcb9c",
         "0cc52c26ababbcabc19c0068",
+        "60ae1164f2f6cd35c965cf58",
+        "7f878e09009a35bfa1513af3",
+        "7b4c612fdf383ae00dd7d228",
+        "e07242329e631e06515929d0",
+        "29df7fe5ffbfecbee8f4b267",
         "f372cdce9f850d431b77a6ab",
         "883c3258b811f1d20b9599ac",
         "70291cfd4a6f9510ca61fac6",
         "fdf75aa7f2bafba7cbb10eb1",
+        "3887cece03cd52110b47ce48",
         "a83a833299fa466049dc8c92",
         "ccc9dbc210e35c7d0e1c83a1",
         "4a8908afa1cdb867477b4073",
@@ -99000,6 +99940,7 @@
         "a2927e7103aaf8e5979873b0",
         "e38a2a662c101c5a56a6baeb",
         "b47e9dcdc5884dc1150e7947",
+        "775ca015bc6ea40052353f68",
         "7d7dd754cfb253ab4f6cae3a",
         "720e0f9ccbbc9de5a13f4a3c",
         "9457c2eb888cfec60e9129a0",
@@ -99012,6 +99953,7 @@
         "e63765d7ddc09f642723bac9",
         "3ea03a0738ce457e89a42262",
         "d3c2c744eec0fefd892ada9a",
+        "21260e35e7a05132d05326af",
         "5f1cdfd4b89eb6fb3607fd37",
         "6492609226d80aa2496db2b3",
         "698db10a9571b8f97b35fead",
@@ -99039,6 +99981,7 @@
         "08e1f0c1c2823173a049922c",
         "1b0b45922a28051d15f1fa5f",
         "9ac3a5c3617da4b685696a8e",
+        "dab95af79a9d0ae16875e0f0",
         "7c15fd57808ee982356c4304",
         "711963e696d68c7165c89cd2",
         "c0e0e65ed5779a174031e2e5",
@@ -99057,6 +100000,7 @@
         "aa320c5a612b8fdc02e2ecc1",
         "384a41ad30a6fbdcd1c68ea6",
         "c8e8f1f11a33672e806bdbb6",
+        "59811d85ac99cbe136a5bd0d",
         "badda310cca07906cc76c487",
         "32dae8f78c86ea2c1a851a95",
         "251ac23ae4ad470a90048a59",
@@ -99070,6 +100014,7 @@
         "2bffe51bba5185c958a6476d",
         "d04d19a8e2bdfbc13e5d31bc",
         "0e65a1f4bf74628d17c21176",
+        "bf80eb25cafdac2881441013",
         "62e3761af84d2c594d288a24",
         "8afaeda46a26aac7a6266c1a",
         "2c238f80575797f5624d2e4d",
@@ -99079,6 +100024,7 @@
         "f196394e127b3cb1913dd13d",
         "6485802a5795a0a428dec480",
         "3ad9c58281ba2aa72f705105",
+        "09468965f3af39cbd574c97a",
         "a11d94a7e345e500fd1bc55c",
         "3f998c430e2aa4a86ab1fca3",
         "6bc687da2285bdb662cd6a9f",
@@ -99094,12 +100040,14 @@
         "9213ef1652f492ee16a5b08e",
         "78a63cb449062984e8888211",
         "c529078d98f06f024cd79c28",
+        "f837c93914d2d930d75a5c7c",
         "cbaeacf199acb87b8db0a517",
         "6e6b02c1f94ebaffce5b4ede",
         "cf8d0984f675ce288c757d30",
         "5dc7555a6eb60f0342d9336e",
         "2726f1f299e57fd07313e114",
         "6c5bc1a56cc31fb105f10177",
+        "4d09f5f4a8e604d966b5828c",
         "53548a3c7beac5d8e88efeea",
         "3a60f914be0f7df82e4479e6",
         "1e1eb6b08a3e7b56d3f387db",
@@ -99130,6 +100078,7 @@
         "0f95773f862ea050143c185f",
         "5ffe700f4b38594738b0db34",
         "150279d64153606ce8a126b3",
+        "eaa524db6fc862263ef75476",
         "4533902554ba046448d61365",
         "560746cafab364529e5f2eff",
         "9cfadffcb1af8068e0494bc3",
@@ -99147,12 +100096,14 @@
         "0d32aa0cf6bf35e415fd8a60",
         "960ed4d99782c817e9e26dee",
         "31ad9dd8caf0977acd574e18",
+        "849b55708d46cc63a56acad0",
         "02990a9c891633a971c444c1",
         "3ad17a7f9f49952189c13897",
         "27bad3e375269a6e81ba1ee4",
         "64bc1b79fb5d14ef95f177ab",
         "56cdf89f156bb3c4db676cb3",
         "7c225e9da37b250aa396e6c3",
+        "d1618a1c75dac95923d6f42c",
         "648cd363d0a2588f94e53925",
         "1a329ec124b27899e4d17df8",
         "634f57151828f6a33392e737",
@@ -99172,7 +100123,6 @@
         "c301ad85c47cf2f8df6932fb",
         "f79c6b03a007a27958b42c34",
         "2504de5259608afed62ce534",
-        "dab95af79a9d0ae16875e0f0",
         "65a7873641b1d9512c17468a",
         "e7a684a4b277d399c3d303c9",
         "e4eb3ffb6486c8022b6685ad",
@@ -99184,9 +100134,11 @@
         "b713a75fa3d2ad511744f163",
         "2bc9a6391e00e3c85dd1d40d",
         "2a671917e641f5c12a29e3e0",
-        "50bd711c4dadd931e9fd6184",
         "dc406def0625944dfb610c7b",
+        "50bd711c4dadd931e9fd6184",
         "aa621e990a8d3d993cddc4a1",
+        "5d8d312a0c69de660f226508",
+        "ef45afe8fe388e84eed81c8d",
         "de4b0e75ab3c4e9818f2b167",
         "90ae9fbd348d0b21720d4584",
         "1a1bb78a2d96bc12ea473d11",
@@ -99196,7 +100148,6 @@
         "d3cadaf761f51949518de55a",
         "446d6927d79d9aee12bbc652",
         "698c71ceaf413ee2c87d99cb",
-        "5d8d312a0c69de660f226508",
         "c52d3555d167877c1d4af2a2",
         "6699333c5f98286f7d460c10",
         "693473d307e43aaed44d1d2a",
@@ -99210,7 +100161,6 @@
         "3f94bf311be6758f2fe77a1c",
         "642ec75d0e62ad2638df40e1",
         "20ee947160dab356a6e0031f",
-        "ef45afe8fe388e84eed81c8d",
         "49860f11ece25249acfa411a",
         "9154f6f7cb4db9326c39bc27",
         "60befc53e562deb0776ba6c6",
@@ -99229,9 +100179,9 @@
         "00af3f91222e969e1133ec84",
         "16e1a95cbff46db940398515",
         "89f1f6297f6508da44117bdb",
+        "8364f51199ceb60d24f40805",
         "d1e3c1c59bdf4a7fb354089a",
         "f0ac8fb7fe7c4aee1503fdee",
-        "8364f51199ceb60d24f40805",
         "5c95038ad6ff3f55c0bb47b6",
         "4946b1789e4578ee4892b033",
         "8f5f075a5a11df6e5f66ecd0",
@@ -99264,6 +100214,7 @@
         "a6ee5870bc26a90b3a6d67c1",
         "ffea2cd2e03c17abaf5847ee",
         "00e78291b3e6db5e68c5ab05",
+        "b8aad4b321af13ffec3f4b52",
         "39b76d8815e09f1fd0abbaa0",
         "4ead145899c9dee903243f14",
         "4872707b12615a261909eae3",
@@ -99310,6 +100261,7 @@
         "41f6adba08439dcb5fa5836c",
         "c8c53a2368dfcd140914c24a",
         "d7ce619abcf4a7c75bd91237",
+        "9a00adc0cd77deca4fa44ec8",
         "f5c4cbffe82e7b303632004b",
         "68a62eab4c7222c027945c5f",
         "4782864113a14e5e5bf70a66",
@@ -99400,6 +100352,8 @@
         "b6ac7d8f3e6edd9ac3ea3905",
         "8d9dbb0c4aaffc7ae4548d88",
         "4d368d7a197ad31ae0762dcb",
+        "e36f32c355638ab156e5524c",
+        "a9a38e223400dd815d0942df",
         "f545a00c3a15373db82598ed",
         "e858610aed36418b197e967f",
         "10723b8de58006022c3fb926",
@@ -99569,6 +100523,7 @@
         "896b2c0c68621933bbe9c626",
         "d293ba627bee840ba994eae5",
         "f0838befb7377a4a3ed0755b",
+        "038ae6578884ad70811f98e2",
         "6af0e010357dcce9223bbc83",
         "e4a48921337e417c493435e4",
         "a78bee8ec3cdf6fc45de5512",
@@ -99700,10 +100655,10 @@
       ]
     }
   },
-  "report_updated_at": "2026-12-22T11:36:21.285512+09:00",
+  "report_updated_at": "2026-12-23T10:10:45.126274+09:00",
   "editorial_generation": {
     "status": "ok",
-    "attempted_at": "2026-12-22T02:36:20.748861+00:00",
+    "attempted_at": "2026-12-23T01:10:44.575537+00:00",
     "model": null,
     "mode": "extractive",
     "new_reviews": 3,
@@ -99746,7 +100701,7 @@
       ],
       "last_success_at": "2026-11-18T21:00:15.021788+00:00"
     },
-    "last_success_at": "2026-12-22T02:36:20.748861+00:00"
+    "last_success_at": "2026-12-23T01:10:44.575537+00:00"
   },
   "topic_definitions": [
     {
@@ -99823,20 +100778,22 @@
       {
         "provider": "OpenAI",
         "story": {
-          "article_id": "a83a833299fa466049dc8c92",
+          "article_id": "ecc05746cd01bb2ee3a48534",
           "category": "ai",
-          "headline": "Introducing OpenAI Voyager",
-          "summary": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier.",
+          "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "summary": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
           "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-          "source_url": "https://openai.com/index/voyager/",
+          "source_url": "https://openai.com/index/chatgpt-financial-services-updates/",
           "source_label": "OpenAI 公式（本文の自動抜粋）",
           "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
           "provider": "OpenAI",
           "origin_kind": "official",
-          "tags": [],
+          "tags": [
+            "models"
+          ],
           "review_method": "extractive",
-          "generated_at": "2026-12-22T02:36:20.748861+00:00",
-          "published_at": "2026-12-21T14:00:00Z"
+          "generated_at": "2026-12-23T01:10:44.575537+00:00",
+          "published_at": "2026-12-22T19:00:00Z"
         }
       },
       {
@@ -100256,11 +101213,11 @@
     ]
   },
   "picks": [
-    "a42fb0eb0e7e1ceb38dfcb9c",
-    "f372cdce9f850d431b77a6ab",
-    "8d4565522042de7fe44f55aa",
-    "0cc52c26ababbcabc19c0068",
-    "2c7254d6f6e541b47113a4c5",
-    "fdf75aa7f2bafba7cbb10eb1"
+    "0c603c01976a4853c6aa581c",
+    "ecc05746cd01bb2ee3a48534",
+    "789c5d770cd6d9aa5cdaff34",
+    "148cd4764c493673227c42cc",
+    "f96233a4ebd2cbdb8e72f4ca",
+    "f42760e1efdad9ad83ccdb8a"
   ]
 }
