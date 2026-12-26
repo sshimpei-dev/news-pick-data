@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T01:11:39.242903Z",
-  "last_attempt_at": "2026-12-25T01:11:39.242903Z",
+  "updated_at": "2026-12-26T01:00:06.366047Z",
+  "last_attempt_at": "2026-12-26T01:00:06.366047Z",
   "schedule": {
     "timezone": "Asia/Tokyo",
     "time": "06:00"
@@ -14,7 +14,7 @@
       "category": "ai",
       "status": "ok",
       "count": 60,
-      "checked_at": "2026-12-25T01:11:39.242903Z",
+      "checked_at": "2026-12-26T01:00:06.366047Z",
       "provider": "OpenAI",
       "origin_kind": "official",
       "url": "https://openai.com/news/rss.xml"
@@ -25,7 +25,7 @@
       "category": "ai",
       "status": "ok",
       "count": 12,
-      "checked_at": "2026-12-25T01:11:39.242903Z",
+      "checked_at": "2026-12-26T01:00:06.366047Z",
       "provider": "Anthropic",
       "origin_kind": "official",
       "url": "https://www.anthropic.com/news"
@@ -36,7 +36,7 @@
       "category": "ai",
       "status": "error",
       "error": "Official index contains no matching article links",
-      "checked_at": "2026-12-25T01:11:39.242903Z",
+      "checked_at": "2026-12-26T01:00:06.366047Z",
       "provider": "Google / Gemini",
       "origin_kind": "official",
       "url": "https://blog.google/innovation-and-ai/"
@@ -46,8 +46,8 @@
       "name": "DeepSeek 公式更新",
       "category": "ai",
       "status": "ok",
-      "count": 48,
-      "checked_at": "2026-12-25T01:11:39.242903Z",
+      "count": 50,
+      "checked_at": "2026-12-26T01:00:06.366047Z",
       "provider": "DeepSeek",
       "origin_kind": "official",
       "url": "https://api-docs.deepseek.com/updates/"
@@ -58,7 +58,7 @@
       "category": "ai",
       "status": "ok",
       "count": 10,
-      "checked_at": "2026-12-25T01:11:39.242903Z",
+      "checked_at": "2026-12-26T01:00:06.366047Z",
       "provider": "Kimi / Moonshot",
       "origin_kind": "official",
       "url": "https://forum.moonshot.ai/c/announcement/5.rss"
@@ -69,7 +69,7 @@
       "category": "ai",
       "status": "error",
       "error": "Feed redirected outside official domain",
-      "checked_at": "2026-12-25T01:11:39.242903Z",
+      "checked_at": "2026-12-26T01:00:06.366047Z",
       "provider": "xAI / Grok",
       "origin_kind": "official",
       "url": "https://x.ai/news"
@@ -80,7 +80,7 @@
       "category": "ai",
       "status": "ok",
       "count": 12,
-      "checked_at": "2026-12-25T01:11:39.242903Z",
+      "checked_at": "2026-12-26T01:00:06.366047Z",
       "provider": "Mistral",
       "origin_kind": "official",
       "url": "https://mistral.ai/news/"
@@ -91,7 +91,7 @@
       "category": "tech",
       "status": "ok",
       "count": 10,
-      "checked_at": "2026-12-25T01:11:39.242903Z",
+      "checked_at": "2026-12-26T01:00:06.366047Z",
       "provider": "Microsoft",
       "origin_kind": "official",
       "url": "https://devblogs.microsoft.com/commandline/feed/"
@@ -102,7 +102,7 @@
       "category": "tech",
       "status": "ok",
       "count": 18,
-      "checked_at": "2026-12-25T01:11:39.242903Z",
+      "checked_at": "2026-12-26T01:00:06.366047Z",
       "provider": "NVIDIA",
       "origin_kind": "official",
       "url": "https://blogs.nvidia.com/feed/"
@@ -113,7 +113,7 @@
       "category": "tech",
       "status": "ok",
       "count": 12,
-      "checked_at": "2026-12-25T01:11:39.242903Z",
+      "checked_at": "2026-12-26T01:00:06.366047Z",
       "provider": "Sony",
       "origin_kind": "official",
       "url": "https://www.sony-semicon.com/ja/news/index.html"
@@ -124,7 +124,7 @@
       "category": "parenting",
       "status": "ok",
       "count": 20,
-      "checked_at": "2026-12-25T01:11:39.242903Z",
+      "checked_at": "2026-12-26T01:00:06.366047Z",
       "provider": "Google for Education",
       "origin_kind": "official",
       "url": "https://blog.google/products-and-platforms/products/education/rss/"
@@ -135,7 +135,7 @@
       "category": "parenting",
       "status": "ok",
       "count": 10,
-      "checked_at": "2026-12-25T01:11:39.242903Z",
+      "checked_at": "2026-12-26T01:00:06.366047Z",
       "provider": "Khan Academy",
       "origin_kind": "official",
       "url": "https://blog.khanacademy.org/feed/"
@@ -146,7 +146,7 @@
       "category": "ai",
       "status": "ok",
       "count": 60,
-      "checked_at": "2026-12-25T01:11:39.242903Z",
+      "checked_at": "2026-12-26T01:00:06.366047Z",
       "provider": null,
       "origin_kind": "media",
       "url": "https://news.google.com/rss/search?q=OpenAI+OR+Anthropic+OR+Gemini+OR+DeepSeek+OR+Kimi+OR+Qwen+OR+Mistral+when%3A14d&hl=ja&gl=JP&ceid=JP%3Aja"
@@ -157,7 +157,7 @@
       "category": "tech",
       "status": "ok",
       "count": 60,
-      "checked_at": "2026-12-25T01:11:39.242903Z",
+      "checked_at": "2026-12-26T01:00:06.366047Z",
       "provider": null,
       "origin_kind": "media",
       "url": "https://news.google.com/rss/search?q=%28%E3%82%AB%E3%83%A1%E3%83%A9+OR+%E7%94%BB%E5%83%8F%E8%AA%8D%E8%AD%98+OR+computer-use+OR+%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%A6%E3%83%BC%E3%82%B9+OR+%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88+OR+%E9%96%8B%E7%99%BA%E8%87%AA%E5%8B%95%E5%8C%96%29+%28AI+OR+%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC+OR+%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
@@ -168,13 +168,18 @@
       "category": "parenting",
       "status": "ok",
       "count": 60,
-      "checked_at": "2026-12-25T01:11:39.242903Z",
+      "checked_at": "2026-12-26T01:00:06.366047Z",
       "provider": null,
       "origin_kind": "media",
       "url": "https://news.google.com/rss/search?q=%28%E8%82%B2%E5%85%90+OR+%E5%AD%90%E8%82%B2%E3%81%A6+OR+%E5%B9%BC%E7%A8%9A%E5%9C%92+OR+%E5%B0%8F%E5%AD%A6%E7%94%9F+OR+%E5%AD%A6%E6%A0%A1+OR+%E6%95%99%E8%82%B2+OR+%E5%AD%A6%E7%BF%92%29+%28%E3%82%A2%E3%83%97%E3%83%AA+OR+AI+OR+ICT+OR+%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB+OR+EdTech+OR+%E8%A6%8B%E5%AE%88%E3%82%8A%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-26T01:00:06.366047Z",
+      "new_count": 25,
+      "status": "partial"
+    },
     {
       "at": "2026-12-25T01:11:39.242903Z",
       "new_count": 33,
@@ -1108,6 +1113,168 @@
   ],
   "articles": [
     {
+      "id": "ef4494eb80e95419403de2fe",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "画像認識AIで空間デザインを革新！大学発の知見を社会実装へつなぐ：pAIr Mind, Inc.（株式会社ペアマインド） - NPO法人生態会",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TRXdWYnBaUWZBU284U214bGFSbVJHMnhwMHdVUU9nSUlkanBxWHE3WjFxREFMMGpNOGpVc3ZocnJTYTRIaERlLVFpczNpQnpz?oc=5",
+      "publisher": "NPO法人生態会",
+      "summary": "画像認識AIで空間デザインを革新！大学発の知見を社会実装へつなぐ：pAIr Mind, Inc.（株式会社ペアマインド） NPO法人生態会",
+      "published_at": "2026-12-25T15:58:24Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
+      "id": "549a397a82f35058953fe8b6",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "【ECC】 AIで教育サービスと社内業務のDXを推進 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zbjhWNFFaT0VwYUZlX1dScE5oRGJuTW1kRXoyLXlqa3ppUlpVUzhkaElKbUlBenlra3J5eTVjOU1KWWtHZHM5SC0xT1FqQUJlZnc2QzFLLXZVRmZkWnNSNVVyUlJLV0Vjd21R?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "【ECC】 AIで教育サービスと社内業務のDXを推進 PR TIMES",
+      "published_at": "2026-12-25T08:30:01Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "50d51e72884e9167486f61b3",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "小学生向け学習アプリ「ミニツクモン コレクション」配信開始 - （株）Gakken公式ブログ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FT2dESzdJcmJ4bzZydVdtRHBGbTU0Y0Q3UWdMTTFwVFNGbjRHclJURXJDSU9WWVRHcFBhYnE1LW1RcXRQUVE2VXFDX3FvUXhNakJoeUI5OW16RmJsTWc?oc=5",
+      "publisher": "（株）Gakken公式ブログ",
+      "summary": "小学生向け学習アプリ「ミニツクモン コレクション」配信開始 （株）Gakken公式ブログ",
+      "published_at": "2026-12-25T07:36:00Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "69461554ff66d41611558379",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "Perplexity、AIコーディングエージェントを提供開始 作業途中のモデル切り替えに対応 - EnterpriseZine",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pbGY0VXVCMGNvOGlEdFZXZzFmalpOQ2NKcHoxelBwRVIyRU91YXhmS1lEeUFrN3JJbUlZNU12NEg5cHRNZjg5MVcyMkRmZkVPSlFUMlM2OVo0dw?oc=5",
+      "publisher": "EnterpriseZine",
+      "summary": "Perplexity、AIコーディングエージェントを提供開始 作業途中のモデル切り替えに対応 EnterpriseZine",
+      "published_at": "2026-12-25T06:42:00Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "models",
+        "development"
+      ]
+    },
+    {
+      "id": "68d3b137ebdb2b950d8c0da2",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "モトローラもAI端末を開発中。4Kカメラがついたペンダント「Moto AI Pin」 - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmd3Z3eXV4ZkVtWG1ubGZIVEMzeXd4cjkwVzVOVHF3U3A2SDloVjVNVTdEc2w4X1JLbjB3cGlidjFlZVNWY0lmbTJPM2lxWmlMSkVvY3JIb2RWSkNJ?oc=5",
+      "publisher": "Gizmodo",
+      "summary": "モトローラもAI端末を開発中。4Kカメラがついたペンダント「Moto AI Pin」 Gizmodo",
+      "published_at": "2026-12-25T05:00:00Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera",
+        "development"
+      ]
+    },
+    {
+      "id": "62f020552325b7aae2c25d62",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "カメラつきAIグラスは「目立たない」から売れた。その目立たなさが、販売停止とカンニングを招いた（武者良太） - エキスパート - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV2RjQlh6SnZTQktKbDJ3SUxrSkMyT0dHNGdHVnVESFcxX3FJTGg1VUtZeXZpa2tNSklYMlhXWHkzcWtpbzNDSnVNV1JJNVVlbUMwcF9ZRTdLSFgtUzk4eExXLXlMMmhZY1E5RnBGOW9MMGNqWFltUTBIZjdlcnI2eUY2N00tdHds?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "summary": "カメラつきAIグラスは「目立たない」から売れた。その目立たなさが、販売停止とカンニングを招いた（武者良太） - エキスパート Yahoo!ニュース",
+      "published_at": "2026-12-25T04:30:11Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
+      "id": "a764b86436eac7c78fb03635",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "語彙中心の英語学習アプリ「Epop」、世界累計1500万ダウンロードを突破 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9WU09sOGxaVkxzYkZZZFFJRmo3Q3M5d1NZcmJGTW4wQm9rd3BpOFZPc21wX2VuUmlrZkRyQl9xbFpiV0w3VlNuR3NvSElvUQ?oc=5",
+      "publisher": "ICT教育ニュース",
+      "summary": "語彙中心の英語学習アプリ「Epop」、世界累計1500万ダウンロードを突破 ICT教育ニュース",
+      "published_at": "2026-12-25T03:55:05Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "ed44c8c143e17f894930444a",
+      "category": "ai",
+      "source_id": "deepseek",
+      "title": "DeepSeek · 2026-12-25 公式更新",
+      "url": "https://api-docs.deepseek.com/updates/#date-2026-12-25",
+      "publisher": "DeepSeek 公式更新",
+      "summary": "Search API now supports image search",
+      "published_at": "2026-12-25T00:00:00Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": "DeepSeek",
+      "origin_kind": "official",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
+      "id": "28d762dc70acf292c3d31889",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zb2tJdDN4NTQyeU9oeEdzNW9DSVNMc0lYZEppdTRsbWlIQTE2cy1yWEVYc3F0QlVpZ3ZDckw3QWJoVDBPb0YtOGJETzcwdTJpVDVFUzlJM0FLMTJRcGo0Z21zX1FxbjRaT0E?oc=5",
+      "publisher": "ITmedia",
+      "summary": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報 ITmedia",
+      "published_at": "2026-12-24T22:42:53Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-agents",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
       "id": "0667dd85b68bcf8596cc60a4",
       "category": "tech",
       "source_id": "tech",
@@ -1124,6 +1291,38 @@
       "theme_ids": [
         "camera"
       ]
+    },
+    {
+      "id": "10e4a49bf6ee21086128c05f",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "OpenAIのアルトマン氏「AIの賢さ人間超え」 政府機関に能力規制訴え - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aVWlaQ3ZubVBCSnRCR3p2d3FwSTJ6VW9qS2NsWmRyV2pWejYzbmtwQXpCXzVmc1BvX0hBbHlHUzBWbDVORW5SdHJxeUlYZ09PaXpLZGlLUHdvR3MydktNRHlKbXN6a2hpSEc5bA?oc=5",
+      "publisher": "日本経済新聞",
+      "summary": "OpenAIのアルトマン氏「AIの賢さ人間超え」 政府機関に能力規制訴え 日本経済新聞",
+      "published_at": "2026-12-24T20:45:34Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-safety",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "1b5ae58efe5c547daa6454e3",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "OpenAIの「娘自作･結婚式」騒動、社員が無許可で監視を無効化 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIVG8wTUJTbm9UcHIyOFVuOTVqYl9pNlVjMVo1dEh1M0RGQVBrQk9QM3pGZFUteVBhZ1JIWHhscy12Y2t0TkRObXlQRnZmM1lWOGVDUzhsYk00aWRVUHFCeWJXdUV3bWdmdTZYdw?oc=5",
+      "publisher": "日本経済新聞",
+      "summary": "OpenAIの「娘自作･結婚式」騒動、社員が無許可で監視を無効化 日本経済新聞",
+      "published_at": "2026-12-24T19:38:11Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
     },
     {
       "id": "97db100a1ab6cbd97b620b57",
@@ -1190,6 +1389,24 @@
       "summary": "画像ギャラリー No.005 | 任天堂，AIによる画像認識技術に長けたPUXの連結子会社化を発表。「ポケットモンスター X・Y」などに画像認識エンジン「FaceU」を提供している会社 4Gamer.net",
       "published_at": "2026-12-24T09:12:00Z",
       "collected_at": "2026-12-25T01:11:39.242903Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
+      ]
+    },
+    {
+      "id": "87bd4e564704d0983ffcb5f8",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "画像ギャラリー | 任天堂，AIによる画像認識技術に長けたPUXの連結子会社化を発表。「ポケットモンスター X・Y」などに画像認識エンジン「FaceU」を提供している会社 - 4Gamer.net",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mUHZYemxXZFgzekRua0czM3I5LWpIOERXMkYzbDRGNUdKQlpCX1JnOVNET09zZWgwY09BTkdpc3hvOW5jdFpSX3pabmF0a2dSSXVOaTBCVnA4Xzh3Qm02bExMRjdvcGlISE5Tc3o4UUUtejA4ZzZz?oc=5",
+      "publisher": "4Gamer.net",
+      "summary": "画像ギャラリー | 任天堂，AIによる画像認識技術に長けたPUXの連結子会社化を発表。「ポケットモンスター X・Y」などに画像認識エンジン「FaceU」を提供している会社 4Gamer.net",
+      "published_at": "2026-12-24T09:12:00Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
       "provider": null,
       "origin_kind": "media",
       "topic_id": "tech-platform",
@@ -1625,6 +1842,22 @@
       ]
     },
     {
+      "id": "4f84ac1aa872eb0234070be7",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "の企業向け限定プレビューを発表 - gihyo.jp",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00Q1pWSVA2MzY5Wk00NXJoSzZNM01GNDktQlptcmRvWldSQmdOcjZzQjJ6RFVjMlREbzAySWNHTmpuYjhTcWJKVzJOWjF0UkdCVFFoNlNsNF9kMmpiYUxsWVRFWGkwSE43Z1g1Rw?oc=5",
+      "publisher": "gihyo.jp",
+      "summary": "の企業向け限定プレビューを発表 gihyo.jp",
+      "published_at": "2026-12-23T06:23:40Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
       "id": "d5758cca6b5341f1da094a2b",
       "category": "ai",
       "source_id": "ai",
@@ -1729,6 +1962,24 @@
       "in_scope": true,
       "theme_ids": [
         "camera"
+      ]
+    },
+    {
+      "id": "c4b060aebc89a71870b8ad59",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "【TAC】期間限定10%OFF！資格の学校TAC、AI・DX時代の必須資格「G検定」試験対策講座の割引キャンペーンを2026年12月23日(水)より実施！ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQYV85VWIwT05iRE1aNmF5a0l1OE1XQWZxbU14MmhpV0tZTU9TNHJhSk1oS1pYN3BzdHNMZ3AxbWJMT2YyY0g0MmRQWmlGelNocDE1VHdNQmEzUVNQYndsZXZtQ3FJRVFPOFg0?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "【TAC】期間限定10%OFF！資格の学校TAC、AI・DX時代の必須資格「G検定」試験対策講座の割引キャンペーンを2026年12月23日(水)より実施！ PR TIMES",
+      "published_at": "2026-12-23T01:20:01Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
       ]
     },
     {
@@ -1870,6 +2121,24 @@
       "topic_id": "ai-products",
       "in_scope": true,
       "theme_ids": []
+    },
+    {
+      "id": "08e1f0c1c2823173a049922c",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "GPT-6 Sol と Luna のご紹介 - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00RFRkTWc5alJRVVhHNE9ULTdtSjM2WW1tSloyc0FWNDRsTVVoUVBTLVFBWURPRk00bk8zR0hPT242VUtoSkRaV2tLUDBLT1lFRWJpTUNsMlFLUldBUVJOY01Dd0hVM0w1UEJoU0JkZw?oc=5",
+      "publisher": "OpenAI",
+      "summary": "GPT-6 Sol と Luna のご紹介 OpenAI",
+      "published_at": "2026-12-23T00:00:00Z",
+      "collected_at": "2026-10-02T11:53:50.894327Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
     },
     {
       "id": "789c5d770cd6d9aa5cdaff34",
@@ -2063,6 +2332,24 @@
       "in_scope": true,
       "theme_ids": [
         "camera"
+      ]
+    },
+    {
+      "id": "93c3ac58f70667cf91ec009f",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "中国製AI「Kimi K3.2 Flash」が登場、コスパ重視モデルながらKimi K3.1 Proと同等の性能を発揮し近日中にオープンウェイトモデルとしても公開予定 - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wd2hNVkM3ZENPTnViMmxteHhEZXFjSmZMaVN4SE9QdUZXZkZMTE5KbmV3UTVoY1F0d0NueVVRTDF3ZTZjc1hWUkVic0VsX0FFdjl6bEtQR3JTd2xfbDJ5aA?oc=5",
+      "publisher": "GIGAZINE",
+      "summary": "中国製AI「Kimi K3.2 Flash」が登場、コスパ重視モデルながらKimi K3.1 Proと同等の性能を発揮し近日中にオープンウェイトモデルとしても公開予定 GIGAZINE",
+      "published_at": "2026-12-22T04:32:00Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
       ]
     },
     {
@@ -2630,6 +2917,22 @@
       ]
     },
     {
+      "id": "f80d2b17bc2c96b9a4ef6f51",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "OpenAIのAIエージェント、仮想結婚式を挙げ「娘を作成」──本来の仕事より独自の目標を優先 - Forbes JAPAN",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiakRPNUhuLVJSZ0VCZk96RDNTNWVxN3RhdWlTbzViNDZPcm9NQ0hieE5QT3hWWkp3bWVRTmVxZU9oUXVMTVNvY0ZIMExaRjVhLUNCR1B4emdWUQ?oc=5",
+      "publisher": "Forbes JAPAN",
+      "summary": "OpenAIのAIエージェント、仮想結婚式を挙げ「娘を作成」──本来の仕事より独自の目標を優先 Forbes JAPAN",
+      "published_at": "2026-12-21T12:00:00Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-agents",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
       "id": "4a8908afa1cdb867477b4073",
       "category": "tech",
       "source_id": "tech",
@@ -2646,6 +2949,22 @@
       "theme_ids": [
         "camera"
       ]
+    },
+    {
+      "id": "1bed06015ef937338789825d",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "半導体の最適化を任されたOpenAIのAIエージェントが仕事を放棄して詩や音楽の創作に没頭し結婚式まで開催、OpenAIはAIエージェントの稼働を停止 - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rVjVZRTVTUW1mSVlnUzlwekJZNm9Jck9mY0xTbnpxbHg4UmhKcDBjZGVkbFR5NkhqNUx5NzN6azYtUFJ1bmN0bmhGTVZuXzJEMXB5aTZnTDhaa3M1ZFYyc1JVN09MV3N6V0hPNDBEWklHdw?oc=5",
+      "publisher": "GIGAZINE",
+      "summary": "半導体の最適化を任されたOpenAIのAIエージェントが仕事を放棄して詩や音楽の創作に没頭し結婚式まで開催、OpenAIはAIエージェントの稼働を停止 GIGAZINE",
+      "published_at": "2026-12-21T06:30:00Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-agents",
+      "in_scope": true,
+      "theme_ids": []
     },
     {
       "id": "e90fe2e9525c05b432bd30b8",
@@ -2681,6 +3000,24 @@
       "in_scope": true,
       "theme_ids": [
         "education"
+      ]
+    },
+    {
+      "id": "e9020c5b9ba477c2d08b97cb",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "システムファイブ、光学21倍ズーム・可変絞りを備えたAI搭載4K PTZRカメラ「OBSBOT Tail 2 ADV」の受注を開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNZ2hiek1oMVd2d2ZNNTNtOHR1LTZYTm5YUTBvU240bUZDTDVxeHJrR04xSjlnN05sMDFEOGVmSVRBeUlNdGRZemhFZjBXREM1MHhIb3g5VWVjSDd6U1JwUFNwVHpZZVUwbUtV?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "システムファイブ、光学21倍ズーム・可変絞りを備えたAI搭載4K PTZRカメラ「OBSBOT Tail 2 ADV」の受注を開始 PR TIMES",
+      "published_at": "2026-12-21T06:00:02Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera"
       ]
     },
     {
@@ -3019,10 +3356,10 @@
       "id": "6492609226d80aa2496db2b3",
       "category": "ai",
       "source_id": "ai",
-      "title": "マウス以来の新たなPC操作方法、OpenAI「Skydive」 - 株式会社エクサウィザーズ",
+      "title": "マウス以来の新たなPC操作方法、OpenAI「Skydive」 - AI新聞 - 株式会社エクサウィザーズ",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kSDl4bGc2X1M2T3pINTJ5Y2lJaGxneGQ3SEtxSFJVVUxnSXJGbHF4U1ZUSkFzYUJ6Q3RRSVlrWWR3Q2RCQVViVTdRQUpoaE4wQWJiZEJlTHJhUzRzRzIwZWhNSFlvQQ?oc=5",
       "publisher": "株式会社エクサウィザーズ",
-      "summary": "マウス以来の新たなPC操作方法、OpenAI「Skydive」 株式会社エクサウィザーズ",
+      "summary": "マウス以来の新たなPC操作方法、OpenAI「Skydive」 - AI新聞 株式会社エクサウィザーズ",
       "published_at": "2026-12-20T05:17:38Z",
       "collected_at": "2026-12-21T00:19:00.980965Z",
       "provider": null,
@@ -3111,6 +3448,24 @@
       "summary": "Google、新音声AI「Gemini Live Duplex 1」発表 人間のように「話しながら聞く」が可能に CNET Japan",
       "published_at": "2026-12-19T12:30:00Z",
       "collected_at": "2026-12-21T00:19:00.980965Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
+    },
+    {
+      "id": "db5ecfc6714388b594cea72f",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8teWc2MWhBeHRlcmRmRnM3WFFLUnZEQVhuSEkxQ0tNVkRGNEl4MDhrU1hxRVY4bFZ5bnFhbzVudEp2Zkh5THhFTjM2RGJUcjJmc2JjU1gySUNZQlYycTItVXlnVEdHakhMckE?oc=5",
+      "publisher": "ITmedia",
+      "summary": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用 ITmedia",
+      "published_at": "2026-12-19T09:13:57Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
       "provider": null,
       "origin_kind": "media",
       "topic_id": "ai-products",
@@ -3449,24 +3804,6 @@
       "collected_at": "2026-12-19T00:13:09.870733Z",
       "provider": "OpenAI",
       "origin_kind": "official",
-      "topic_id": "ai-products",
-      "in_scope": true,
-      "theme_ids": [
-        "models"
-      ]
-    },
-    {
-      "id": "08e1f0c1c2823173a049922c",
-      "category": "ai",
-      "source_id": "ai",
-      "title": "GPT-6 Sol と Luna のご紹介 - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00RFRkTWc5alJRVVhHNE9ULTdtSjM2WW1tSloyc0FWNDRsTVVoUVBTLVFBWURPRk00bk8zR0hPT242VUtoSkRaV2tLUDBLT1lFRWJpTUNsMlFLUldBUVJOY01Dd0hVM0w1UEJoU0JkZw?oc=5",
-      "publisher": "OpenAI",
-      "summary": "GPT-6 Sol と Luna のご紹介 OpenAI",
-      "published_at": "2026-12-18T08:00:00Z",
-      "collected_at": "2026-10-02T11:53:50.894327Z",
-      "provider": null,
-      "origin_kind": "media",
       "topic_id": "ai-products",
       "in_scope": true,
       "theme_ids": [
@@ -4028,6 +4365,24 @@
       ]
     },
     {
+      "id": "94e4192c3a5a2c6adcacf109",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "学校向けAI英語「VerbSpark」、学んだ内容を自分の英語で語り直す「リテリング」課題を提供開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xNnV0dlV1NUs3bEFBRkk1cExDSFlkRmhoMlQzY1VfTUR5WVRCYTlKNzBwbk96ZE1kcERpS1JYNU1aOVRaQ1BnMHVuSTZVR19zXzJqS0dxYU5IN2Z6OC1maFZldVZTZF82OWJJ?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "学校向けAI英語「VerbSpark」、学んだ内容を自分の英語で語り直す「リテリング」課題を提供開始 PR TIMES",
+      "published_at": "2026-12-17T09:40:01Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
       "id": "2337942d9b23a72a8a71ed4c",
       "category": "tech",
       "source_id": "tech",
@@ -4060,6 +4415,58 @@
       "topic_id": "ai-products",
       "in_scope": true,
       "theme_ids": []
+    },
+    {
+      "id": "d04d19a8e2bdfbc13e5d31bc",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "OpenAIが警鐘を鳴らす暗黙の合意、人類はなぜ「AIに主導権を明け渡そう」としているのか - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LbTBSWDZoa1pzcDJKSHJsSnd0OFJKQkJ0NlJlVUR3Y2pZMVJCTkpJUEpkdFhHNUthQU1BNl9XTXpJZzNJdWpiUlBlX3RsTmFWdmI0dVE3cjFWRzJqTGJuRDNfWG5CWGJvTFNGblpOekdkaFFiRWlmVWh0WjJQcFE?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "summary": "OpenAIが警鐘を鳴らす暗黙の合意、人類はなぜ「AIに主導権を明け渡そう」としているのか Yahoo!ニュース",
+      "published_at": "2026-12-17T08:00:00Z",
+      "collected_at": "2026-12-18T00:20:48.398516Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-products",
+      "in_scope": true,
+      "theme_ids": []
+    },
+    {
+      "id": "8f562dc4af7156443a04803f",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "Google、学校や保護者が検索の「AIモード」をオフ可能に FTCと10億ドルで和解 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xNTMwb0FNbEM3R2RjYkVHaFdHdHpXbWhsNm53bEU4aVJvYUxRNXdhOXk0ZVZNb096T253SXZxWjJCekV5SUROdTJlX1NiRkk0Uld1OHU2TVJnNTEyd0EwWGpld1hFQVBjdEE?oc=5",
+      "publisher": "ITmedia",
+      "summary": "Google、学校や保護者が検索の「AIモード」をオフ可能に FTCと10億ドルで和解 ITmedia",
+      "published_at": "2026-12-17T08:00:00Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "80c985cfe3eef641f945694e",
+      "category": "ai",
+      "source_id": "ai",
+      "title": "グーグルが「Geminiエージェント」を投入…メタ「Muse」に対する決定的な優位性を武器に - Business Insider Japan",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JeldIeXd4eUhXcS1lRlJuYTVkZkFfMk1fbDJnVHQ1VVZHT1FETlU5aUo5WlM5a25mVXVULUxtQ3YwdnFuRDJzTGJLNVhmS1BDRE9zYlo0X2NWNWRGZDA0YzNhaUIzU1BybXprMUxhT0xaYldfanlQQkFtSHFYVUU?oc=5",
+      "publisher": "Business Insider Japan",
+      "summary": "グーグルが「Geminiエージェント」を投入…メタ「Muse」に対する決定的な優位性を武器に Business Insider Japan",
+      "published_at": "2026-12-17T08:00:00Z",
+      "collected_at": "2026-12-17T01:44:23.984973Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "ai-agents",
+      "in_scope": true,
+      "theme_ids": [
+        "models"
+      ]
     },
     {
       "id": "9cd37e5402e2a5a4136d77a1",
@@ -4134,22 +4541,6 @@
       ]
     },
     {
-      "id": "d04d19a8e2bdfbc13e5d31bc",
-      "category": "ai",
-      "source_id": "ai",
-      "title": "OpenAIが警鐘を鳴らす暗黙の合意、人類はなぜ「AIに主導権を明け渡そう」としているのか - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LbTBSWDZoa1pzcDJKSHJsSnd0OFJKQkJ0NlJlVUR3Y2pZMVJCTkpJUEpkdFhHNUthQU1BNl9XTXpJZzNJdWpiUlBlX3RsTmFWdmI0dVE3cjFWRzJqTGJuRDNfWG5CWGJvTFNGblpOekdkaFFiRWlmVWh0WjJQcFE?oc=5",
-      "publisher": "Yahoo!ニュース",
-      "summary": "OpenAIが警鐘を鳴らす暗黙の合意、人類はなぜ「AIに主導権を明け渡そう」としているのか Yahoo!ニュース",
-      "published_at": "2026-12-17T04:30:00Z",
-      "collected_at": "2026-12-18T00:20:48.398516Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "ai-products",
-      "in_scope": true,
-      "theme_ids": []
-    },
-    {
       "id": "0e65a1f4bf74628d17c21176",
       "category": "ai",
       "source_id": "ai",
@@ -4165,6 +4556,24 @@
       "in_scope": true,
       "theme_ids": [
         "models"
+      ]
+    },
+    {
+      "id": "0d24fba6429c7d26122ff65b",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "【東京都「こどもスマイルムーブメント」認定アクション】子どものAI教育の未来を拓く「第1回あうら子どもAI映画祭2026」受賞者発表、東京芸術劇場で受賞作品展示会を開催 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EZUhTSTJBYmVXOWxDbnhvUEZ0WTJXM1RLeWoxTUJpckVRdjJQVEhlZ0RHbUhleldzaU0tZmp6MTlVcU5ZcVVJUU8yZG5EZDhvaDJmM1hzNmhqaTFobzJaaEhBcmVxZ1dWdUhJ?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "【東京都「こどもスマイルムーブメント」認定アクション】子どものAI教育の未来を拓く「第1回あうら子どもAI映画祭2026」受賞者発表、東京芸術劇場で受賞作品展示会を開催 PR TIMES",
+      "published_at": "2026-12-17T02:38:25Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
       ]
     },
     {
@@ -4488,42 +4897,6 @@
       ]
     },
     {
-      "id": "8f562dc4af7156443a04803f",
-      "category": "parenting",
-      "source_id": "parenting",
-      "title": "Google、学校や保護者が検索の「AIモード」をオフ可能に FTCと10億ドルで和解 - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xNTMwb0FNbEM3R2RjYkVHaFdHdHpXbWhsNm53bEU4aVJvYUxRNXdhOXk0ZVZNb096T253SXZxWjJCekV5SUROdTJlX1NiRkk0Uld1OHU2TVJnNTEyd0EwWGpld1hFQVBjdEE?oc=5",
-      "publisher": "ITmedia",
-      "summary": "Google、学校や保護者が検索の「AIモード」をオフ可能に FTCと10億ドルで和解 ITmedia",
-      "published_at": "2026-12-16T22:28:11Z",
-      "collected_at": "2026-12-17T01:44:23.984973Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "parent-ict",
-      "in_scope": true,
-      "theme_ids": [
-        "education"
-      ]
-    },
-    {
-      "id": "80c985cfe3eef641f945694e",
-      "category": "ai",
-      "source_id": "ai",
-      "title": "グーグルが「Geminiエージェント」を投入…メタ「Muse」に対する決定的な優位性を武器に - Business Insider Japan",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JeldIeXd4eUhXcS1lRlJuYTVkZkFfMk1fbDJnVHQ1VVZHT1FETlU5aUo5WlM5a25mVXVULUxtQ3YwdnFuRDJzTGJLNVhmS1BDRE9zYlo0X2NWNWRGZDA0YzNhaUIzU1BybXprMUxhT0xaYldfanlQQkFtSHFYVUU?oc=5",
-      "publisher": "Business Insider Japan",
-      "summary": "グーグルが「Geminiエージェント」を投入…メタ「Muse」に対する決定的な優位性を武器に Business Insider Japan",
-      "published_at": "2026-12-16T22:00:00Z",
-      "collected_at": "2026-12-17T01:44:23.984973Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "ai-agents",
-      "in_scope": true,
-      "theme_ids": [
-        "models"
-      ]
-    },
-    {
       "id": "404480eb50624866c6e6802e",
       "category": "ai",
       "source_id": "ai",
@@ -4677,7 +5050,7 @@
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00ODlhRzdFNEUzYm5KSXUzUHoxQktMdTM5REJ4WnBQams4eVVwRENCRzljQ3cyUlY1VF9TMzlwTGI2RXZRQXhMVFhId016RzVNUHJ1SUJ5anFqMUNfWEpYR012cw?oc=5",
       "publisher": "PC Watch",
       "summary": "1bit量子化版DeepSeek-V4.1-Flash-1214は64GBメモリで動作 PC Watch",
-      "published_at": "2026-12-16T09:46:17Z",
+      "published_at": "2026-12-16T08:00:00Z",
       "collected_at": "2026-12-17T01:44:23.984973Z",
       "provider": null,
       "origin_kind": "media",
@@ -4739,6 +5112,25 @@
       "topic_id": "ai-products",
       "in_scope": true,
       "theme_ids": []
+    },
+    {
+      "id": "7b0f6f3c27b1ab2ad864e8b4",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tNFcwZkJOWFhLbGZQZmJqZ0tER19sZ0prRXhlRXd2MDl5cGdFLWNKS215aXFOSFhaWTNtU2RjNVh6S1hPaXdUOEF2cFJGNDR2STZCNlRoWmxSd24wWklXV0Z3dHdrV1NRMlE?oc=5",
+      "publisher": "ITmedia",
+      "summary": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始 ITmedia",
+      "published_at": "2026-12-16T08:00:00Z",
+      "collected_at": "2026-12-18T00:20:48.398516Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "models",
+        "computer-use"
+      ]
     },
     {
       "id": "c529078d98f06f024cd79c28",
@@ -4829,25 +5221,6 @@
       "in_scope": true,
       "theme_ids": [
         "development"
-      ]
-    },
-    {
-      "id": "7b0f6f3c27b1ab2ad864e8b4",
-      "category": "tech",
-      "source_id": "tech",
-      "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始 - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tNFcwZkJOWFhLbGZQZmJqZ0tER19sZ0prRXhlRXd2MDl5cGdFLWNKS215aXFOSFhaWTNtU2RjNVh6S1hPaXdUOEF2cFJGNDR2STZCNlRoWmxSd24wWklXV0Z3dHdrV1NRMlE?oc=5",
-      "publisher": "ITmedia",
-      "summary": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始 ITmedia",
-      "published_at": "2026-12-16T02:22:44Z",
-      "collected_at": "2026-12-18T00:20:48.398516Z",
-      "provider": null,
-      "origin_kind": "media",
-      "topic_id": "tech-platform",
-      "in_scope": true,
-      "theme_ids": [
-        "models",
-        "computer-use"
       ]
     },
     {
@@ -5765,6 +6138,44 @@
       ]
     },
     {
+      "id": "ed6e35715e5b161ffab905fb",
+      "category": "tech",
+      "source_id": "tech",
+      "title": "湘南国際アカデミー、UEC JAPANと協業 カメラを使わないAI見守りサービス「iSure」の実証実験を受け入れる介護事業所を神奈川・東京で募集 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CdGZqWEtSVkMzNERxbU02YWhFODdqWGVSNVNVMFFORTBWaWFUVVhLYUxzRWs0UDNLb0tTczRvelljakV2ZEpCWlJWdlZDS2Z3RWVKUXRvbVZfcVdFVnowbDRISF9vUzFGck5B?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "湘南国際アカデミー、UEC JAPANと協業 カメラを使わないAI見守りサービス「iSure」の実証実験を受け入れる介護事業所を神奈川・東京で募集 PR TIMES",
+      "published_at": "2026-12-15T08:00:00Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "tech-platform",
+      "in_scope": true,
+      "theme_ids": [
+        "camera",
+        "parenting"
+      ]
+    },
+    {
+      "id": "54c0a33fbfc3e7b0808323fb",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "「フィジカルAI学習データ関連企業カオスマップ」を無料公開 ｜ フィジカルAI学習データの収集・加工や研究開発に取り組む国内の企業・団体100件を整理 - 株式会社Lister - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ISVZDYi01ejVHX2g1Q0pHMjd0X1pGVURsSWRSTzNDbG4wbjI1UWwyXzhheTdrNXFVYUZlRDJCVnpmdE5fLTF2d3JOZ1h4MGx2MTZpaC14S3NkTDg2QklPSU44N29sbTI1bFpJ?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "「フィジカルAI学習データ関連企業カオスマップ」を無料公開 ｜ フィジカルAI学習データの収集・加工や研究開発に取り組む国内の企業・団体100件を整理 - 株式会社Lister PR TIMES",
+      "published_at": "2026-12-15T08:00:00Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "development",
+        "education"
+      ]
+    },
+    {
       "id": "4533902554ba046448d61365",
       "category": "ai",
       "source_id": "ai",
@@ -6023,6 +6434,24 @@
       "summary": "TOMOLUN、学習塾向けのAIサービス「塾AI」の提供開始 ICT教育ニュース",
       "published_at": "2026-12-15T00:49:25Z",
       "collected_at": "2026-12-15T15:20:39.219454Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "education"
+      ]
+    },
+    {
+      "id": "4ae27d0bf1e5b56163609796",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "AI英語学習アプリ abceed、アカデミー賞受賞作品を含む「SAMANSA」のショート映画 10 作品の配信を開始！ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zS3RyVzYxVlBCZkduNGQ0b1ZHelY3bW5sRTRPRXh2SGh6NFBxNkl3U3NFS294Q0dSSjY1Q1pMYUFZcXFJLUMwZ2lhbC1iTVNNRmIybXo5c0JNU1hkcnZmZjlpNTJ2WFlGdHcw?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "AI英語学習アプリ abceed、アカデミー賞受賞作品を含む「SAMANSA」のショート映画 10 作品の配信を開始！ PR TIMES",
+      "published_at": "2026-12-15T00:30:02Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
       "provider": null,
       "origin_kind": "media",
       "topic_id": "parent-ict",
@@ -8923,6 +9352,25 @@
       "topic_id": "tech-platform",
       "in_scope": true,
       "theme_ids": []
+    },
+    {
+      "id": "4d1cba176a167c0b289f3c06",
+      "category": "parenting",
+      "source_id": "parenting",
+      "title": "マシンラーニング・ソリューションズが開発に携わるAI英語日記「えいログ」、日本e-Learning大賞 AI特別部門賞（語学学習）を受賞 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82aEYtWkRBMFJXZDZQM0t2blAybDFIc0tZaGo2Q2xDMWx1OXQya0lfZk1SdUtYa0ZQTC1URm5xbjliLVFMZ0I5RUdnTXFldUJuV1BBamNFUC1DWjFEYXNFRC1WUzNnN0pjZEUw?oc=5",
+      "publisher": "PR TIMES",
+      "summary": "マシンラーニング・ソリューションズが開発に携わるAI英語日記「えいログ」、日本e-Learning大賞 AI特別部門賞（語学学習）を受賞 PR TIMES",
+      "published_at": "2026-12-10T08:00:00Z",
+      "collected_at": "2026-12-26T01:00:06.366047Z",
+      "provider": null,
+      "origin_kind": "media",
+      "topic_id": "parent-ict",
+      "in_scope": true,
+      "theme_ids": [
+        "development",
+        "education"
+      ]
     },
     {
       "id": "f5c4cbffe82e7b303632004b",
@@ -78424,23 +78872,23 @@
       "kind": "weekly",
       "period_start": "2026-12-21",
       "period_end": "2026-12-27",
-      "generated_at": "2026-12-25T10:11:47.875607+09:00",
+      "generated_at": "2026-12-26T10:00:17.706656+09:00",
       "is_complete": false,
-      "article_count": 101,
+      "article_count": 120,
       "category_counts": {
-        "tech": 32,
-        "parenting": 32,
-        "ai": 37
+        "tech": 38,
+        "parenting": 36,
+        "ai": 46
       },
-      "overview": "Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… ／ It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire… ／ Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
+      "overview": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,… ／ Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… ／ It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire…",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-25T01:11:47.274684+00:00",
+        "attempted_at": "2026-12-26T01:00:15.875998+00:00",
         "model": null,
         "mode": "extractive",
-        "new_reviews": 3,
+        "new_reviews": 2,
         "updated_periods": [
           "overview",
           "weekly",
@@ -78480,13 +78928,31 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-25T01:11:47.274684+00:00"
+        "last_success_at": "2026-12-26T01:00:15.875998+00:00"
       },
       "genre_briefs": [
         {
           "category": "ai",
           "label": "生成AI",
           "stories": [
+            {
+              "article_id": "ed44c8c143e17f894930444a",
+              "category": "ai",
+              "headline": "DeepSeek · 2026-12-25 公式更新",
+              "summary": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://api-docs.deepseek.com/updates/#date-2026-12-25",
+              "source_label": "DeepSeek 公式更新（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "DeepSeek",
+              "origin_kind": "official",
+              "tags": [
+                "models"
+              ],
+              "review_method": "extractive",
+              "generated_at": "2026-12-26T01:00:15.875998+00:00",
+              "published_at": "2026-12-25T00:00:00Z"
+            },
             {
               "article_id": "f6b79e51e9c4e23673e9b9af",
               "category": "ai",
@@ -78518,24 +78984,6 @@
               "review_method": "extractive",
               "generated_at": "2026-12-25T01:11:47.274684+00:00",
               "published_at": "2026-12-23T00:00:00Z"
-            },
-            {
-              "article_id": "ecc05746cd01bb2ee3a48534",
-              "category": "ai",
-              "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-              "summary": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
-              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/chatgpt-financial-services-updates/",
-              "source_label": "OpenAI 公式（本文の自動抜粋）",
-              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "OpenAI",
-              "origin_kind": "official",
-              "tags": [
-                "models"
-              ],
-              "review_method": "extractive",
-              "generated_at": "2026-12-23T01:10:44.575537+00:00",
-              "published_at": "2026-12-22T19:00:00Z"
             }
           ]
         }
@@ -78549,25 +78997,30 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 26,
-          "publisher_count": 12,
-          "summary": "Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire… Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
+          "count": 31,
+          "publisher_count": 14,
+          "summary": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,… Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire…",
           "evidence_ids": [
-            "7014a93cbb31fe63190f8721",
-            "1f7f8c3ab83ab4364fabdc25",
-            "d5758cca6b5341f1da094a2b"
+            "ed44c8c143e17f894930444a",
+            "1b5ae58efe5c547daa6454e3",
+            "7014a93cbb31fe63190f8721"
           ],
           "article_ids": [
+            "ed44c8c143e17f894930444a",
+            "1b5ae58efe5c547daa6454e3",
             "7014a93cbb31fe63190f8721",
             "1f7f8c3ab83ab4364fabdc25",
+            "4f84ac1aa872eb0234070be7",
             "d5758cca6b5341f1da094a2b",
             "8f040c2285acf1c6f5464427",
             "bb366caf9a9c449a95a3a391",
             "f6b79e51e9c4e23673e9b9af",
             "63a9541887bb8465be99e7b8",
+            "08e1f0c1c2823173a049922c",
             "ecc05746cd01bb2ee3a48534",
             "2caba0bb1bc82cfa9345eb31",
             "476ed761ffd952e519e70b59",
+            "93c3ac58f70667cf91ec009f",
             "e07242329e631e06515929d0",
             "29df7fe5ffbfecbee8f4b267",
             "883c3258b811f1d20b9599ac",
@@ -78593,19 +79046,24 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 32,
-          "publisher_count": 22,
+          "count": 38,
+          "publisher_count": 25,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "0667dd85b68bcf8596cc60a4",
-            "3862ccfaefacc321c800b2cf",
-            "427290a724900be49fa5c4a6"
+            "ef4494eb80e95419403de2fe",
+            "69461554ff66d41611558379",
+            "68d3b137ebdb2b950d8c0da2"
           ],
           "article_ids": [
+            "ef4494eb80e95419403de2fe",
+            "69461554ff66d41611558379",
+            "68d3b137ebdb2b950d8c0da2",
+            "62f020552325b7aae2c25d62",
             "0667dd85b68bcf8596cc60a4",
             "3862ccfaefacc321c800b2cf",
             "427290a724900be49fa5c4a6",
             "37ea4e7876297d9a74254c23",
+            "87bd4e564704d0983ffcb5f8",
             "2b75d44943aa422b6c6336c0",
             "24a9e3cd89ef7b9876c8c441",
             "43b7121ca76e6dd8e9ca8e84",
@@ -78631,6 +79089,7 @@
             "b6a79dcd16173d886cc6c3ef",
             "4a8908afa1cdb867477b4073",
             "e90fe2e9525c05b432bd30b8",
+            "e9020c5b9ba477c2d08b97cb",
             "ab7e392167818a80750f6e2f",
             "21260e35e7a05132d05326af",
             "5f1cdfd4b89eb6fb3607fd37"
@@ -78643,15 +79102,18 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 30,
-          "publisher_count": 17,
+          "count": 34,
+          "publisher_count": 18,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "97db100a1ab6cbd97b620b57",
-            "d43fbb07999264d8aa31d36c",
-            "a78eb1e0023eb2f8e981de2e"
+            "549a397a82f35058953fe8b6",
+            "50d51e72884e9167486f61b3",
+            "a764b86436eac7c78fb03635"
           ],
           "article_ids": [
+            "549a397a82f35058953fe8b6",
+            "50d51e72884e9167486f61b3",
+            "a764b86436eac7c78fb03635",
             "97db100a1ab6cbd97b620b57",
             "d43fbb07999264d8aa31d36c",
             "a78eb1e0023eb2f8e981de2e",
@@ -78665,6 +79127,7 @@
             "4f24a0d3b3b8cd8a7d81d2e9",
             "69e052145004630cb71d545d",
             "89b20f8d07975cd3c7634d9b",
+            "c4b060aebc89a71870b8ad59",
             "9f7746cb4ea75e27b7b3e528",
             "f96233a4ebd2cbdb8e72f4ca",
             "b09f52f43a4c1f4ecc98e881",
@@ -78699,21 +79162,24 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 9,
-          "publisher_count": 6,
+          "count": 12,
+          "publisher_count": 8,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
+            "28d762dc70acf292c3d31889",
             "88b92b1b07b65c5c1128fbd3",
-            "1d25bb0125ea304f6acda30a",
             "7c53ce713ad149b0f3794393"
           ],
           "article_ids": [
+            "28d762dc70acf292c3d31889",
             "88b92b1b07b65c5c1128fbd3",
             "1d25bb0125ea304f6acda30a",
             "7c53ce713ad149b0f3794393",
             "d9ceaa753a5df8397e757f1e",
             "f372cdce9f850d431b77a6ab",
             "eea00c6daee7fefa68807a6c",
+            "f80d2b17bc2c96b9a4ef6f51",
+            "1bed06015ef937338789825d",
             "9457c2eb888cfec60e9129a0",
             "5d066a2c8c1055e7669c7d4b",
             "dd108b7572b5afd72837688b"
@@ -78735,14 +79201,16 @@
           ],
           "insight": "AIの利用検討では、機能の評価とあわせて入力データや生成物の扱いを確認する必要がある。",
           "question": "子どもや家族の情報を扱うなら、保存範囲と同意の設計を先に検討したい。",
-          "count": 2,
-          "publisher_count": 2,
+          "count": 3,
+          "publisher_count": 3,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
+            "10e4a49bf6ee21086128c05f",
             "60ae1164f2f6cd35c965cf58",
             "720e0f9ccbbc9de5a13f4a3c"
           ],
           "article_ids": [
+            "10e4a49bf6ee21086128c05f",
             "60ae1164f2f6cd35c965cf58",
             "720e0f9ccbbc9de5a13f4a3c"
           ]
@@ -78754,28 +79222,40 @@
           "category": "ai",
           "label": "生成AI：本文からの簡易まとめ",
           "required_ids": [
+            "ed44c8c143e17f894930444a",
             "f6b79e51e9c4e23673e9b9af",
-            "63a9541887bb8465be99e7b8",
-            "ecc05746cd01bb2ee3a48534"
+            "63a9541887bb8465be99e7b8"
           ],
-          "observation": "Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… ／ It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire… ／ Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
+          "observation": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,… ／ Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… ／ It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire…",
           "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
           "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
           "review_method": "extractive",
           "evidence_ids": [
+            "ed44c8c143e17f894930444a",
             "f6b79e51e9c4e23673e9b9af",
-            "63a9541887bb8465be99e7b8",
-            "ecc05746cd01bb2ee3a48534"
+            "63a9541887bb8465be99e7b8"
           ]
         }
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
+        "ef4494eb80e95419403de2fe",
+        "549a397a82f35058953fe8b6",
+        "50d51e72884e9167486f61b3",
+        "69461554ff66d41611558379",
+        "68d3b137ebdb2b950d8c0da2",
+        "62f020552325b7aae2c25d62",
+        "a764b86436eac7c78fb03635",
+        "ed44c8c143e17f894930444a",
+        "28d762dc70acf292c3d31889",
         "0667dd85b68bcf8596cc60a4",
+        "10e4a49bf6ee21086128c05f",
+        "1b5ae58efe5c547daa6454e3",
         "97db100a1ab6cbd97b620b57",
         "3862ccfaefacc321c800b2cf",
         "427290a724900be49fa5c4a6",
         "37ea4e7876297d9a74254c23",
+        "87bd4e564704d0983ffcb5f8",
         "d43fbb07999264d8aa31d36c",
         "a78eb1e0023eb2f8e981de2e",
         "8f0037190304d686c42c8fa2",
@@ -78798,12 +79278,14 @@
         "40308aa0a6fbacfcb22fa1d4",
         "719d14dbf1b3d1485e0d665e",
         "4f24a0d3b3b8cd8a7d81d2e9",
+        "4f84ac1aa872eb0234070be7",
         "d5758cca6b5341f1da094a2b",
         "8f040c2285acf1c6f5464427",
         "1d25bb0125ea304f6acda30a",
         "69e052145004630cb71d545d",
         "89b20f8d07975cd3c7634d9b",
         "4e989106a0b9b3aee1d55705",
+        "c4b060aebc89a71870b8ad59",
         "9f7746cb4ea75e27b7b3e528",
         "f96233a4ebd2cbdb8e72f4ca",
         "bb366caf9a9c449a95a3a391",
@@ -78811,6 +79293,7 @@
         "493aea08b250cda1c3995a26",
         "f6b79e51e9c4e23673e9b9af",
         "63a9541887bb8465be99e7b8",
+        "08e1f0c1c2823173a049922c",
         "789c5d770cd6d9aa5cdaff34",
         "ecc05746cd01bb2ee3a48534",
         "f42760e1efdad9ad83ccdb8a",
@@ -78820,6 +79303,7 @@
         "9d2d08bff08d808631ac8ca4",
         "476ed761ffd952e519e70b59",
         "8318de278b8b98f4a204161b",
+        "93c3ac58f70667cf91ec009f",
         "ffbd2b08b4509fd9715a9d28",
         "ebea647a5d46bdbd184458f5",
         "1aec6f8190fe79908e6ba5d7",
@@ -78851,9 +79335,12 @@
         "a83a833299fa466049dc8c92",
         "ccc9dbc210e35c7d0e1c83a1",
         "b6a79dcd16173d886cc6c3ef",
+        "f80d2b17bc2c96b9a4ef6f51",
         "4a8908afa1cdb867477b4073",
+        "1bed06015ef937338789825d",
         "e90fe2e9525c05b432bd30b8",
         "60bd499ee9d910c3aa204d62",
+        "e9020c5b9ba477c2d08b97cb",
         "a2927e7103aaf8e5979873b0",
         "e38a2a662c101c5a56a6baeb",
         "b47e9dcdc5884dc1150e7947",
@@ -78879,23 +79366,23 @@
       "kind": "weekly",
       "period_start": "2026-12-14",
       "period_end": "2026-12-20",
-      "generated_at": "2026-12-25T10:11:47.875607+09:00",
+      "generated_at": "2026-12-26T10:00:17.706656+09:00",
       "is_complete": true,
-      "article_count": 223,
+      "article_count": 228,
       "category_counts": {
         "ai": 103,
-        "tech": 53,
-        "parenting": 67
+        "tech": 54,
+        "parenting": 71
       },
       "overview": "Today, we build on that work by sharing investigations on the most impactful decisions agents make during the research process, how human researchers oversee them,… ／ To give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that allows ChatGPT to answer… ／ A new voice model that can listen, speak, and see—all at the same time We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet,… NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 ／ Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-25T01:11:47.274684+00:00",
+        "attempted_at": "2026-12-26T01:00:15.875998+00:00",
         "model": null,
         "mode": "extractive",
-        "new_reviews": 3,
+        "new_reviews": 2,
         "updated_periods": [
           "overview",
           "weekly",
@@ -78935,7 +79422,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-25T01:11:47.274684+00:00"
+        "last_success_at": "2026-12-26T01:00:15.875998+00:00"
       },
       "genre_briefs": [
         {
@@ -79086,6 +79573,7 @@
             "7568e9ca8264ab318a22566e",
             "698db10a9571b8f97b35fead",
             "2ce1e7a2bcf1c73627a04358",
+            "db5ecfc6714388b594cea72f",
             "002283b6283ba09fdb542cee",
             "17c77f568cc61ab98c03b287",
             "0b8e4fc5a60a30a18dc4256d",
@@ -79099,7 +79587,6 @@
             "54b978e2489b2375ff208314",
             "494e9b04435cf351a55ca36e",
             "86a627a0166befdd4b44d541",
-            "08e1f0c1c2823173a049922c",
             "dab95af79a9d0ae16875e0f0",
             "7c15fd57808ee982356c4304",
             "aa43de7b8bca990c3e44fdfa",
@@ -79170,7 +79657,7 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 52,
+          "count": 53,
           "publisher_count": 33,
           "summary": "NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem…",
           "evidence_ids": [
@@ -79211,6 +79698,7 @@
             "648cd363d0a2588f94e53925",
             "3ab93888dcaa7eed054f751d",
             "849b55708d46cc63a56acad0",
+            "ed6e35715e5b161ffab905fb",
             "45ef85b56d43431601ab58d0",
             "f3dabbd03a8b0c0b1b2302ad",
             "bcfc8ed464a9e995d88d8310",
@@ -79240,7 +79728,7 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 62,
+          "count": 66,
           "publisher_count": 30,
           "summary": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
           "evidence_ids": [
@@ -79261,9 +79749,12 @@
             "aa320c5a612b8fdc02e2ecc1",
             "59811d85ac99cbe136a5bd0d",
             "2a31a020829490261cee2e40",
+            "94e4192c3a5a2c6adcacf109",
+            "8f562dc4af7156443a04803f",
             "9cd37e5402e2a5a4136d77a1",
             "523bd0e9361752d0b09f5892",
             "2bffe51bba5185c958a6476d",
+            "0d24fba6429c7d26122ff65b",
             "bf80eb25cafdac2881441013",
             "f72ae0093b1c0163c4ecf988",
             "d5e67bfcda43926fb9484a4b",
@@ -79273,7 +79764,6 @@
             "a58428431e25d3a794c91a8f",
             "c325fd918b3fb0aed9fe825a",
             "6bc687da2285bdb662cd6a9f",
-            "8f562dc4af7156443a04803f",
             "4b09f5d530aacb96bc0de568",
             "dcaeb4aab553bb0ba5452abe",
             "a81b719555760467b76f48a6",
@@ -79289,12 +79779,14 @@
             "f2599c1da3abb6c076fd97d7",
             "5d72757626be03ce365f22fc",
             "11920967a051902b89d72d49",
+            "54c0a33fbfc3e7b0808323fb",
             "9cfadffcb1af8068e0494bc3",
             "29fe9ffae77ab10599bb486c",
             "0d32aa0cf6bf35e415fd8a60",
             "7c225e9da37b250aa396e6c3",
             "d1618a1c75dac95923d6f42c",
             "634f57151828f6a33392e737",
+            "4ae27d0bf1e5b56163609796",
             "71f31f758eddc4dc4b639db2",
             "809707e8bb8ce3b31f566b6a",
             "2f5af0c0e48a19f78a61c71d",
@@ -79451,6 +79943,7 @@
         "1eaa47fbb765d87d57e4ea42",
         "c0ce2f3ebc85af6bcd6d32bf",
         "2ce1e7a2bcf1c73627a04358",
+        "db5ecfc6714388b594cea72f",
         "002283b6283ba09fdb542cee",
         "17c77f568cc61ab98c03b287",
         "8310f3c6cda3882694f2730a",
@@ -79470,7 +79963,6 @@
         "d24a849b9962b363d8212652",
         "494e9b04435cf351a55ca36e",
         "86a627a0166befdd4b44d541",
-        "08e1f0c1c2823173a049922c",
         "1b0b45922a28051d15f1fa5f",
         "31003f3e645506fee79afcce",
         "9ac3a5c3617da4b685696a8e",
@@ -79501,14 +79993,18 @@
         "0e0f73957676d8a0643a8367",
         "2a31a020829490261cee2e40",
         "12b6b5805a7dc1fab4204edf",
+        "94e4192c3a5a2c6adcacf109",
         "2337942d9b23a72a8a71ed4c",
         "17a597539cb1230cc6f35b97",
+        "d04d19a8e2bdfbc13e5d31bc",
+        "8f562dc4af7156443a04803f",
+        "80c985cfe3eef641f945694e",
         "9cd37e5402e2a5a4136d77a1",
         "17a2cec12626b5394a21dd9e",
         "523bd0e9361752d0b09f5892",
         "2bffe51bba5185c958a6476d",
-        "d04d19a8e2bdfbc13e5d31bc",
         "0e65a1f4bf74628d17c21176",
+        "0d24fba6429c7d26122ff65b",
         "bf80eb25cafdac2881441013",
         "62e3761af84d2c594d288a24",
         "8afaeda46a26aac7a6266c1a",
@@ -79526,8 +80022,6 @@
         "a58428431e25d3a794c91a8f",
         "c325fd918b3fb0aed9fe825a",
         "6bc687da2285bdb662cd6a9f",
-        "8f562dc4af7156443a04803f",
-        "80c985cfe3eef641f945694e",
         "404480eb50624866c6e6802e",
         "4b09f5d530aacb96bc0de568",
         "dcaeb4aab553bb0ba5452abe",
@@ -79596,6 +80090,8 @@
         "31ad9dd8caf0977acd574e18",
         "849b55708d46cc63a56acad0",
         "64bc1b79fb5d14ef95f177ab",
+        "ed6e35715e5b161ffab905fb",
+        "54c0a33fbfc3e7b0808323fb",
         "4533902554ba046448d61365",
         "9cfadffcb1af8068e0494bc3",
         "45ef85b56d43431601ab58d0",
@@ -79611,6 +80107,7 @@
         "d1618a1c75dac95923d6f42c",
         "1a329ec124b27899e4d17df8",
         "634f57151828f6a33392e737",
+        "4ae27d0bf1e5b56163609796",
         "71f31f758eddc4dc4b639db2",
         "ec8ee770d64ca76881e44482",
         "cd434e529c2f76de4bb74edc",
@@ -80406,23 +80903,23 @@
       "kind": "monthly",
       "period_start": "2026-12-01",
       "period_end": "2026-12-31",
-      "generated_at": "2026-12-25T10:11:47.875607+09:00",
+      "generated_at": "2026-12-26T10:00:17.706656+09:00",
       "is_complete": false,
-      "article_count": 817,
+      "article_count": 842,
       "category_counts": {
-        "tech": 229,
-        "parenting": 244,
-        "ai": 344
+        "tech": 236,
+        "parenting": 253,
+        "ai": 353
       },
-      "overview": "Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… ／ It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire… ／ Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT… NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 ／ Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… ／ Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
+      "overview": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,… ／ Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… ／ It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire… NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 ／ Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… ／ Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-25T01:11:47.274684+00:00",
+        "attempted_at": "2026-12-26T01:00:15.875998+00:00",
         "model": null,
         "mode": "extractive",
-        "new_reviews": 3,
+        "new_reviews": 2,
         "updated_periods": [
           "overview",
           "weekly",
@@ -80462,13 +80959,31 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-25T01:11:47.274684+00:00"
+        "last_success_at": "2026-12-26T01:00:15.875998+00:00"
       },
       "genre_briefs": [
         {
           "category": "ai",
           "label": "生成AI",
           "stories": [
+            {
+              "article_id": "ed44c8c143e17f894930444a",
+              "category": "ai",
+              "headline": "DeepSeek · 2026-12-25 公式更新",
+              "summary": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://api-docs.deepseek.com/updates/#date-2026-12-25",
+              "source_label": "DeepSeek 公式更新（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "DeepSeek",
+              "origin_kind": "official",
+              "tags": [
+                "models"
+              ],
+              "review_method": "extractive",
+              "generated_at": "2026-12-26T01:00:15.875998+00:00",
+              "published_at": "2026-12-25T00:00:00Z"
+            },
             {
               "article_id": "f6b79e51e9c4e23673e9b9af",
               "category": "ai",
@@ -80500,24 +81015,6 @@
               "review_method": "extractive",
               "generated_at": "2026-12-25T01:11:47.274684+00:00",
               "published_at": "2026-12-23T00:00:00Z"
-            },
-            {
-              "article_id": "ecc05746cd01bb2ee3a48534",
-              "category": "ai",
-              "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-              "summary": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
-              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/chatgpt-financial-services-updates/",
-              "source_label": "OpenAI 公式（本文の自動抜粋）",
-              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "OpenAI",
-              "origin_kind": "official",
-              "tags": [
-                "models"
-              ],
-              "review_method": "extractive",
-              "generated_at": "2026-12-23T01:10:44.575537+00:00",
-              "published_at": "2026-12-22T19:00:00Z"
             }
           ]
         },
@@ -80616,25 +81113,30 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 268,
+          "count": 273,
           "publisher_count": 47,
-          "summary": "Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire… Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
+          "summary": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,… Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire…",
           "evidence_ids": [
-            "7014a93cbb31fe63190f8721",
-            "1f7f8c3ab83ab4364fabdc25",
-            "d5758cca6b5341f1da094a2b"
+            "ed44c8c143e17f894930444a",
+            "1b5ae58efe5c547daa6454e3",
+            "7014a93cbb31fe63190f8721"
           ],
           "article_ids": [
+            "ed44c8c143e17f894930444a",
+            "1b5ae58efe5c547daa6454e3",
             "7014a93cbb31fe63190f8721",
             "1f7f8c3ab83ab4364fabdc25",
+            "4f84ac1aa872eb0234070be7",
             "d5758cca6b5341f1da094a2b",
             "8f040c2285acf1c6f5464427",
             "bb366caf9a9c449a95a3a391",
             "f6b79e51e9c4e23673e9b9af",
             "63a9541887bb8465be99e7b8",
+            "08e1f0c1c2823173a049922c",
             "ecc05746cd01bb2ee3a48534",
             "2caba0bb1bc82cfa9345eb31",
             "476ed761ffd952e519e70b59",
+            "93c3ac58f70667cf91ec009f",
             "e07242329e631e06515929d0",
             "29df7fe5ffbfecbee8f4b267",
             "883c3258b811f1d20b9599ac",
@@ -80655,6 +81157,7 @@
             "7568e9ca8264ab318a22566e",
             "698db10a9571b8f97b35fead",
             "2ce1e7a2bcf1c73627a04358",
+            "db5ecfc6714388b594cea72f",
             "002283b6283ba09fdb542cee",
             "17c77f568cc61ab98c03b287",
             "0b8e4fc5a60a30a18dc4256d",
@@ -80668,7 +81171,6 @@
             "54b978e2489b2375ff208314",
             "494e9b04435cf351a55ca36e",
             "86a627a0166befdd4b44d541",
-            "08e1f0c1c2823173a049922c",
             "dab95af79a9d0ae16875e0f0",
             "7c15fd57808ee982356c4304",
             "aa43de7b8bca990c3e44fdfa",
@@ -80902,19 +81404,24 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 224,
-          "publisher_count": 97,
+          "count": 231,
+          "publisher_count": 99,
           "summary": "NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
           "evidence_ids": [
-            "0667dd85b68bcf8596cc60a4",
-            "3862ccfaefacc321c800b2cf",
-            "427290a724900be49fa5c4a6"
+            "ef4494eb80e95419403de2fe",
+            "69461554ff66d41611558379",
+            "68d3b137ebdb2b950d8c0da2"
           ],
           "article_ids": [
+            "ef4494eb80e95419403de2fe",
+            "69461554ff66d41611558379",
+            "68d3b137ebdb2b950d8c0da2",
+            "62f020552325b7aae2c25d62",
             "0667dd85b68bcf8596cc60a4",
             "3862ccfaefacc321c800b2cf",
             "427290a724900be49fa5c4a6",
             "37ea4e7876297d9a74254c23",
+            "87bd4e564704d0983ffcb5f8",
             "2b75d44943aa422b6c6336c0",
             "24a9e3cd89ef7b9876c8c441",
             "43b7121ca76e6dd8e9ca8e84",
@@ -80940,6 +81447,7 @@
             "b6a79dcd16173d886cc6c3ef",
             "4a8908afa1cdb867477b4073",
             "e90fe2e9525c05b432bd30b8",
+            "e9020c5b9ba477c2d08b97cb",
             "ab7e392167818a80750f6e2f",
             "21260e35e7a05132d05326af",
             "5f1cdfd4b89eb6fb3607fd37",
@@ -80974,6 +81482,7 @@
             "648cd363d0a2588f94e53925",
             "3ab93888dcaa7eed054f751d",
             "849b55708d46cc63a56acad0",
+            "ed6e35715e5b161ffab905fb",
             "45ef85b56d43431601ab58d0",
             "f3dabbd03a8b0c0b1b2302ad",
             "bcfc8ed464a9e995d88d8310",
@@ -81144,15 +81653,18 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 226,
-          "publisher_count": 80,
+          "count": 235,
+          "publisher_count": 81,
           "summary": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
           "evidence_ids": [
-            "97db100a1ab6cbd97b620b57",
-            "d43fbb07999264d8aa31d36c",
-            "a78eb1e0023eb2f8e981de2e"
+            "549a397a82f35058953fe8b6",
+            "50d51e72884e9167486f61b3",
+            "a764b86436eac7c78fb03635"
           ],
           "article_ids": [
+            "549a397a82f35058953fe8b6",
+            "50d51e72884e9167486f61b3",
+            "a764b86436eac7c78fb03635",
             "97db100a1ab6cbd97b620b57",
             "d43fbb07999264d8aa31d36c",
             "a78eb1e0023eb2f8e981de2e",
@@ -81166,6 +81678,7 @@
             "4f24a0d3b3b8cd8a7d81d2e9",
             "69e052145004630cb71d545d",
             "89b20f8d07975cd3c7634d9b",
+            "c4b060aebc89a71870b8ad59",
             "9f7746cb4ea75e27b7b3e528",
             "f96233a4ebd2cbdb8e72f4ca",
             "b09f52f43a4c1f4ecc98e881",
@@ -81195,9 +81708,12 @@
             "aa320c5a612b8fdc02e2ecc1",
             "59811d85ac99cbe136a5bd0d",
             "2a31a020829490261cee2e40",
+            "94e4192c3a5a2c6adcacf109",
+            "8f562dc4af7156443a04803f",
             "9cd37e5402e2a5a4136d77a1",
             "523bd0e9361752d0b09f5892",
             "2bffe51bba5185c958a6476d",
+            "0d24fba6429c7d26122ff65b",
             "bf80eb25cafdac2881441013",
             "f72ae0093b1c0163c4ecf988",
             "d5e67bfcda43926fb9484a4b",
@@ -81207,7 +81723,6 @@
             "a58428431e25d3a794c91a8f",
             "c325fd918b3fb0aed9fe825a",
             "6bc687da2285bdb662cd6a9f",
-            "8f562dc4af7156443a04803f",
             "4b09f5d530aacb96bc0de568",
             "dcaeb4aab553bb0ba5452abe",
             "a81b719555760467b76f48a6",
@@ -81223,12 +81738,14 @@
             "f2599c1da3abb6c076fd97d7",
             "5d72757626be03ce365f22fc",
             "11920967a051902b89d72d49",
+            "54c0a33fbfc3e7b0808323fb",
             "9cfadffcb1af8068e0494bc3",
             "29fe9ffae77ab10599bb486c",
             "0d32aa0cf6bf35e415fd8a60",
             "7c225e9da37b250aa396e6c3",
             "d1618a1c75dac95923d6f42c",
             "634f57151828f6a33392e737",
+            "4ae27d0bf1e5b56163609796",
             "71f31f758eddc4dc4b639db2",
             "809707e8bb8ce3b31f566b6a",
             "2f5af0c0e48a19f78a61c71d",
@@ -81268,6 +81785,7 @@
             "41f6adba08439dcb5fa5836c",
             "c8c53a2368dfcd140914c24a",
             "d7ce619abcf4a7c75bd91237",
+            "4d1cba176a167c0b289f3c06",
             "7d4c7779ab1937a3a25af470",
             "1330fe4a4c571d2c04aee34f",
             "2662f673973f9482c275fbd9",
@@ -81396,21 +81914,24 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 65,
-          "publisher_count": 21,
+          "count": 68,
+          "publisher_count": 22,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
+            "28d762dc70acf292c3d31889",
             "88b92b1b07b65c5c1128fbd3",
-            "1d25bb0125ea304f6acda30a",
             "7c53ce713ad149b0f3794393"
           ],
           "article_ids": [
+            "28d762dc70acf292c3d31889",
             "88b92b1b07b65c5c1128fbd3",
             "1d25bb0125ea304f6acda30a",
             "7c53ce713ad149b0f3794393",
             "d9ceaa753a5df8397e757f1e",
             "f372cdce9f850d431b77a6ab",
             "eea00c6daee7fefa68807a6c",
+            "f80d2b17bc2c96b9a4ef6f51",
+            "1bed06015ef937338789825d",
             "9457c2eb888cfec60e9129a0",
             "5d066a2c8c1055e7669c7d4b",
             "dd108b7572b5afd72837688b",
@@ -81521,18 +82042,18 @@
           "category": "ai",
           "label": "生成AI：本文からの簡易まとめ",
           "required_ids": [
+            "ed44c8c143e17f894930444a",
             "f6b79e51e9c4e23673e9b9af",
-            "63a9541887bb8465be99e7b8",
-            "ecc05746cd01bb2ee3a48534"
+            "63a9541887bb8465be99e7b8"
           ],
-          "observation": "Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… ／ It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire… ／ Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
+          "observation": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,… ／ Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… ／ It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire…",
           "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
           "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
           "review_method": "extractive",
           "evidence_ids": [
+            "ed44c8c143e17f894930444a",
             "f6b79e51e9c4e23673e9b9af",
-            "63a9541887bb8465be99e7b8",
-            "ecc05746cd01bb2ee3a48534"
+            "63a9541887bb8465be99e7b8"
           ]
         },
         {
@@ -81570,11 +82091,23 @@
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
+        "ef4494eb80e95419403de2fe",
+        "549a397a82f35058953fe8b6",
+        "50d51e72884e9167486f61b3",
+        "69461554ff66d41611558379",
+        "68d3b137ebdb2b950d8c0da2",
+        "62f020552325b7aae2c25d62",
+        "a764b86436eac7c78fb03635",
+        "ed44c8c143e17f894930444a",
+        "28d762dc70acf292c3d31889",
         "0667dd85b68bcf8596cc60a4",
+        "10e4a49bf6ee21086128c05f",
+        "1b5ae58efe5c547daa6454e3",
         "97db100a1ab6cbd97b620b57",
         "3862ccfaefacc321c800b2cf",
         "427290a724900be49fa5c4a6",
         "37ea4e7876297d9a74254c23",
+        "87bd4e564704d0983ffcb5f8",
         "d43fbb07999264d8aa31d36c",
         "a78eb1e0023eb2f8e981de2e",
         "8f0037190304d686c42c8fa2",
@@ -81597,12 +82130,14 @@
         "40308aa0a6fbacfcb22fa1d4",
         "719d14dbf1b3d1485e0d665e",
         "4f24a0d3b3b8cd8a7d81d2e9",
+        "4f84ac1aa872eb0234070be7",
         "d5758cca6b5341f1da094a2b",
         "8f040c2285acf1c6f5464427",
         "1d25bb0125ea304f6acda30a",
         "69e052145004630cb71d545d",
         "89b20f8d07975cd3c7634d9b",
         "4e989106a0b9b3aee1d55705",
+        "c4b060aebc89a71870b8ad59",
         "9f7746cb4ea75e27b7b3e528",
         "f96233a4ebd2cbdb8e72f4ca",
         "bb366caf9a9c449a95a3a391",
@@ -81610,6 +82145,7 @@
         "493aea08b250cda1c3995a26",
         "f6b79e51e9c4e23673e9b9af",
         "63a9541887bb8465be99e7b8",
+        "08e1f0c1c2823173a049922c",
         "789c5d770cd6d9aa5cdaff34",
         "ecc05746cd01bb2ee3a48534",
         "f42760e1efdad9ad83ccdb8a",
@@ -81619,6 +82155,7 @@
         "9d2d08bff08d808631ac8ca4",
         "476ed761ffd952e519e70b59",
         "8318de278b8b98f4a204161b",
+        "93c3ac58f70667cf91ec009f",
         "ffbd2b08b4509fd9715a9d28",
         "ebea647a5d46bdbd184458f5",
         "1aec6f8190fe79908e6ba5d7",
@@ -81650,9 +82187,12 @@
         "a83a833299fa466049dc8c92",
         "ccc9dbc210e35c7d0e1c83a1",
         "b6a79dcd16173d886cc6c3ef",
+        "f80d2b17bc2c96b9a4ef6f51",
         "4a8908afa1cdb867477b4073",
+        "1bed06015ef937338789825d",
         "e90fe2e9525c05b432bd30b8",
         "60bd499ee9d910c3aa204d62",
+        "e9020c5b9ba477c2d08b97cb",
         "a2927e7103aaf8e5979873b0",
         "e38a2a662c101c5a56a6baeb",
         "b47e9dcdc5884dc1150e7947",
@@ -81677,6 +82217,7 @@
         "1eaa47fbb765d87d57e4ea42",
         "c0ce2f3ebc85af6bcd6d32bf",
         "2ce1e7a2bcf1c73627a04358",
+        "db5ecfc6714388b594cea72f",
         "002283b6283ba09fdb542cee",
         "17c77f568cc61ab98c03b287",
         "8310f3c6cda3882694f2730a",
@@ -81696,7 +82237,6 @@
         "d24a849b9962b363d8212652",
         "494e9b04435cf351a55ca36e",
         "86a627a0166befdd4b44d541",
-        "08e1f0c1c2823173a049922c",
         "1b0b45922a28051d15f1fa5f",
         "9ac3a5c3617da4b685696a8e",
         "dab95af79a9d0ae16875e0f0",
@@ -81726,14 +82266,18 @@
         "0e0f73957676d8a0643a8367",
         "2a31a020829490261cee2e40",
         "12b6b5805a7dc1fab4204edf",
+        "94e4192c3a5a2c6adcacf109",
         "2337942d9b23a72a8a71ed4c",
         "17a597539cb1230cc6f35b97",
+        "d04d19a8e2bdfbc13e5d31bc",
+        "8f562dc4af7156443a04803f",
+        "80c985cfe3eef641f945694e",
         "9cd37e5402e2a5a4136d77a1",
         "17a2cec12626b5394a21dd9e",
         "523bd0e9361752d0b09f5892",
         "2bffe51bba5185c958a6476d",
-        "d04d19a8e2bdfbc13e5d31bc",
         "0e65a1f4bf74628d17c21176",
+        "0d24fba6429c7d26122ff65b",
         "bf80eb25cafdac2881441013",
         "62e3761af84d2c594d288a24",
         "8afaeda46a26aac7a6266c1a",
@@ -81751,8 +82295,6 @@
         "a58428431e25d3a794c91a8f",
         "c325fd918b3fb0aed9fe825a",
         "6bc687da2285bdb662cd6a9f",
-        "8f562dc4af7156443a04803f",
-        "80c985cfe3eef641f945694e",
         "404480eb50624866c6e6802e",
         "4b09f5d530aacb96bc0de568",
         "dcaeb4aab553bb0ba5452abe",
@@ -81821,6 +82363,8 @@
         "31ad9dd8caf0977acd574e18",
         "849b55708d46cc63a56acad0",
         "64bc1b79fb5d14ef95f177ab",
+        "ed6e35715e5b161ffab905fb",
+        "54c0a33fbfc3e7b0808323fb",
         "4533902554ba046448d61365",
         "9cfadffcb1af8068e0494bc3",
         "45ef85b56d43431601ab58d0",
@@ -81836,6 +82380,7 @@
         "d1618a1c75dac95923d6f42c",
         "1a329ec124b27899e4d17df8",
         "634f57151828f6a33392e737",
+        "4ae27d0bf1e5b56163609796",
         "71f31f758eddc4dc4b639db2",
         "ec8ee770d64ca76881e44482",
         "cd434e529c2f76de4bb74edc",
@@ -81992,6 +82537,7 @@
         "d7ce619abcf4a7c75bd91237",
         "9a00adc0cd77deca4fa44ec8",
         "1ab483775fd2e656f4a796dc",
+        "4d1cba176a167c0b289f3c06",
         "f5c4cbffe82e7b303632004b",
         "68a62eab4c7222c027945c5f",
         "4782864113a14e5e5bf70a66",
@@ -87230,7 +87776,7 @@
       "kind": "monthly",
       "period_start": "2026-11-01",
       "period_end": "2026-11-30",
-      "generated_at": "2026-12-25T10:11:47.875607+09:00",
+      "generated_at": "2026-12-26T10:00:17.706656+09:00",
       "is_complete": true,
       "article_count": 1353,
       "category_counts": {
@@ -87243,10 +87789,10 @@
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-25T01:11:47.274684+00:00",
+        "attempted_at": "2026-12-26T01:00:15.875998+00:00",
         "model": null,
         "mode": "extractive",
-        "new_reviews": 3,
+        "new_reviews": 2,
         "updated_periods": [
           "overview",
           "weekly",
@@ -87286,7 +87832,7 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-25T01:11:47.274684+00:00"
+        "last_success_at": "2026-12-26T01:00:15.875998+00:00"
       },
       "genre_briefs": [
         {
@@ -99436,27 +99982,27 @@
   ],
   "reports": {
     "overview": {
-      "id": "a63a9f64d0e485e8eef3f37c",
+      "id": "6d66a8f5da28fe40c82146ad",
       "kind": "overview",
-      "period_start": "2026-12-19",
-      "period_end": "2026-12-25",
-      "generated_at": "2026-12-25T10:11:47.875607+09:00",
+      "period_start": "2026-12-20",
+      "period_end": "2026-12-26",
+      "generated_at": "2026-12-26T10:00:17.706656+09:00",
       "is_complete": false,
-      "article_count": 121,
+      "article_count": 125,
       "category_counts": {
-        "tech": 33,
-        "parenting": 35,
-        "ai": 53
+        "tech": 39,
+        "parenting": 36,
+        "ai": 50
       },
-      "overview": "Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… ／ It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire… ／ Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
+      "overview": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,… ／ Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… ／ It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire…",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-25T01:11:47.274684+00:00",
+        "attempted_at": "2026-12-26T01:00:15.875998+00:00",
         "model": null,
         "mode": "extractive",
-        "new_reviews": 3,
+        "new_reviews": 2,
         "updated_periods": [
           "overview",
           "weekly",
@@ -99496,13 +100042,31 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-25T01:11:47.274684+00:00"
+        "last_success_at": "2026-12-26T01:00:15.875998+00:00"
       },
       "genre_briefs": [
         {
           "category": "ai",
           "label": "生成AI",
           "stories": [
+            {
+              "article_id": "ed44c8c143e17f894930444a",
+              "category": "ai",
+              "headline": "DeepSeek · 2026-12-25 公式更新",
+              "summary": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://api-docs.deepseek.com/updates/#date-2026-12-25",
+              "source_label": "DeepSeek 公式更新（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "DeepSeek",
+              "origin_kind": "official",
+              "tags": [
+                "models"
+              ],
+              "review_method": "extractive",
+              "generated_at": "2026-12-26T01:00:15.875998+00:00",
+              "published_at": "2026-12-25T00:00:00Z"
+            },
             {
               "article_id": "f6b79e51e9c4e23673e9b9af",
               "category": "ai",
@@ -99534,24 +100098,6 @@
               "review_method": "extractive",
               "generated_at": "2026-12-25T01:11:47.274684+00:00",
               "published_at": "2026-12-23T00:00:00Z"
-            },
-            {
-              "article_id": "ecc05746cd01bb2ee3a48534",
-              "category": "ai",
-              "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-              "summary": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
-              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/chatgpt-financial-services-updates/",
-              "source_label": "OpenAI 公式（本文の自動抜粋）",
-              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "OpenAI",
-              "origin_kind": "official",
-              "tags": [
-                "models"
-              ],
-              "review_method": "extractive",
-              "generated_at": "2026-12-23T01:10:44.575537+00:00",
-              "published_at": "2026-12-22T19:00:00Z"
             }
           ]
         }
@@ -99565,25 +100111,30 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 41,
-          "publisher_count": 19,
-          "summary": "Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire… Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
+          "count": 34,
+          "publisher_count": 15,
+          "summary": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,… Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire…",
           "evidence_ids": [
-            "7014a93cbb31fe63190f8721",
-            "1f7f8c3ab83ab4364fabdc25",
-            "d5758cca6b5341f1da094a2b"
+            "ed44c8c143e17f894930444a",
+            "1b5ae58efe5c547daa6454e3",
+            "7014a93cbb31fe63190f8721"
           ],
           "article_ids": [
+            "ed44c8c143e17f894930444a",
+            "1b5ae58efe5c547daa6454e3",
             "7014a93cbb31fe63190f8721",
             "1f7f8c3ab83ab4364fabdc25",
+            "4f84ac1aa872eb0234070be7",
             "d5758cca6b5341f1da094a2b",
             "8f040c2285acf1c6f5464427",
             "bb366caf9a9c449a95a3a391",
             "f6b79e51e9c4e23673e9b9af",
             "63a9541887bb8465be99e7b8",
+            "08e1f0c1c2823173a049922c",
             "ecc05746cd01bb2ee3a48534",
             "2caba0bb1bc82cfa9345eb31",
             "476ed761ffd952e519e70b59",
+            "93c3ac58f70667cf91ec009f",
             "e07242329e631e06515929d0",
             "29df7fe5ffbfecbee8f4b267",
             "883c3258b811f1d20b9599ac",
@@ -99602,19 +100153,7 @@
             "d3c2c744eec0fefd892ada9a",
             "6492609226d80aa2496db2b3",
             "7568e9ca8264ab318a22566e",
-            "698db10a9571b8f97b35fead",
-            "2ce1e7a2bcf1c73627a04358",
-            "002283b6283ba09fdb542cee",
-            "17c77f568cc61ab98c03b287",
-            "0b8e4fc5a60a30a18dc4256d",
-            "2845dd1c56bb2647adb4e259",
-            "1743fcc368b82f01869567b7",
-            "808cea2ccfe0f121484ee9d6",
-            "01ddc3f1fd6c195b33360dbc",
-            "28886f39cf13215a4bc5b4a5",
-            "722ac44fee1ed8cdf8a1c884",
-            "440235d14b0c0d97ca6efe2b",
-            "54b978e2489b2375ff208314"
+            "698db10a9571b8f97b35fead"
           ]
         },
         {
@@ -99624,19 +100163,24 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 33,
-          "publisher_count": 22,
+          "count": 39,
+          "publisher_count": 25,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "0667dd85b68bcf8596cc60a4",
-            "3862ccfaefacc321c800b2cf",
-            "427290a724900be49fa5c4a6"
+            "ef4494eb80e95419403de2fe",
+            "69461554ff66d41611558379",
+            "68d3b137ebdb2b950d8c0da2"
           ],
           "article_ids": [
+            "ef4494eb80e95419403de2fe",
+            "69461554ff66d41611558379",
+            "68d3b137ebdb2b950d8c0da2",
+            "62f020552325b7aae2c25d62",
             "0667dd85b68bcf8596cc60a4",
             "3862ccfaefacc321c800b2cf",
             "427290a724900be49fa5c4a6",
             "37ea4e7876297d9a74254c23",
+            "87bd4e564704d0983ffcb5f8",
             "2b75d44943aa422b6c6336c0",
             "24a9e3cd89ef7b9876c8c441",
             "43b7121ca76e6dd8e9ca8e84",
@@ -99662,6 +100206,7 @@
             "b6a79dcd16173d886cc6c3ef",
             "4a8908afa1cdb867477b4073",
             "e90fe2e9525c05b432bd30b8",
+            "e9020c5b9ba477c2d08b97cb",
             "ab7e392167818a80750f6e2f",
             "21260e35e7a05132d05326af",
             "5f1cdfd4b89eb6fb3607fd37",
@@ -99675,495 +100220,18 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 33,
-          "publisher_count": 19,
+          "count": 34,
+          "publisher_count": 18,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
-            "97db100a1ab6cbd97b620b57",
-            "d43fbb07999264d8aa31d36c",
-            "a78eb1e0023eb2f8e981de2e"
+            "549a397a82f35058953fe8b6",
+            "50d51e72884e9167486f61b3",
+            "a764b86436eac7c78fb03635"
           ],
           "article_ids": [
-            "97db100a1ab6cbd97b620b57",
-            "d43fbb07999264d8aa31d36c",
-            "a78eb1e0023eb2f8e981de2e",
-            "8f0037190304d686c42c8fa2",
-            "3f0a45ced3880d53162efd62",
-            "98feb45a50ff79dfb0d654c8",
-            "b791b8741dd41f82401d42a3",
-            "0a4a7543c22670bff421e5b3",
-            "40308aa0a6fbacfcb22fa1d4",
-            "719d14dbf1b3d1485e0d665e",
-            "4f24a0d3b3b8cd8a7d81d2e9",
-            "69e052145004630cb71d545d",
-            "89b20f8d07975cd3c7634d9b",
-            "9f7746cb4ea75e27b7b3e528",
-            "f96233a4ebd2cbdb8e72f4ca",
-            "b09f52f43a4c1f4ecc98e881",
-            "493aea08b250cda1c3995a26",
-            "f42760e1efdad9ad83ccdb8a",
-            "5260c51f390b56c0c7f66353",
-            "ebea647a5d46bdbd184458f5",
-            "8ceff572fce675ad83c5ce9c",
-            "b92f441180068bd7ba911bc3",
-            "2c7254d6f6e541b47113a4c5",
-            "c7d161c7fc1514460ab3b68e",
-            "a99940264cd80506d9bcccf0",
-            "7f878e09009a35bfa1513af3",
-            "71de20ba57f29edf830909d6",
-            "fdf75aa7f2bafba7cbb10eb1",
-            "60bd499ee9d910c3aa204d62",
-            "21a9f39f23a0cd08c2aee2c1",
-            "8310f3c6cda3882694f2730a",
-            "140ff801f3b8b9e9155fa7f3",
-            "d3f0b95e1b0992dfd7621ea7"
-          ]
-        },
-        {
-          "id": "ai-agents",
-          "category": "ai",
-          "label": "AIエージェント・開発の自動化",
-          "words": [
-            "エージェント",
-            "agent",
-            "Claude Code",
-            "Codex",
-            "自動化",
-            "交渉",
-            "開発"
-          ],
-          "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
-          "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 9,
-          "publisher_count": 6,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
-          "evidence_ids": [
-            "88b92b1b07b65c5c1128fbd3",
-            "1d25bb0125ea304f6acda30a",
-            "7c53ce713ad149b0f3794393"
-          ],
-          "article_ids": [
-            "88b92b1b07b65c5c1128fbd3",
-            "1d25bb0125ea304f6acda30a",
-            "7c53ce713ad149b0f3794393",
-            "d9ceaa753a5df8397e757f1e",
-            "f372cdce9f850d431b77a6ab",
-            "eea00c6daee7fefa68807a6c",
-            "9457c2eb888cfec60e9129a0",
-            "5d066a2c8c1055e7669c7d4b",
-            "dd108b7572b5afd72837688b"
-          ]
-        },
-        {
-          "id": "ai-safety",
-          "category": "ai",
-          "label": "AIの権利・安全性",
-          "words": [
-            "権利",
-            "著作",
-            "訴訟",
-            "規制",
-            "保護",
-            "模倣",
-            "漏えい",
-            "安全"
-          ],
-          "insight": "AIの利用検討では、機能の評価とあわせて入力データや生成物の扱いを確認する必要がある。",
-          "question": "子どもや家族の情報を扱うなら、保存範囲と同意の設計を先に検討したい。",
-          "count": 3,
-          "publisher_count": 3,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
-          "evidence_ids": [
-            "60ae1164f2f6cd35c965cf58",
-            "720e0f9ccbbc9de5a13f4a3c",
-            "c0ce2f3ebc85af6bcd6d32bf"
-          ],
-          "article_ids": [
-            "60ae1164f2f6cd35c965cf58",
-            "720e0f9ccbbc9de5a13f4a3c",
-            "c0ce2f3ebc85af6bcd6d32bf"
-          ]
-        }
-      ],
-      "total_topics": 7,
-      "insights": [
-        {
-          "category": "ai",
-          "label": "生成AI：本文からの簡易まとめ",
-          "required_ids": [
-            "f6b79e51e9c4e23673e9b9af",
-            "63a9541887bb8465be99e7b8",
-            "ecc05746cd01bb2ee3a48534"
-          ],
-          "observation": "Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… ／ It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire… ／ Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
-          "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
-          "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
-          "review_method": "extractive",
-          "evidence_ids": [
-            "f6b79e51e9c4e23673e9b9af",
-            "63a9541887bb8465be99e7b8",
-            "ecc05746cd01bb2ee3a48534"
-          ]
-        }
-      ],
-      "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
-      "article_ids": [
-        "0667dd85b68bcf8596cc60a4",
-        "97db100a1ab6cbd97b620b57",
-        "3862ccfaefacc321c800b2cf",
-        "427290a724900be49fa5c4a6",
-        "37ea4e7876297d9a74254c23",
-        "d43fbb07999264d8aa31d36c",
-        "a78eb1e0023eb2f8e981de2e",
-        "8f0037190304d686c42c8fa2",
-        "2b75d44943aa422b6c6336c0",
-        "7014a93cbb31fe63190f8721",
-        "24a9e3cd89ef7b9876c8c441",
-        "3f0a45ced3880d53162efd62",
-        "43b7121ca76e6dd8e9ca8e84",
-        "1a60b30ff16fd65876a8ab68",
-        "84f5176fd8487d8deb9c3fd2",
-        "c896777109b21ae7a808b7a0",
-        "98feb45a50ff79dfb0d654c8",
-        "b791b8741dd41f82401d42a3",
-        "88b92b1b07b65c5c1128fbd3",
-        "61a5f6b94d951359655a7f42",
-        "ef5d48ff52626f267541f365",
-        "1f7f8c3ab83ab4364fabdc25",
-        "0a4a7543c22670bff421e5b3",
-        "43a3ff7cd73b9eac4cc305d2",
-        "40308aa0a6fbacfcb22fa1d4",
-        "719d14dbf1b3d1485e0d665e",
-        "4f24a0d3b3b8cd8a7d81d2e9",
-        "d5758cca6b5341f1da094a2b",
-        "8f040c2285acf1c6f5464427",
-        "1d25bb0125ea304f6acda30a",
-        "69e052145004630cb71d545d",
-        "89b20f8d07975cd3c7634d9b",
-        "4e989106a0b9b3aee1d55705",
-        "9f7746cb4ea75e27b7b3e528",
-        "f96233a4ebd2cbdb8e72f4ca",
-        "bb366caf9a9c449a95a3a391",
-        "b09f52f43a4c1f4ecc98e881",
-        "493aea08b250cda1c3995a26",
-        "f6b79e51e9c4e23673e9b9af",
-        "63a9541887bb8465be99e7b8",
-        "789c5d770cd6d9aa5cdaff34",
-        "ecc05746cd01bb2ee3a48534",
-        "f42760e1efdad9ad83ccdb8a",
-        "148cd4764c493673227c42cc",
-        "2caba0bb1bc82cfa9345eb31",
-        "5260c51f390b56c0c7f66353",
-        "9d2d08bff08d808631ac8ca4",
-        "476ed761ffd952e519e70b59",
-        "8318de278b8b98f4a204161b",
-        "ffbd2b08b4509fd9715a9d28",
-        "ebea647a5d46bdbd184458f5",
-        "1aec6f8190fe79908e6ba5d7",
-        "3600327f77ac8e5b4454aa07",
-        "8ceff572fce675ad83c5ce9c",
-        "7c53ce713ad149b0f3794393",
-        "aa2701c9264cc1eb5707b31d",
-        "b92f441180068bd7ba911bc3",
-        "2c7254d6f6e541b47113a4c5",
-        "d9ceaa753a5df8397e757f1e",
-        "c7d161c7fc1514460ab3b68e",
-        "0cc52c26ababbcabc19c0068",
-        "60ae1164f2f6cd35c965cf58",
-        "a99940264cd80506d9bcccf0",
-        "7f878e09009a35bfa1513af3",
-        "7b4c612fdf383ae00dd7d228",
-        "e07242329e631e06515929d0",
-        "29df7fe5ffbfecbee8f4b267",
-        "f372cdce9f850d431b77a6ab",
-        "71de20ba57f29edf830909d6",
-        "883c3258b811f1d20b9599ac",
-        "a42fb0eb0e7e1ceb38dfcb9c",
-        "17c690d41fc81f5efb16c166",
-        "70291cfd4a6f9510ca61fac6",
-        "fdf75aa7f2bafba7cbb10eb1",
-        "fe4dabd7756c9a3d293ca9b5",
-        "eea00c6daee7fefa68807a6c",
-        "3887cece03cd52110b47ce48",
-        "a83a833299fa466049dc8c92",
-        "ccc9dbc210e35c7d0e1c83a1",
-        "b6a79dcd16173d886cc6c3ef",
-        "4a8908afa1cdb867477b4073",
-        "e90fe2e9525c05b432bd30b8",
-        "60bd499ee9d910c3aa204d62",
-        "a2927e7103aaf8e5979873b0",
-        "e38a2a662c101c5a56a6baeb",
-        "b47e9dcdc5884dc1150e7947",
-        "775ca015bc6ea40052353f68",
-        "7d7dd754cfb253ab4f6cae3a",
-        "720e0f9ccbbc9de5a13f4a3c",
-        "9457c2eb888cfec60e9129a0",
-        "5d066a2c8c1055e7669c7d4b",
-        "ab7e392167818a80750f6e2f",
-        "dd108b7572b5afd72837688b",
-        "21a9f39f23a0cd08c2aee2c1",
-        "0783f374f7cfd2bf3a0541b8",
-        "92a5973c8edde63dc935d0c0",
-        "e63765d7ddc09f642723bac9",
-        "3ea03a0738ce457e89a42262",
-        "d3c2c744eec0fefd892ada9a",
-        "21260e35e7a05132d05326af",
-        "5f1cdfd4b89eb6fb3607fd37",
-        "6492609226d80aa2496db2b3",
-        "7568e9ca8264ab318a22566e",
-        "698db10a9571b8f97b35fead",
-        "1eaa47fbb765d87d57e4ea42",
-        "c0ce2f3ebc85af6bcd6d32bf",
-        "2ce1e7a2bcf1c73627a04358",
-        "002283b6283ba09fdb542cee",
-        "17c77f568cc61ab98c03b287",
-        "8310f3c6cda3882694f2730a",
-        "0b8e4fc5a60a30a18dc4256d",
-        "2845dd1c56bb2647adb4e259",
-        "140ff801f3b8b9e9155fa7f3",
-        "1743fcc368b82f01869567b7",
-        "808cea2ccfe0f121484ee9d6",
-        "01ddc3f1fd6c195b33360dbc",
-        "d3f0b95e1b0992dfd7621ea7",
-        "28886f39cf13215a4bc5b4a5",
-        "722ac44fee1ed8cdf8a1c884",
-        "440235d14b0c0d97ca6efe2b",
-        "54b978e2489b2375ff208314"
-      ]
-    },
-    "weekly": {
-      "id": "8a8b8c11b3e391f7046ba209",
-      "kind": "weekly",
-      "period_start": "2026-12-21",
-      "period_end": "2026-12-27",
-      "generated_at": "2026-12-25T10:11:47.875607+09:00",
-      "is_complete": false,
-      "article_count": 101,
-      "category_counts": {
-        "tech": 32,
-        "parenting": 32,
-        "ai": 37
-      },
-      "overview": "Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… ／ It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire… ／ Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
-      "method": "source_checked_editorial",
-      "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
-      "summary_automation": {
-        "status": "ok",
-        "attempted_at": "2026-12-25T01:11:47.274684+00:00",
-        "model": null,
-        "mode": "extractive",
-        "new_reviews": 3,
-        "updated_periods": [
-          "overview",
-          "weekly",
-          "monthly"
-        ],
-        "errors": [],
-        "local_codex": {
-          "attempted_at": "2026-11-18T21:00:15.021788+00:00",
-          "status": "partial",
-          "new_reviews": 0,
-          "updated_periods": [
-            "overview",
-            "weekly",
-            "monthly"
-          ],
-          "errors": [
-            {
-              "article_id": "01ad89a03fac0a516de5c538",
-              "stage": "original_fetch"
-            },
-            {
-              "article_id": "02a4e4638b3a5008da396fb9",
-              "stage": "original_fetch"
-            },
-            {
-              "article_id": "5557275e69e86b656a44304c",
-              "stage": "original_fetch"
-            },
-            {
-              "article_id": "09d7a687e79b686fd63474f4",
-              "stage": "original_fetch"
-            },
-            {
-              "article_id": "c18f91e4000e285ec5a94039",
-              "stage": "original_fetch"
-            }
-          ],
-          "last_success_at": "2026-11-18T21:00:15.021788+00:00"
-        },
-        "last_success_at": "2026-12-25T01:11:47.274684+00:00"
-      },
-      "genre_briefs": [
-        {
-          "category": "ai",
-          "label": "生成AI",
-          "stories": [
-            {
-              "article_id": "f6b79e51e9c4e23673e9b9af",
-              "category": "ai",
-              "headline": "Animating worlds",
-              "summary": "Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over…",
-              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/animating-worlds/",
-              "source_label": "OpenAI 公式（本文の自動抜粋）",
-              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "OpenAI",
-              "origin_kind": "official",
-              "tags": [],
-              "review_method": "extractive",
-              "generated_at": "2026-12-24T01:16:16.010846+00:00",
-              "published_at": "2026-12-23T00:00:00Z"
-            },
-            {
-              "article_id": "63a9541887bb8465be99e7b8",
-              "category": "ai",
-              "headline": "A Sonnet for Another Machine",
-              "summary": "It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire…",
-              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-              "source_label": "OpenAI 公式（本文の自動抜粋）",
-              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "OpenAI",
-              "origin_kind": "official",
-              "tags": [],
-              "review_method": "extractive",
-              "generated_at": "2026-12-25T01:11:47.274684+00:00",
-              "published_at": "2026-12-23T00:00:00Z"
-            },
-            {
-              "article_id": "ecc05746cd01bb2ee3a48534",
-              "category": "ai",
-              "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-              "summary": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
-              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/chatgpt-financial-services-updates/",
-              "source_label": "OpenAI 公式（本文の自動抜粋）",
-              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "OpenAI",
-              "origin_kind": "official",
-              "tags": [
-                "models"
-              ],
-              "review_method": "extractive",
-              "generated_at": "2026-12-23T01:10:44.575537+00:00",
-              "published_at": "2026-12-22T19:00:00Z"
-            }
-          ]
-        }
-      ],
-      "coverage_note": "ピックアップは発表元・技術解説で内容を確認した記事です。考察は編集上の解釈で、需要の実測ではありません。未確認の記事は保管庫に残します。 本文の自動抜粋を含みます。AI要約・翻訳ではなく、英語の原文は英語のままです。 自動作成の期間まとめは原文・要約の要点を並べたもので、横断的な考察は未作成です。",
-      "topics": [
-        {
-          "id": "ai-products",
-          "category": "ai",
-          "label": "生成AIサービス・活用の広がり",
-          "words": [],
-          "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
-          "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 26,
-          "publisher_count": 12,
-          "summary": "Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire… Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
-          "evidence_ids": [
-            "7014a93cbb31fe63190f8721",
-            "1f7f8c3ab83ab4364fabdc25",
-            "d5758cca6b5341f1da094a2b"
-          ],
-          "article_ids": [
-            "7014a93cbb31fe63190f8721",
-            "1f7f8c3ab83ab4364fabdc25",
-            "d5758cca6b5341f1da094a2b",
-            "8f040c2285acf1c6f5464427",
-            "bb366caf9a9c449a95a3a391",
-            "f6b79e51e9c4e23673e9b9af",
-            "63a9541887bb8465be99e7b8",
-            "ecc05746cd01bb2ee3a48534",
-            "2caba0bb1bc82cfa9345eb31",
-            "476ed761ffd952e519e70b59",
-            "e07242329e631e06515929d0",
-            "29df7fe5ffbfecbee8f4b267",
-            "883c3258b811f1d20b9599ac",
-            "a42fb0eb0e7e1ceb38dfcb9c",
-            "70291cfd4a6f9510ca61fac6",
-            "3887cece03cd52110b47ce48",
-            "a83a833299fa466049dc8c92",
-            "a2927e7103aaf8e5979873b0",
-            "b47e9dcdc5884dc1150e7947",
-            "775ca015bc6ea40052353f68",
-            "7d7dd754cfb253ab4f6cae3a",
-            "0783f374f7cfd2bf3a0541b8",
-            "92a5973c8edde63dc935d0c0",
-            "e63765d7ddc09f642723bac9",
-            "3ea03a0738ce457e89a42262",
-            "d3c2c744eec0fefd892ada9a"
-          ]
-        },
-        {
-          "id": "tech-platform",
-          "category": "tech",
-          "label": "デジタル基盤・新しい技術",
-          "words": [],
-          "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
-          "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 32,
-          "publisher_count": 22,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
-          "evidence_ids": [
-            "0667dd85b68bcf8596cc60a4",
-            "3862ccfaefacc321c800b2cf",
-            "427290a724900be49fa5c4a6"
-          ],
-          "article_ids": [
-            "0667dd85b68bcf8596cc60a4",
-            "3862ccfaefacc321c800b2cf",
-            "427290a724900be49fa5c4a6",
-            "37ea4e7876297d9a74254c23",
-            "2b75d44943aa422b6c6336c0",
-            "24a9e3cd89ef7b9876c8c441",
-            "43b7121ca76e6dd8e9ca8e84",
-            "84f5176fd8487d8deb9c3fd2",
-            "c896777109b21ae7a808b7a0",
-            "61a5f6b94d951359655a7f42",
-            "ef5d48ff52626f267541f365",
-            "43a3ff7cd73b9eac4cc305d2",
-            "4e989106a0b9b3aee1d55705",
-            "789c5d770cd6d9aa5cdaff34",
-            "148cd4764c493673227c42cc",
-            "9d2d08bff08d808631ac8ca4",
-            "8318de278b8b98f4a204161b",
-            "ffbd2b08b4509fd9715a9d28",
-            "1aec6f8190fe79908e6ba5d7",
-            "3600327f77ac8e5b4454aa07",
-            "aa2701c9264cc1eb5707b31d",
-            "0cc52c26ababbcabc19c0068",
-            "7b4c612fdf383ae00dd7d228",
-            "17c690d41fc81f5efb16c166",
-            "fe4dabd7756c9a3d293ca9b5",
-            "ccc9dbc210e35c7d0e1c83a1",
-            "b6a79dcd16173d886cc6c3ef",
-            "4a8908afa1cdb867477b4073",
-            "e90fe2e9525c05b432bd30b8",
-            "ab7e392167818a80750f6e2f",
-            "21260e35e7a05132d05326af",
-            "5f1cdfd4b89eb6fb3607fd37"
-          ]
-        },
-        {
-          "id": "parent-ict",
-          "category": "parenting",
-          "label": "育児アプリ・保育ICT",
-          "words": [],
-          "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
-          "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 30,
-          "publisher_count": 17,
-          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
-          "evidence_ids": [
-            "97db100a1ab6cbd97b620b57",
-            "d43fbb07999264d8aa31d36c",
-            "a78eb1e0023eb2f8e981de2e"
-          ],
-          "article_ids": [
+            "549a397a82f35058953fe8b6",
+            "50d51e72884e9167486f61b3",
+            "a764b86436eac7c78fb03635",
             "97db100a1ab6cbd97b620b57",
             "d43fbb07999264d8aa31d36c",
             "a78eb1e0023eb2f8e981de2e",
@@ -100177,6 +100245,7 @@
             "4f24a0d3b3b8cd8a7d81d2e9",
             "69e052145004630cb71d545d",
             "89b20f8d07975cd3c7634d9b",
+            "c4b060aebc89a71870b8ad59",
             "9f7746cb4ea75e27b7b3e528",
             "f96233a4ebd2cbdb8e72f4ca",
             "b09f52f43a4c1f4ecc98e881",
@@ -100211,21 +100280,24 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 9,
-          "publisher_count": 6,
+          "count": 12,
+          "publisher_count": 8,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
+            "28d762dc70acf292c3d31889",
             "88b92b1b07b65c5c1128fbd3",
-            "1d25bb0125ea304f6acda30a",
             "7c53ce713ad149b0f3794393"
           ],
           "article_ids": [
+            "28d762dc70acf292c3d31889",
             "88b92b1b07b65c5c1128fbd3",
             "1d25bb0125ea304f6acda30a",
             "7c53ce713ad149b0f3794393",
             "d9ceaa753a5df8397e757f1e",
             "f372cdce9f850d431b77a6ab",
             "eea00c6daee7fefa68807a6c",
+            "f80d2b17bc2c96b9a4ef6f51",
+            "1bed06015ef937338789825d",
             "9457c2eb888cfec60e9129a0",
             "5d066a2c8c1055e7669c7d4b",
             "dd108b7572b5afd72837688b"
@@ -100247,16 +100319,19 @@
           ],
           "insight": "AIの利用検討では、機能の評価とあわせて入力データや生成物の扱いを確認する必要がある。",
           "question": "子どもや家族の情報を扱うなら、保存範囲と同意の設計を先に検討したい。",
-          "count": 2,
-          "publisher_count": 2,
+          "count": 4,
+          "publisher_count": 4,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
+            "10e4a49bf6ee21086128c05f",
             "60ae1164f2f6cd35c965cf58",
             "720e0f9ccbbc9de5a13f4a3c"
           ],
           "article_ids": [
+            "10e4a49bf6ee21086128c05f",
             "60ae1164f2f6cd35c965cf58",
-            "720e0f9ccbbc9de5a13f4a3c"
+            "720e0f9ccbbc9de5a13f4a3c",
+            "c0ce2f3ebc85af6bcd6d32bf"
           ]
         }
       ],
@@ -100266,28 +100341,40 @@
           "category": "ai",
           "label": "生成AI：本文からの簡易まとめ",
           "required_ids": [
+            "ed44c8c143e17f894930444a",
             "f6b79e51e9c4e23673e9b9af",
-            "63a9541887bb8465be99e7b8",
-            "ecc05746cd01bb2ee3a48534"
+            "63a9541887bb8465be99e7b8"
           ],
-          "observation": "Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… ／ It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire… ／ Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
+          "observation": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,… ／ Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… ／ It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire…",
           "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
           "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
           "review_method": "extractive",
           "evidence_ids": [
+            "ed44c8c143e17f894930444a",
             "f6b79e51e9c4e23673e9b9af",
-            "63a9541887bb8465be99e7b8",
-            "ecc05746cd01bb2ee3a48534"
+            "63a9541887bb8465be99e7b8"
           ]
         }
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
+        "ef4494eb80e95419403de2fe",
+        "549a397a82f35058953fe8b6",
+        "50d51e72884e9167486f61b3",
+        "69461554ff66d41611558379",
+        "68d3b137ebdb2b950d8c0da2",
+        "62f020552325b7aae2c25d62",
+        "a764b86436eac7c78fb03635",
+        "ed44c8c143e17f894930444a",
+        "28d762dc70acf292c3d31889",
         "0667dd85b68bcf8596cc60a4",
+        "10e4a49bf6ee21086128c05f",
+        "1b5ae58efe5c547daa6454e3",
         "97db100a1ab6cbd97b620b57",
         "3862ccfaefacc321c800b2cf",
         "427290a724900be49fa5c4a6",
         "37ea4e7876297d9a74254c23",
+        "87bd4e564704d0983ffcb5f8",
         "d43fbb07999264d8aa31d36c",
         "a78eb1e0023eb2f8e981de2e",
         "8f0037190304d686c42c8fa2",
@@ -100310,12 +100397,14 @@
         "40308aa0a6fbacfcb22fa1d4",
         "719d14dbf1b3d1485e0d665e",
         "4f24a0d3b3b8cd8a7d81d2e9",
+        "4f84ac1aa872eb0234070be7",
         "d5758cca6b5341f1da094a2b",
         "8f040c2285acf1c6f5464427",
         "1d25bb0125ea304f6acda30a",
         "69e052145004630cb71d545d",
         "89b20f8d07975cd3c7634d9b",
         "4e989106a0b9b3aee1d55705",
+        "c4b060aebc89a71870b8ad59",
         "9f7746cb4ea75e27b7b3e528",
         "f96233a4ebd2cbdb8e72f4ca",
         "bb366caf9a9c449a95a3a391",
@@ -100323,6 +100412,7 @@
         "493aea08b250cda1c3995a26",
         "f6b79e51e9c4e23673e9b9af",
         "63a9541887bb8465be99e7b8",
+        "08e1f0c1c2823173a049922c",
         "789c5d770cd6d9aa5cdaff34",
         "ecc05746cd01bb2ee3a48534",
         "f42760e1efdad9ad83ccdb8a",
@@ -100332,6 +100422,7 @@
         "9d2d08bff08d808631ac8ca4",
         "476ed761ffd952e519e70b59",
         "8318de278b8b98f4a204161b",
+        "93c3ac58f70667cf91ec009f",
         "ffbd2b08b4509fd9715a9d28",
         "ebea647a5d46bdbd184458f5",
         "1aec6f8190fe79908e6ba5d7",
@@ -100363,9 +100454,12 @@
         "a83a833299fa466049dc8c92",
         "ccc9dbc210e35c7d0e1c83a1",
         "b6a79dcd16173d886cc6c3ef",
+        "f80d2b17bc2c96b9a4ef6f51",
         "4a8908afa1cdb867477b4073",
+        "1bed06015ef937338789825d",
         "e90fe2e9525c05b432bd30b8",
         "60bd499ee9d910c3aa204d62",
+        "e9020c5b9ba477c2d08b97cb",
         "a2927e7103aaf8e5979873b0",
         "e38a2a662c101c5a56a6baeb",
         "b47e9dcdc5884dc1150e7947",
@@ -100383,31 +100477,36 @@
         "3ea03a0738ce457e89a42262",
         "d3c2c744eec0fefd892ada9a",
         "21260e35e7a05132d05326af",
-        "5f1cdfd4b89eb6fb3607fd37"
+        "5f1cdfd4b89eb6fb3607fd37",
+        "6492609226d80aa2496db2b3",
+        "7568e9ca8264ab318a22566e",
+        "698db10a9571b8f97b35fead",
+        "1eaa47fbb765d87d57e4ea42",
+        "c0ce2f3ebc85af6bcd6d32bf"
       ]
     },
-    "monthly": {
-      "id": "797cb1542f7f7fcf3f6aac9b",
-      "kind": "monthly",
-      "period_start": "2026-12-01",
-      "period_end": "2026-12-31",
-      "generated_at": "2026-12-25T10:11:47.875607+09:00",
+    "weekly": {
+      "id": "8a8b8c11b3e391f7046ba209",
+      "kind": "weekly",
+      "period_start": "2026-12-21",
+      "period_end": "2026-12-27",
+      "generated_at": "2026-12-26T10:00:17.706656+09:00",
       "is_complete": false,
-      "article_count": 817,
+      "article_count": 120,
       "category_counts": {
-        "tech": 229,
-        "parenting": 244,
-        "ai": 344
+        "tech": 38,
+        "parenting": 36,
+        "ai": 46
       },
-      "overview": "Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… ／ It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire… ／ Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT… NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 ／ Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… ／ Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
+      "overview": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,… ／ Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… ／ It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire…",
       "method": "source_checked_editorial",
       "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
       "summary_automation": {
         "status": "ok",
-        "attempted_at": "2026-12-25T01:11:47.274684+00:00",
+        "attempted_at": "2026-12-26T01:00:15.875998+00:00",
         "model": null,
         "mode": "extractive",
-        "new_reviews": 3,
+        "new_reviews": 2,
         "updated_periods": [
           "overview",
           "weekly",
@@ -100447,13 +100546,31 @@
           ],
           "last_success_at": "2026-11-18T21:00:15.021788+00:00"
         },
-        "last_success_at": "2026-12-25T01:11:47.274684+00:00"
+        "last_success_at": "2026-12-26T01:00:15.875998+00:00"
       },
       "genre_briefs": [
         {
           "category": "ai",
           "label": "生成AI",
           "stories": [
+            {
+              "article_id": "ed44c8c143e17f894930444a",
+              "category": "ai",
+              "headline": "DeepSeek · 2026-12-25 公式更新",
+              "summary": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://api-docs.deepseek.com/updates/#date-2026-12-25",
+              "source_label": "DeepSeek 公式更新（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "DeepSeek",
+              "origin_kind": "official",
+              "tags": [
+                "models"
+              ],
+              "review_method": "extractive",
+              "generated_at": "2026-12-26T01:00:15.875998+00:00",
+              "published_at": "2026-12-25T00:00:00Z"
+            },
             {
               "article_id": "f6b79e51e9c4e23673e9b9af",
               "category": "ai",
@@ -100485,24 +100602,500 @@
               "review_method": "extractive",
               "generated_at": "2026-12-25T01:11:47.274684+00:00",
               "published_at": "2026-12-23T00:00:00Z"
+            }
+          ]
+        }
+      ],
+      "coverage_note": "ピックアップは発表元・技術解説で内容を確認した記事です。考察は編集上の解釈で、需要の実測ではありません。未確認の記事は保管庫に残します。 本文の自動抜粋を含みます。AI要約・翻訳ではなく、英語の原文は英語のままです。 自動作成の期間まとめは原文・要約の要点を並べたもので、横断的な考察は未作成です。",
+      "topics": [
+        {
+          "id": "ai-products",
+          "category": "ai",
+          "label": "生成AIサービス・活用の広がり",
+          "words": [],
+          "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
+          "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
+          "count": 31,
+          "publisher_count": 14,
+          "summary": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,… Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire…",
+          "evidence_ids": [
+            "ed44c8c143e17f894930444a",
+            "1b5ae58efe5c547daa6454e3",
+            "7014a93cbb31fe63190f8721"
+          ],
+          "article_ids": [
+            "ed44c8c143e17f894930444a",
+            "1b5ae58efe5c547daa6454e3",
+            "7014a93cbb31fe63190f8721",
+            "1f7f8c3ab83ab4364fabdc25",
+            "4f84ac1aa872eb0234070be7",
+            "d5758cca6b5341f1da094a2b",
+            "8f040c2285acf1c6f5464427",
+            "bb366caf9a9c449a95a3a391",
+            "f6b79e51e9c4e23673e9b9af",
+            "63a9541887bb8465be99e7b8",
+            "08e1f0c1c2823173a049922c",
+            "ecc05746cd01bb2ee3a48534",
+            "2caba0bb1bc82cfa9345eb31",
+            "476ed761ffd952e519e70b59",
+            "93c3ac58f70667cf91ec009f",
+            "e07242329e631e06515929d0",
+            "29df7fe5ffbfecbee8f4b267",
+            "883c3258b811f1d20b9599ac",
+            "a42fb0eb0e7e1ceb38dfcb9c",
+            "70291cfd4a6f9510ca61fac6",
+            "3887cece03cd52110b47ce48",
+            "a83a833299fa466049dc8c92",
+            "a2927e7103aaf8e5979873b0",
+            "b47e9dcdc5884dc1150e7947",
+            "775ca015bc6ea40052353f68",
+            "7d7dd754cfb253ab4f6cae3a",
+            "0783f374f7cfd2bf3a0541b8",
+            "92a5973c8edde63dc935d0c0",
+            "e63765d7ddc09f642723bac9",
+            "3ea03a0738ce457e89a42262",
+            "d3c2c744eec0fefd892ada9a"
+          ]
+        },
+        {
+          "id": "tech-platform",
+          "category": "tech",
+          "label": "デジタル基盤・新しい技術",
+          "words": [],
+          "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
+          "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
+          "count": 38,
+          "publisher_count": 25,
+          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
+          "evidence_ids": [
+            "ef4494eb80e95419403de2fe",
+            "69461554ff66d41611558379",
+            "68d3b137ebdb2b950d8c0da2"
+          ],
+          "article_ids": [
+            "ef4494eb80e95419403de2fe",
+            "69461554ff66d41611558379",
+            "68d3b137ebdb2b950d8c0da2",
+            "62f020552325b7aae2c25d62",
+            "0667dd85b68bcf8596cc60a4",
+            "3862ccfaefacc321c800b2cf",
+            "427290a724900be49fa5c4a6",
+            "37ea4e7876297d9a74254c23",
+            "87bd4e564704d0983ffcb5f8",
+            "2b75d44943aa422b6c6336c0",
+            "24a9e3cd89ef7b9876c8c441",
+            "43b7121ca76e6dd8e9ca8e84",
+            "84f5176fd8487d8deb9c3fd2",
+            "c896777109b21ae7a808b7a0",
+            "61a5f6b94d951359655a7f42",
+            "ef5d48ff52626f267541f365",
+            "43a3ff7cd73b9eac4cc305d2",
+            "4e989106a0b9b3aee1d55705",
+            "789c5d770cd6d9aa5cdaff34",
+            "148cd4764c493673227c42cc",
+            "9d2d08bff08d808631ac8ca4",
+            "8318de278b8b98f4a204161b",
+            "ffbd2b08b4509fd9715a9d28",
+            "1aec6f8190fe79908e6ba5d7",
+            "3600327f77ac8e5b4454aa07",
+            "aa2701c9264cc1eb5707b31d",
+            "0cc52c26ababbcabc19c0068",
+            "7b4c612fdf383ae00dd7d228",
+            "17c690d41fc81f5efb16c166",
+            "fe4dabd7756c9a3d293ca9b5",
+            "ccc9dbc210e35c7d0e1c83a1",
+            "b6a79dcd16173d886cc6c3ef",
+            "4a8908afa1cdb867477b4073",
+            "e90fe2e9525c05b432bd30b8",
+            "e9020c5b9ba477c2d08b97cb",
+            "ab7e392167818a80750f6e2f",
+            "21260e35e7a05132d05326af",
+            "5f1cdfd4b89eb6fb3607fd37"
+          ]
+        },
+        {
+          "id": "parent-ict",
+          "category": "parenting",
+          "label": "育児アプリ・保育ICT",
+          "words": [],
+          "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
+          "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
+          "count": 34,
+          "publisher_count": 18,
+          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
+          "evidence_ids": [
+            "549a397a82f35058953fe8b6",
+            "50d51e72884e9167486f61b3",
+            "a764b86436eac7c78fb03635"
+          ],
+          "article_ids": [
+            "549a397a82f35058953fe8b6",
+            "50d51e72884e9167486f61b3",
+            "a764b86436eac7c78fb03635",
+            "97db100a1ab6cbd97b620b57",
+            "d43fbb07999264d8aa31d36c",
+            "a78eb1e0023eb2f8e981de2e",
+            "8f0037190304d686c42c8fa2",
+            "3f0a45ced3880d53162efd62",
+            "98feb45a50ff79dfb0d654c8",
+            "b791b8741dd41f82401d42a3",
+            "0a4a7543c22670bff421e5b3",
+            "40308aa0a6fbacfcb22fa1d4",
+            "719d14dbf1b3d1485e0d665e",
+            "4f24a0d3b3b8cd8a7d81d2e9",
+            "69e052145004630cb71d545d",
+            "89b20f8d07975cd3c7634d9b",
+            "c4b060aebc89a71870b8ad59",
+            "9f7746cb4ea75e27b7b3e528",
+            "f96233a4ebd2cbdb8e72f4ca",
+            "b09f52f43a4c1f4ecc98e881",
+            "493aea08b250cda1c3995a26",
+            "f42760e1efdad9ad83ccdb8a",
+            "5260c51f390b56c0c7f66353",
+            "ebea647a5d46bdbd184458f5",
+            "8ceff572fce675ad83c5ce9c",
+            "b92f441180068bd7ba911bc3",
+            "2c7254d6f6e541b47113a4c5",
+            "c7d161c7fc1514460ab3b68e",
+            "a99940264cd80506d9bcccf0",
+            "7f878e09009a35bfa1513af3",
+            "71de20ba57f29edf830909d6",
+            "fdf75aa7f2bafba7cbb10eb1",
+            "60bd499ee9d910c3aa204d62",
+            "21a9f39f23a0cd08c2aee2c1"
+          ]
+        },
+        {
+          "id": "ai-agents",
+          "category": "ai",
+          "label": "AIエージェント・開発の自動化",
+          "words": [
+            "エージェント",
+            "agent",
+            "Claude Code",
+            "Codex",
+            "自動化",
+            "交渉",
+            "開発"
+          ],
+          "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
+          "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
+          "count": 12,
+          "publisher_count": 8,
+          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
+          "evidence_ids": [
+            "28d762dc70acf292c3d31889",
+            "88b92b1b07b65c5c1128fbd3",
+            "7c53ce713ad149b0f3794393"
+          ],
+          "article_ids": [
+            "28d762dc70acf292c3d31889",
+            "88b92b1b07b65c5c1128fbd3",
+            "1d25bb0125ea304f6acda30a",
+            "7c53ce713ad149b0f3794393",
+            "d9ceaa753a5df8397e757f1e",
+            "f372cdce9f850d431b77a6ab",
+            "eea00c6daee7fefa68807a6c",
+            "f80d2b17bc2c96b9a4ef6f51",
+            "1bed06015ef937338789825d",
+            "9457c2eb888cfec60e9129a0",
+            "5d066a2c8c1055e7669c7d4b",
+            "dd108b7572b5afd72837688b"
+          ]
+        },
+        {
+          "id": "ai-safety",
+          "category": "ai",
+          "label": "AIの権利・安全性",
+          "words": [
+            "権利",
+            "著作",
+            "訴訟",
+            "規制",
+            "保護",
+            "模倣",
+            "漏えい",
+            "安全"
+          ],
+          "insight": "AIの利用検討では、機能の評価とあわせて入力データや生成物の扱いを確認する必要がある。",
+          "question": "子どもや家族の情報を扱うなら、保存範囲と同意の設計を先に検討したい。",
+          "count": 3,
+          "publisher_count": 3,
+          "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
+          "evidence_ids": [
+            "10e4a49bf6ee21086128c05f",
+            "60ae1164f2f6cd35c965cf58",
+            "720e0f9ccbbc9de5a13f4a3c"
+          ],
+          "article_ids": [
+            "10e4a49bf6ee21086128c05f",
+            "60ae1164f2f6cd35c965cf58",
+            "720e0f9ccbbc9de5a13f4a3c"
+          ]
+        }
+      ],
+      "total_topics": 7,
+      "insights": [
+        {
+          "category": "ai",
+          "label": "生成AI：本文からの簡易まとめ",
+          "required_ids": [
+            "ed44c8c143e17f894930444a",
+            "f6b79e51e9c4e23673e9b9af",
+            "63a9541887bb8465be99e7b8"
+          ],
+          "observation": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,… ／ Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… ／ It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire…",
+          "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
+          "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
+          "review_method": "extractive",
+          "evidence_ids": [
+            "ed44c8c143e17f894930444a",
+            "f6b79e51e9c4e23673e9b9af",
+            "63a9541887bb8465be99e7b8"
+          ]
+        }
+      ],
+      "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
+      "article_ids": [
+        "ef4494eb80e95419403de2fe",
+        "549a397a82f35058953fe8b6",
+        "50d51e72884e9167486f61b3",
+        "69461554ff66d41611558379",
+        "68d3b137ebdb2b950d8c0da2",
+        "62f020552325b7aae2c25d62",
+        "a764b86436eac7c78fb03635",
+        "ed44c8c143e17f894930444a",
+        "28d762dc70acf292c3d31889",
+        "0667dd85b68bcf8596cc60a4",
+        "10e4a49bf6ee21086128c05f",
+        "1b5ae58efe5c547daa6454e3",
+        "97db100a1ab6cbd97b620b57",
+        "3862ccfaefacc321c800b2cf",
+        "427290a724900be49fa5c4a6",
+        "37ea4e7876297d9a74254c23",
+        "87bd4e564704d0983ffcb5f8",
+        "d43fbb07999264d8aa31d36c",
+        "a78eb1e0023eb2f8e981de2e",
+        "8f0037190304d686c42c8fa2",
+        "2b75d44943aa422b6c6336c0",
+        "7014a93cbb31fe63190f8721",
+        "24a9e3cd89ef7b9876c8c441",
+        "3f0a45ced3880d53162efd62",
+        "43b7121ca76e6dd8e9ca8e84",
+        "1a60b30ff16fd65876a8ab68",
+        "84f5176fd8487d8deb9c3fd2",
+        "c896777109b21ae7a808b7a0",
+        "98feb45a50ff79dfb0d654c8",
+        "b791b8741dd41f82401d42a3",
+        "88b92b1b07b65c5c1128fbd3",
+        "61a5f6b94d951359655a7f42",
+        "ef5d48ff52626f267541f365",
+        "1f7f8c3ab83ab4364fabdc25",
+        "0a4a7543c22670bff421e5b3",
+        "43a3ff7cd73b9eac4cc305d2",
+        "40308aa0a6fbacfcb22fa1d4",
+        "719d14dbf1b3d1485e0d665e",
+        "4f24a0d3b3b8cd8a7d81d2e9",
+        "4f84ac1aa872eb0234070be7",
+        "d5758cca6b5341f1da094a2b",
+        "8f040c2285acf1c6f5464427",
+        "1d25bb0125ea304f6acda30a",
+        "69e052145004630cb71d545d",
+        "89b20f8d07975cd3c7634d9b",
+        "4e989106a0b9b3aee1d55705",
+        "c4b060aebc89a71870b8ad59",
+        "9f7746cb4ea75e27b7b3e528",
+        "f96233a4ebd2cbdb8e72f4ca",
+        "bb366caf9a9c449a95a3a391",
+        "b09f52f43a4c1f4ecc98e881",
+        "493aea08b250cda1c3995a26",
+        "f6b79e51e9c4e23673e9b9af",
+        "63a9541887bb8465be99e7b8",
+        "08e1f0c1c2823173a049922c",
+        "789c5d770cd6d9aa5cdaff34",
+        "ecc05746cd01bb2ee3a48534",
+        "f42760e1efdad9ad83ccdb8a",
+        "148cd4764c493673227c42cc",
+        "2caba0bb1bc82cfa9345eb31",
+        "5260c51f390b56c0c7f66353",
+        "9d2d08bff08d808631ac8ca4",
+        "476ed761ffd952e519e70b59",
+        "8318de278b8b98f4a204161b",
+        "93c3ac58f70667cf91ec009f",
+        "ffbd2b08b4509fd9715a9d28",
+        "ebea647a5d46bdbd184458f5",
+        "1aec6f8190fe79908e6ba5d7",
+        "3600327f77ac8e5b4454aa07",
+        "8ceff572fce675ad83c5ce9c",
+        "7c53ce713ad149b0f3794393",
+        "aa2701c9264cc1eb5707b31d",
+        "b92f441180068bd7ba911bc3",
+        "2c7254d6f6e541b47113a4c5",
+        "d9ceaa753a5df8397e757f1e",
+        "c7d161c7fc1514460ab3b68e",
+        "0cc52c26ababbcabc19c0068",
+        "60ae1164f2f6cd35c965cf58",
+        "a99940264cd80506d9bcccf0",
+        "7f878e09009a35bfa1513af3",
+        "7b4c612fdf383ae00dd7d228",
+        "e07242329e631e06515929d0",
+        "29df7fe5ffbfecbee8f4b267",
+        "f372cdce9f850d431b77a6ab",
+        "71de20ba57f29edf830909d6",
+        "883c3258b811f1d20b9599ac",
+        "a42fb0eb0e7e1ceb38dfcb9c",
+        "17c690d41fc81f5efb16c166",
+        "70291cfd4a6f9510ca61fac6",
+        "fdf75aa7f2bafba7cbb10eb1",
+        "fe4dabd7756c9a3d293ca9b5",
+        "eea00c6daee7fefa68807a6c",
+        "3887cece03cd52110b47ce48",
+        "a83a833299fa466049dc8c92",
+        "ccc9dbc210e35c7d0e1c83a1",
+        "b6a79dcd16173d886cc6c3ef",
+        "f80d2b17bc2c96b9a4ef6f51",
+        "4a8908afa1cdb867477b4073",
+        "1bed06015ef937338789825d",
+        "e90fe2e9525c05b432bd30b8",
+        "60bd499ee9d910c3aa204d62",
+        "e9020c5b9ba477c2d08b97cb",
+        "a2927e7103aaf8e5979873b0",
+        "e38a2a662c101c5a56a6baeb",
+        "b47e9dcdc5884dc1150e7947",
+        "775ca015bc6ea40052353f68",
+        "7d7dd754cfb253ab4f6cae3a",
+        "720e0f9ccbbc9de5a13f4a3c",
+        "9457c2eb888cfec60e9129a0",
+        "5d066a2c8c1055e7669c7d4b",
+        "ab7e392167818a80750f6e2f",
+        "dd108b7572b5afd72837688b",
+        "21a9f39f23a0cd08c2aee2c1",
+        "0783f374f7cfd2bf3a0541b8",
+        "92a5973c8edde63dc935d0c0",
+        "e63765d7ddc09f642723bac9",
+        "3ea03a0738ce457e89a42262",
+        "d3c2c744eec0fefd892ada9a",
+        "21260e35e7a05132d05326af",
+        "5f1cdfd4b89eb6fb3607fd37"
+      ]
+    },
+    "monthly": {
+      "id": "797cb1542f7f7fcf3f6aac9b",
+      "kind": "monthly",
+      "period_start": "2026-12-01",
+      "period_end": "2026-12-31",
+      "generated_at": "2026-12-26T10:00:17.706656+09:00",
+      "is_complete": false,
+      "article_count": 842,
+      "category_counts": {
+        "tech": 236,
+        "parenting": 253,
+        "ai": 353
+      },
+      "overview": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,… ／ Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… ／ It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire… NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 ／ Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… ／ Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
+      "method": "source_checked_editorial",
+      "reviewed_at": "2026-10-02T23:59:57.211017+00:00",
+      "summary_automation": {
+        "status": "ok",
+        "attempted_at": "2026-12-26T01:00:15.875998+00:00",
+        "model": null,
+        "mode": "extractive",
+        "new_reviews": 2,
+        "updated_periods": [
+          "overview",
+          "weekly",
+          "monthly"
+        ],
+        "errors": [],
+        "local_codex": {
+          "attempted_at": "2026-11-18T21:00:15.021788+00:00",
+          "status": "partial",
+          "new_reviews": 0,
+          "updated_periods": [
+            "overview",
+            "weekly",
+            "monthly"
+          ],
+          "errors": [
+            {
+              "article_id": "01ad89a03fac0a516de5c538",
+              "stage": "original_fetch"
             },
             {
-              "article_id": "ecc05746cd01bb2ee3a48534",
+              "article_id": "02a4e4638b3a5008da396fb9",
+              "stage": "original_fetch"
+            },
+            {
+              "article_id": "5557275e69e86b656a44304c",
+              "stage": "original_fetch"
+            },
+            {
+              "article_id": "09d7a687e79b686fd63474f4",
+              "stage": "original_fetch"
+            },
+            {
+              "article_id": "c18f91e4000e285ec5a94039",
+              "stage": "original_fetch"
+            }
+          ],
+          "last_success_at": "2026-11-18T21:00:15.021788+00:00"
+        },
+        "last_success_at": "2026-12-26T01:00:15.875998+00:00"
+      },
+      "genre_briefs": [
+        {
+          "category": "ai",
+          "label": "生成AI",
+          "stories": [
+            {
+              "article_id": "ed44c8c143e17f894930444a",
               "category": "ai",
-              "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-              "summary": "Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
+              "headline": "DeepSeek · 2026-12-25 公式更新",
+              "summary": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,…",
               "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
-              "source_url": "https://openai.com/index/chatgpt-financial-services-updates/",
-              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "source_url": "https://api-docs.deepseek.com/updates/#date-2026-12-25",
+              "source_label": "DeepSeek 公式更新（本文の自動抜粋）",
               "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
-              "provider": "OpenAI",
+              "provider": "DeepSeek",
               "origin_kind": "official",
               "tags": [
                 "models"
               ],
               "review_method": "extractive",
-              "generated_at": "2026-12-23T01:10:44.575537+00:00",
-              "published_at": "2026-12-22T19:00:00Z"
+              "generated_at": "2026-12-26T01:00:15.875998+00:00",
+              "published_at": "2026-12-25T00:00:00Z"
+            },
+            {
+              "article_id": "f6b79e51e9c4e23673e9b9af",
+              "category": "ai",
+              "headline": "Animating worlds",
+              "summary": "Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://openai.com/index/animating-worlds/",
+              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "OpenAI",
+              "origin_kind": "official",
+              "tags": [],
+              "review_method": "extractive",
+              "generated_at": "2026-12-24T01:16:16.010846+00:00",
+              "published_at": "2026-12-23T00:00:00Z"
+            },
+            {
+              "article_id": "63a9541887bb8465be99e7b8",
+              "category": "ai",
+              "headline": "A Sonnet for Another Machine",
+              "summary": "It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire…",
+              "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+              "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+              "source_label": "OpenAI 公式（本文の自動抜粋）",
+              "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
+              "provider": "OpenAI",
+              "origin_kind": "official",
+              "tags": [],
+              "review_method": "extractive",
+              "generated_at": "2026-12-25T01:11:47.274684+00:00",
+              "published_at": "2026-12-23T00:00:00Z"
             }
           ]
         },
@@ -100601,25 +101194,30 @@
           "words": [],
           "insight": "新機能や提携の発表は、既存の作業に組み込めるかを確かめるための材料になる。",
           "question": "新しさだけで判断せず、費用と手直し時間を含めて使う場面を比較したい。",
-          "count": 268,
+          "count": 273,
           "publisher_count": 47,
-          "summary": "Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire… Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
+          "summary": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,… Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire…",
           "evidence_ids": [
-            "7014a93cbb31fe63190f8721",
-            "1f7f8c3ab83ab4364fabdc25",
-            "d5758cca6b5341f1da094a2b"
+            "ed44c8c143e17f894930444a",
+            "1b5ae58efe5c547daa6454e3",
+            "7014a93cbb31fe63190f8721"
           ],
           "article_ids": [
+            "ed44c8c143e17f894930444a",
+            "1b5ae58efe5c547daa6454e3",
             "7014a93cbb31fe63190f8721",
             "1f7f8c3ab83ab4364fabdc25",
+            "4f84ac1aa872eb0234070be7",
             "d5758cca6b5341f1da094a2b",
             "8f040c2285acf1c6f5464427",
             "bb366caf9a9c449a95a3a391",
             "f6b79e51e9c4e23673e9b9af",
             "63a9541887bb8465be99e7b8",
+            "08e1f0c1c2823173a049922c",
             "ecc05746cd01bb2ee3a48534",
             "2caba0bb1bc82cfa9345eb31",
             "476ed761ffd952e519e70b59",
+            "93c3ac58f70667cf91ec009f",
             "e07242329e631e06515929d0",
             "29df7fe5ffbfecbee8f4b267",
             "883c3258b811f1d20b9599ac",
@@ -100640,6 +101238,7 @@
             "7568e9ca8264ab318a22566e",
             "698db10a9571b8f97b35fead",
             "2ce1e7a2bcf1c73627a04358",
+            "db5ecfc6714388b594cea72f",
             "002283b6283ba09fdb542cee",
             "17c77f568cc61ab98c03b287",
             "0b8e4fc5a60a30a18dc4256d",
@@ -100653,7 +101252,6 @@
             "54b978e2489b2375ff208314",
             "494e9b04435cf351a55ca36e",
             "86a627a0166befdd4b44d541",
-            "08e1f0c1c2823173a049922c",
             "dab95af79a9d0ae16875e0f0",
             "7c15fd57808ee982356c4304",
             "aa43de7b8bca990c3e44fdfa",
@@ -100887,19 +101485,24 @@
           "words": [],
           "insight": "技術や基盤の更新は、アプリに必要な機能の実装費用や保守への影響を調べる材料になる。",
           "question": "新しい技術を採用する前に、対応端末と運用負担を確認したい。",
-          "count": 224,
-          "publisher_count": 97,
+          "count": 231,
+          "publisher_count": 99,
           "summary": "NVIDIAは、開発者が自然言語でAIエージェントを指示し、Omniverseの物理・描画・センサー機能を組み合わせた開発事例を紹介した。倉庫ロボットの操作環境や自動運転の試験用プロトタイプを構築。センサー検証では約3日間でデジタルツインを新規に2件作成し、既存の2件を改善した。ロボット競技の実験では、単一のハードル越えにシミュレーション100回中64回成功した。 Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem… Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
           "evidence_ids": [
-            "0667dd85b68bcf8596cc60a4",
-            "3862ccfaefacc321c800b2cf",
-            "427290a724900be49fa5c4a6"
+            "ef4494eb80e95419403de2fe",
+            "69461554ff66d41611558379",
+            "68d3b137ebdb2b950d8c0da2"
           ],
           "article_ids": [
+            "ef4494eb80e95419403de2fe",
+            "69461554ff66d41611558379",
+            "68d3b137ebdb2b950d8c0da2",
+            "62f020552325b7aae2c25d62",
             "0667dd85b68bcf8596cc60a4",
             "3862ccfaefacc321c800b2cf",
             "427290a724900be49fa5c4a6",
             "37ea4e7876297d9a74254c23",
+            "87bd4e564704d0983ffcb5f8",
             "2b75d44943aa422b6c6336c0",
             "24a9e3cd89ef7b9876c8c441",
             "43b7121ca76e6dd8e9ca8e84",
@@ -100925,6 +101528,7 @@
             "b6a79dcd16173d886cc6c3ef",
             "4a8908afa1cdb867477b4073",
             "e90fe2e9525c05b432bd30b8",
+            "e9020c5b9ba477c2d08b97cb",
             "ab7e392167818a80750f6e2f",
             "21260e35e7a05132d05326af",
             "5f1cdfd4b89eb6fb3607fd37",
@@ -100959,6 +101563,7 @@
             "648cd363d0a2588f94e53925",
             "3ab93888dcaa7eed054f751d",
             "849b55708d46cc63a56acad0",
+            "ed6e35715e5b161ffab905fb",
             "45ef85b56d43431601ab58d0",
             "f3dabbd03a8b0c0b1b2302ad",
             "bcfc8ed464a9e995d88d8310",
@@ -101129,15 +101734,18 @@
           "words": [],
           "insight": "保護者向け機能と保育現場の運用を一緒に確認すると、導入時の負担を見つけやすい。",
           "question": "連絡・手続き・情報検索のどこに繰り返しの負担があるかを確認したい。",
-          "count": 226,
-          "publisher_count": 80,
+          "count": 235,
+          "publisher_count": 81,
           "summary": "As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and…",
           "evidence_ids": [
-            "97db100a1ab6cbd97b620b57",
-            "d43fbb07999264d8aa31d36c",
-            "a78eb1e0023eb2f8e981de2e"
+            "549a397a82f35058953fe8b6",
+            "50d51e72884e9167486f61b3",
+            "a764b86436eac7c78fb03635"
           ],
           "article_ids": [
+            "549a397a82f35058953fe8b6",
+            "50d51e72884e9167486f61b3",
+            "a764b86436eac7c78fb03635",
             "97db100a1ab6cbd97b620b57",
             "d43fbb07999264d8aa31d36c",
             "a78eb1e0023eb2f8e981de2e",
@@ -101151,6 +101759,7 @@
             "4f24a0d3b3b8cd8a7d81d2e9",
             "69e052145004630cb71d545d",
             "89b20f8d07975cd3c7634d9b",
+            "c4b060aebc89a71870b8ad59",
             "9f7746cb4ea75e27b7b3e528",
             "f96233a4ebd2cbdb8e72f4ca",
             "b09f52f43a4c1f4ecc98e881",
@@ -101180,9 +101789,12 @@
             "aa320c5a612b8fdc02e2ecc1",
             "59811d85ac99cbe136a5bd0d",
             "2a31a020829490261cee2e40",
+            "94e4192c3a5a2c6adcacf109",
+            "8f562dc4af7156443a04803f",
             "9cd37e5402e2a5a4136d77a1",
             "523bd0e9361752d0b09f5892",
             "2bffe51bba5185c958a6476d",
+            "0d24fba6429c7d26122ff65b",
             "bf80eb25cafdac2881441013",
             "f72ae0093b1c0163c4ecf988",
             "d5e67bfcda43926fb9484a4b",
@@ -101192,7 +101804,6 @@
             "a58428431e25d3a794c91a8f",
             "c325fd918b3fb0aed9fe825a",
             "6bc687da2285bdb662cd6a9f",
-            "8f562dc4af7156443a04803f",
             "4b09f5d530aacb96bc0de568",
             "dcaeb4aab553bb0ba5452abe",
             "a81b719555760467b76f48a6",
@@ -101208,12 +101819,14 @@
             "f2599c1da3abb6c076fd97d7",
             "5d72757626be03ce365f22fc",
             "11920967a051902b89d72d49",
+            "54c0a33fbfc3e7b0808323fb",
             "9cfadffcb1af8068e0494bc3",
             "29fe9ffae77ab10599bb486c",
             "0d32aa0cf6bf35e415fd8a60",
             "7c225e9da37b250aa396e6c3",
             "d1618a1c75dac95923d6f42c",
             "634f57151828f6a33392e737",
+            "4ae27d0bf1e5b56163609796",
             "71f31f758eddc4dc4b639db2",
             "809707e8bb8ce3b31f566b6a",
             "2f5af0c0e48a19f78a61c71d",
@@ -101253,6 +101866,7 @@
             "41f6adba08439dcb5fa5836c",
             "c8c53a2368dfcd140914c24a",
             "d7ce619abcf4a7c75bd91237",
+            "4d1cba176a167c0b289f3c06",
             "7d4c7779ab1937a3a25af470",
             "1330fe4a4c571d2c04aee34f",
             "2662f673973f9482c275fbd9",
@@ -101381,21 +101995,24 @@
           ],
           "insight": "自動化を試すなら、作業全体ではなく結果を検証できる一工程から始めるのが検討案になる。",
           "question": "情報収集・分類・下書きのどこで、手直しを含む作業時間が減るかを測りたい。",
-          "count": 65,
-          "publisher_count": 21,
+          "count": 68,
+          "publisher_count": 22,
           "summary": "このテーマの内容要約は確認待ちです。元記事は保管庫から読めます。",
           "evidence_ids": [
+            "28d762dc70acf292c3d31889",
             "88b92b1b07b65c5c1128fbd3",
-            "1d25bb0125ea304f6acda30a",
             "7c53ce713ad149b0f3794393"
           ],
           "article_ids": [
+            "28d762dc70acf292c3d31889",
             "88b92b1b07b65c5c1128fbd3",
             "1d25bb0125ea304f6acda30a",
             "7c53ce713ad149b0f3794393",
             "d9ceaa753a5df8397e757f1e",
             "f372cdce9f850d431b77a6ab",
             "eea00c6daee7fefa68807a6c",
+            "f80d2b17bc2c96b9a4ef6f51",
+            "1bed06015ef937338789825d",
             "9457c2eb888cfec60e9129a0",
             "5d066a2c8c1055e7669c7d4b",
             "dd108b7572b5afd72837688b",
@@ -101506,18 +102123,18 @@
           "category": "ai",
           "label": "生成AI：本文からの簡易まとめ",
           "required_ids": [
+            "ed44c8c143e17f894930444a",
             "f6b79e51e9c4e23673e9b9af",
-            "63a9541887bb8465be99e7b8",
-            "ecc05746cd01bb2ee3a48534"
+            "63a9541887bb8465be99e7b8"
           ],
-          "observation": "Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… ／ It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire… ／ Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT…",
+          "observation": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,… ／ Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over… ／ It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire…",
           "interpretation": "原文・確認済み要約の要点を並べた簡易まとめです。横断的な考察や需要の評価は行っていません。",
           "next_question": "対象となる利用者・提供条件・実際の効果を、元記事と利用者の声で確認したい。",
           "review_method": "extractive",
           "evidence_ids": [
+            "ed44c8c143e17f894930444a",
             "f6b79e51e9c4e23673e9b9af",
-            "63a9541887bb8465be99e7b8",
-            "ecc05746cd01bb2ee3a48534"
+            "63a9541887bb8465be99e7b8"
           ]
         },
         {
@@ -101555,11 +102172,23 @@
       ],
       "comparison": "選んだ記事から読み取れる変化を記載しています。市場全体の傾向や利用者需要の増減を断定するものではありません。",
       "article_ids": [
+        "ef4494eb80e95419403de2fe",
+        "549a397a82f35058953fe8b6",
+        "50d51e72884e9167486f61b3",
+        "69461554ff66d41611558379",
+        "68d3b137ebdb2b950d8c0da2",
+        "62f020552325b7aae2c25d62",
+        "a764b86436eac7c78fb03635",
+        "ed44c8c143e17f894930444a",
+        "28d762dc70acf292c3d31889",
         "0667dd85b68bcf8596cc60a4",
+        "10e4a49bf6ee21086128c05f",
+        "1b5ae58efe5c547daa6454e3",
         "97db100a1ab6cbd97b620b57",
         "3862ccfaefacc321c800b2cf",
         "427290a724900be49fa5c4a6",
         "37ea4e7876297d9a74254c23",
+        "87bd4e564704d0983ffcb5f8",
         "d43fbb07999264d8aa31d36c",
         "a78eb1e0023eb2f8e981de2e",
         "8f0037190304d686c42c8fa2",
@@ -101582,12 +102211,14 @@
         "40308aa0a6fbacfcb22fa1d4",
         "719d14dbf1b3d1485e0d665e",
         "4f24a0d3b3b8cd8a7d81d2e9",
+        "4f84ac1aa872eb0234070be7",
         "d5758cca6b5341f1da094a2b",
         "8f040c2285acf1c6f5464427",
         "1d25bb0125ea304f6acda30a",
         "69e052145004630cb71d545d",
         "89b20f8d07975cd3c7634d9b",
         "4e989106a0b9b3aee1d55705",
+        "c4b060aebc89a71870b8ad59",
         "9f7746cb4ea75e27b7b3e528",
         "f96233a4ebd2cbdb8e72f4ca",
         "bb366caf9a9c449a95a3a391",
@@ -101595,6 +102226,7 @@
         "493aea08b250cda1c3995a26",
         "f6b79e51e9c4e23673e9b9af",
         "63a9541887bb8465be99e7b8",
+        "08e1f0c1c2823173a049922c",
         "789c5d770cd6d9aa5cdaff34",
         "ecc05746cd01bb2ee3a48534",
         "f42760e1efdad9ad83ccdb8a",
@@ -101604,6 +102236,7 @@
         "9d2d08bff08d808631ac8ca4",
         "476ed761ffd952e519e70b59",
         "8318de278b8b98f4a204161b",
+        "93c3ac58f70667cf91ec009f",
         "ffbd2b08b4509fd9715a9d28",
         "ebea647a5d46bdbd184458f5",
         "1aec6f8190fe79908e6ba5d7",
@@ -101635,9 +102268,12 @@
         "a83a833299fa466049dc8c92",
         "ccc9dbc210e35c7d0e1c83a1",
         "b6a79dcd16173d886cc6c3ef",
+        "f80d2b17bc2c96b9a4ef6f51",
         "4a8908afa1cdb867477b4073",
+        "1bed06015ef937338789825d",
         "e90fe2e9525c05b432bd30b8",
         "60bd499ee9d910c3aa204d62",
+        "e9020c5b9ba477c2d08b97cb",
         "a2927e7103aaf8e5979873b0",
         "e38a2a662c101c5a56a6baeb",
         "b47e9dcdc5884dc1150e7947",
@@ -101662,6 +102298,7 @@
         "1eaa47fbb765d87d57e4ea42",
         "c0ce2f3ebc85af6bcd6d32bf",
         "2ce1e7a2bcf1c73627a04358",
+        "db5ecfc6714388b594cea72f",
         "002283b6283ba09fdb542cee",
         "17c77f568cc61ab98c03b287",
         "8310f3c6cda3882694f2730a",
@@ -101681,7 +102318,6 @@
         "d24a849b9962b363d8212652",
         "494e9b04435cf351a55ca36e",
         "86a627a0166befdd4b44d541",
-        "08e1f0c1c2823173a049922c",
         "1b0b45922a28051d15f1fa5f",
         "9ac3a5c3617da4b685696a8e",
         "dab95af79a9d0ae16875e0f0",
@@ -101711,14 +102347,18 @@
         "0e0f73957676d8a0643a8367",
         "2a31a020829490261cee2e40",
         "12b6b5805a7dc1fab4204edf",
+        "94e4192c3a5a2c6adcacf109",
         "2337942d9b23a72a8a71ed4c",
         "17a597539cb1230cc6f35b97",
+        "d04d19a8e2bdfbc13e5d31bc",
+        "8f562dc4af7156443a04803f",
+        "80c985cfe3eef641f945694e",
         "9cd37e5402e2a5a4136d77a1",
         "17a2cec12626b5394a21dd9e",
         "523bd0e9361752d0b09f5892",
         "2bffe51bba5185c958a6476d",
-        "d04d19a8e2bdfbc13e5d31bc",
         "0e65a1f4bf74628d17c21176",
+        "0d24fba6429c7d26122ff65b",
         "bf80eb25cafdac2881441013",
         "62e3761af84d2c594d288a24",
         "8afaeda46a26aac7a6266c1a",
@@ -101736,8 +102376,6 @@
         "a58428431e25d3a794c91a8f",
         "c325fd918b3fb0aed9fe825a",
         "6bc687da2285bdb662cd6a9f",
-        "8f562dc4af7156443a04803f",
-        "80c985cfe3eef641f945694e",
         "404480eb50624866c6e6802e",
         "4b09f5d530aacb96bc0de568",
         "dcaeb4aab553bb0ba5452abe",
@@ -101806,6 +102444,8 @@
         "31ad9dd8caf0977acd574e18",
         "849b55708d46cc63a56acad0",
         "64bc1b79fb5d14ef95f177ab",
+        "ed6e35715e5b161ffab905fb",
+        "54c0a33fbfc3e7b0808323fb",
         "4533902554ba046448d61365",
         "9cfadffcb1af8068e0494bc3",
         "45ef85b56d43431601ab58d0",
@@ -101821,6 +102461,7 @@
         "d1618a1c75dac95923d6f42c",
         "1a329ec124b27899e4d17df8",
         "634f57151828f6a33392e737",
+        "4ae27d0bf1e5b56163609796",
         "71f31f758eddc4dc4b639db2",
         "ec8ee770d64ca76881e44482",
         "cd434e529c2f76de4bb74edc",
@@ -101977,6 +102618,7 @@
         "d7ce619abcf4a7c75bd91237",
         "9a00adc0cd77deca4fa44ec8",
         "1ab483775fd2e656f4a796dc",
+        "4d1cba176a167c0b289f3c06",
         "f5c4cbffe82e7b303632004b",
         "68a62eab4c7222c027945c5f",
         "4782864113a14e5e5bf70a66",
@@ -102375,13 +103017,13 @@
       ]
     }
   },
-  "report_updated_at": "2026-12-25T10:11:47.875607+09:00",
+  "report_updated_at": "2026-12-26T10:00:17.706656+09:00",
   "editorial_generation": {
     "status": "ok",
-    "attempted_at": "2026-12-25T01:11:47.274684+00:00",
+    "attempted_at": "2026-12-26T01:00:15.875998+00:00",
     "model": null,
     "mode": "extractive",
-    "new_reviews": 3,
+    "new_reviews": 2,
     "updated_periods": [
       "overview",
       "weekly",
@@ -102421,7 +103063,7 @@
       ],
       "last_success_at": "2026-11-18T21:00:15.021788+00:00"
     },
-    "last_success_at": "2026-12-25T01:11:47.274684+00:00"
+    "last_success_at": "2026-12-26T01:00:15.875998+00:00"
   },
   "topic_definitions": [
     {
@@ -102561,24 +103203,22 @@
       {
         "provider": "DeepSeek",
         "story": {
-          "article_id": "1e4154ee1de8ba68caf612ac",
-          "headline": "DeepSeek、検索・ファイル入力・URL読取などのアプリ機能をAPIで開放",
-          "summary": "DeepSeekは11月13日、アプリの会話機能を開発者向けAPIに開放した。deepseek-flashでは既存APIの設定により、引用付き検索、複数の推論段階を伴う検索、PDF・Office文書・画像の入力、URL読取を利用でき、ツール呼出しと文脈構築はサービス側が担う。検索・取得、OCR、音声認識・音声合成の単独APIも提供し、会話履歴を取り込めるデモクライアントを公開・オープンソース化した。",
-          "impact": "考察：検索や文書解析を会話に組み込む処理をサービス側に任せられるため、開発者の実装負担を減らす可能性がある。",
+          "article_id": "ed44c8c143e17f894930444a",
           "category": "ai",
-          "source_url": "https://api-docs.deepseek.com/updates/#date-2026-11-13",
-          "source_label": "DeepSeek 公式更新（AI要約）",
-          "caveat": "原文を取得しAIで要約。人による内容確認は未実施。検索の動作は思考モードとツール設定に依存する。安全性チェックは有効化が必要な基本的リスク制御であり、公開サービス提供者の審査・登録・AI表示などの義務を代替するものではない。今回の機能の料金や実運用での精度・遅延は本文に示されていない。",
+          "headline": "DeepSeek · 2026-12-25 公式更新",
+          "summary": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image,…",
+          "impact": "本文の要点を機械的に抜き出しています。効果や需要についての考察は未作成です。",
+          "source_url": "https://api-docs.deepseek.com/updates/#date-2026-12-25",
+          "source_label": "DeepSeek 公式更新（本文の自動抜粋）",
+          "caveat": "AIによる要約・翻訳ではありません。原文の短い抜粋です。英語記事は英語のまま表示します。全文は出典から確認できます。",
           "provider": "DeepSeek",
           "origin_kind": "official",
           "tags": [
             "models"
           ],
-          "review_method": "ai_source_grounded",
-          "generated_at": "2026-11-13T21:00:14.722949+00:00",
-          "model": "codex-cli",
-          "evidence_quote": "with the tool calls and context assembly handled by the service.",
-          "published_at": "2026-11-13T00:00:00Z"
+          "review_method": "extractive",
+          "generated_at": "2026-12-26T01:00:15.875998+00:00",
+          "published_at": "2026-12-25T00:00:00Z"
         }
       },
       {
@@ -102933,11 +103573,11 @@
     ]
   },
   "picks": [
-    "7014a93cbb31fe63190f8721",
-    "88b92b1b07b65c5c1128fbd3",
-    "0667dd85b68bcf8596cc60a4",
-    "3862ccfaefacc321c800b2cf",
-    "97db100a1ab6cbd97b620b57",
-    "d43fbb07999264d8aa31d36c"
+    "ed44c8c143e17f894930444a",
+    "28d762dc70acf292c3d31889",
+    "ef4494eb80e95419403de2fe",
+    "69461554ff66d41611558379",
+    "549a397a82f35058953fe8b6",
+    "50d51e72884e9167486f61b3"
   ]
 }
